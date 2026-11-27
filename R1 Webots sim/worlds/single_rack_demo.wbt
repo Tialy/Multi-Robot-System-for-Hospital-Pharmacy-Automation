@@ -1,0 +1,76 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "../protos/SingleMedicineRack.proto"
+EXTERNPROTO "../protos/MedicineBinInRack.proto"
+EXTERNPROTO "../protos/UR5eRailSystem.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  FPS 30
+}
+Viewpoint {
+  orientation 0.11874962895871584 -0.11464545449811232 -0.9862834001366385 4.207370182434193
+  position 3.122167570371949 -3.2269136521005133 3.1656768706102194
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 12 12
+}
+SingleMedicineRack {
+}
+MedicineBinInRack {
+  translation 0.050017702372597526 -1.2787890163621867 0.9868882972514147
+  rotation 0.9999837057866858 -1.4700953280797614e-07 0.005708604129333272 0.0013486378115535845
+  name "bin_1"
+}
+MedicineBinInRack {
+  translation 0.050028301125339965 -0.5650882548494444 0.9869245649999998
+  rotation -1.1390439833472361e-12 4.235795644719485e-12 1 9.729266802659382e-05
+  name "bin_2"
+}
+MedicineBinInRack {
+  translation 0.049999499562992815 0.00307515585508039 0.9869245649999998
+  rotation 3.942002936559276e-12 1.0358015758945259e-11 1 4.0358532464323e-05
+  name "bin_3"
+}
+MedicineBinInRack {
+  translation 0.04997260961756857 0.560103608262868 0.9869245649999998
+  rotation 3.139671086893642e-12 8.178003072866621e-12 1 3.867726381012959e-05
+  name "bin_4"
+}
+MedicineBinInRack {
+  translation 0.050000000000000086 1.2755746754119872 0.9868929131049746
+  rotation -1 1.1548096599547198e-14 4.9718169855881363e-14 0.0012517788222065856
+  name "bin_5"
+}
+UR5eRailSystem {
+  hidden position_0_0 -0.00015865118221194786
+  hidden translation_4 0 -0.00015865118221194786 0.3
+  translation 1.2 0 0.2
+  name "rail_system"
+  controller ""
+}
+UR5e {
+  hidden position_0_0 6.838602476415316e-05
+  hidden rotation_1 0 0 0.9999999999999999 6.838602490512689e-05
+  hidden position_1_0 -1.569962011925781
+  hidden rotation_2 0 1 0 0.0008339880727347717
+  hidden position_2_0 1.570020526727304
+  hidden rotation_3 0 1 0 1.5700205267273037
+  hidden position_3_0 -1.5699953321920934
+  hidden rotation_4 0 0.9999999999999999 0 0.0008006678075572483
+  hidden position_4_0 -1.5700007943328227
+  hidden rotation_5 0 0 -1 1.5700007943328227
+  hidden position_5_0 -3.181823216308897e-10
+  translation 1.2 0 1.05
+  rotation 0 1 0 0
+  name "ur5e_arm"
+  controller "medicine_picker"
+}

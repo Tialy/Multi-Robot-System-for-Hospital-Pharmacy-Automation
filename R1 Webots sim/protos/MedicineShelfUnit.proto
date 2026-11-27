@@ -1,0 +1,226 @@
+#VRML_SIM R2025a utf8
+PROTO MedicineShelfUnit [
+  field SFVec3f    translation 0 0 0
+  field SFRotation rotation    0 1 0 0
+  field SFString   name         "shelf_unit"
+  field SFInt32    numShelves   5
+  field SFFloat    shelfWidth   2.0
+  field SFFloat    shelfDepth   0.5
+  field SFFloat    shelfSpacing 0.4
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      # Left vertical support
+      Transform {
+        translation -1.0 1.0 0
+        children [
+          DEF VERTICAL_POST Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.7 0.7 0.7
+              }
+            }
+            geometry Box {
+              size 0.04 2.0 0.5
+            }
+          }
+        ]
+      }
+      # Right vertical support
+      Transform {
+        translation 1.0 1.0 0
+        children [
+          USE VERTICAL_POST
+        ]
+      }
+      # Shelf level A5-1
+      Transform {
+        translation 0 1.6 0
+        children [
+          DEF SHELF_SURFACE Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.85 0.85 0.85
+              }
+            }
+            geometry Box {
+              size 2.0 0.03 0.5
+            }
+          }
+        ]
+      }
+      # Shelf level A5-2
+      Transform {
+        translation 0 1.2 0
+        children [
+          USE SHELF_SURFACE
+        ]
+      }
+      # Shelf level A5-3
+      Transform {
+        translation 0 0.8 0
+        children [
+          USE SHELF_SURFACE
+        ]
+      }
+      # Shelf level A5-4
+      Transform {
+        translation 0 0.4 0
+        children [
+          USE SHELF_SURFACE
+        ]
+      }
+      # Bottom shelf
+      Transform {
+        translation 0 0.0 0
+        children [
+          USE SHELF_SURFACE
+        ]
+      }
+      # Shelf labels
+      Transform {
+        translation -0.95 1.6 0.26
+        rotation 0 1 0 -1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0
+                emissiveColor 1 1 1
+              }
+            }
+            geometry Text {
+              string ["A5-1"]
+              fontFamily "Arial"
+              size 0.03
+            }
+          }
+        ]
+      }
+      Transform {
+        translation -0.95 1.2 0.26
+        rotation 0 1 0 -1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0
+                emissiveColor 1 1 1
+              }
+            }
+            geometry Text {
+              string ["A5-2"]
+              fontFamily "Arial"
+              size 0.03
+            }
+          }
+        ]
+      }
+      Transform {
+        translation -0.95 0.8 0.26
+        rotation 0 1 0 -1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0
+                emissiveColor 1 1 1
+              }
+            }
+            geometry Text {
+              string ["A5-3"]
+              fontFamily "Arial"
+              size 0.03
+            }
+          }
+        ]
+      }
+      Transform {
+        translation -0.95 0.4 0.26
+        rotation 0 1 0 -1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0
+                emissiveColor 1 1 1
+              }
+            }
+            geometry Text {
+              string ["A5-4"]
+              fontFamily "Arial"
+              size 0.03
+            }
+          }
+        ]
+      }
+    ]
+    boundingObject Group {
+      children [
+        # Left post
+        Transform {
+          translation -1.0 1.0 0
+          children [
+            Box {
+              size 0.04 2.0 0.5
+            }
+          ]
+        }
+        # Right post
+        Transform {
+          translation 1.0 1.0 0
+          children [
+            Box {
+              size 0.04 2.0 0.5
+            }
+          ]
+        }
+        # All shelves
+        Transform {
+          translation 0 1.6 0
+          children [
+            Box {
+              size 2.0 0.03 0.5
+            }
+          ]
+        }
+        Transform {
+          translation 0 1.2 0
+          children [
+            Box {
+              size 2.0 0.03 0.5
+            }
+          ]
+        }
+        Transform {
+          translation 0 0.8 0
+          children [
+            Box {
+              size 2.0 0.03 0.5
+            }
+          ]
+        }
+        Transform {
+          translation 0 0.4 0
+          children [
+            Box {
+              size 2.0 0.03 0.5
+            }
+          ]
+        }
+        Transform {
+          translation 0 0.0 0
+          children [
+            Box {
+              size 2.0 0.03 0.5
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

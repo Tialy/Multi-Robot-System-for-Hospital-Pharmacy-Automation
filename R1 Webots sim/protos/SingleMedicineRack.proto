@@ -1,0 +1,159 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/GalvanizedMetal.proto"
+
+# SingleMedicineRack.proto
+# One shelf, holds 5 open-top bins in a single row along Y axis.
+#
+# Rack dimensions:
+#   Depth  (X): 0.50 m
+#   Length (Y): 2.50 m  (5 bins × 0.50 m slot pitch)
+#   Height (Z): 0.70 m  (shelf surface at Z=0.60)
+#
+# Bin slot Y centres: -1.00, -0.50, 0.00, +0.50, +1.00
+
+PROTO SingleMedicineRack [
+  field SFVec3f    translation 0 0 0
+  field SFRotation rotation    0 1 0 0
+  field SFString   name        "medicine_rack"
+]
+{
+  Solid {
+    translation IS translation
+    rotation    IS rotation
+    name        IS name
+    children [
+
+      # ── SHELF SURFACE ──────────────────────────────────────────────────────
+      Transform {
+        translation 0 0 0.60
+        children [
+          Shape {
+            appearance GalvanizedMetal { }
+            geometry Box { size 0.50 2.50 0.04 }
+          }
+        ]
+      }
+
+      # ── BACK WALL ──────────────────────────────────────────────────────────
+      Transform {
+        translation -0.22 0 0.38
+        children [
+          Shape {
+            appearance GalvanizedMetal { }
+            geometry Box { size 0.06 2.50 0.80 }
+          }
+        ]
+      }
+
+      # ── LEFT END PANEL ─────────────────────────────────────────────────────
+      Transform {
+        translation 0 -1.23 0.38
+        children [
+          Shape {
+            appearance GalvanizedMetal { }
+            geometry Box { size 0.50 0.04 0.80 }
+          }
+        ]
+      }
+
+      # ── RIGHT END PANEL ────────────────────────────────────────────────────
+      Transform {
+        translation 0  1.23 0.38
+        children [
+          Shape {
+            appearance GalvanizedMetal { }
+            geometry Box { size 0.50 0.04 0.80 }
+          }
+        ]
+      }
+
+      # ── 4 DIVIDERS (5 slots → 4 dividers between them) ────────────────────
+      Transform {
+        translation 0 -0.75 0.80
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.55 0.55 0.55 }
+            }
+            geometry Box { size 0.45 0.025 0.40 }
+          }
+        ]
+      }
+      Transform {
+        translation 0 -0.25 0.80
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.55 0.55 0.55 }
+            }
+            geometry Box { size 0.45 0.025 0.40 }
+          }
+        ]
+      }
+      Transform {
+        translation 0  0.25 0.80
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.55 0.55 0.55 }
+            }
+            geometry Box { size 0.45 0.025 0.40 }
+          }
+        ]
+      }
+      Transform {
+        translation 0  0.75 0.80
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.55 0.55 0.55 }
+            }
+            geometry Box { size 0.45 0.025 0.40 }
+          }
+        ]
+      }
+
+      # ── 4 LEGS ─────────────────────────────────────────────────────────────
+      Transform {
+        translation 0.18 -1.15 0.30
+        children [
+          Shape {
+            appearance GalvanizedMetal { }
+            geometry Box { size 0.04 0.04 0.60 }
+          }
+        ]
+      }
+      Transform {
+        translation -0.18 -1.15 0.30
+        children [
+          Shape {
+            appearance GalvanizedMetal { }
+            geometry Box { size 0.04 0.04 0.60 }
+          }
+        ]
+      }
+      Transform {
+        translation 0.18  1.15 0.30
+        children [
+          Shape {
+            appearance GalvanizedMetal { }
+            geometry Box { size 0.04 0.04 0.60 }
+          }
+        ]
+      }
+      Transform {
+        translation -0.18  1.15 0.30
+        children [
+          Shape {
+            appearance GalvanizedMetal { }
+            geometry Box { size 0.04 0.04 0.60 }
+          }
+        ]
+      }
+
+    ]  # end children
+
+    boundingObject Box { size 0.50 2.50 0.80 }
+    # no physics → rack is static
+  }
+}

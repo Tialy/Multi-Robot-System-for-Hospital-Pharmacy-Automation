@@ -1,0 +1,40 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "MedicineBox.proto"
+
+PROTO Bin [
+  field SFVec3f translation 0 0 0
+]
+{
+  Solid {
+    translation IS translation
+    name "Bin"
+
+    children [
+
+      # Bin body
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0 0.2 1
+          }
+        }
+        geometry Box {
+          size 0.3 0.2 0.4
+        }
+      }
+
+      # Medicine inside
+      MedicineBox {
+        translation 0 0.05 0.05
+      }
+
+    ]
+
+    boundingObject Box {
+      size 0.3 0.2 0.4
+    }
+
+    physics NULL
+  }
+}

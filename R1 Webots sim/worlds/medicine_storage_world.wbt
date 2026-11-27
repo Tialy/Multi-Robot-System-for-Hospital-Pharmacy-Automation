@@ -1,0 +1,231 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/MedicineShelfUnit.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  contactProperties [
+    ContactProperties {
+      material1 "shelf"
+      material2 "bin"
+      coulombFriction [
+        0.8
+      ]
+    }
+  ]
+}
+Viewpoint {
+  orientation -0.31001107464833205 0.7722374223562021 0.5545651423485205 1.2209997339624834
+  position -3.1833285390095547 -1.8519384865349395 6.576232943044799
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 6 6
+}
+MedicineShelfUnit {
+  translation 0 0.02 0
+  name "medicine_shelf_A5"
+}
+MedicineBin {
+  translation -0.8 1.67 0.15
+  name "bin_metolar_25mg"
+  label "METOLAR 25MG"
+}
+MedicineBin {
+  translation -0.6 1.67 0.15
+  name "bin_misopal_200mg"
+  label "MISOPAL 200MG"
+}
+MedicineBin {
+  translation -0.4 1.67 0.15
+  name "bin_empty_1"
+  label ""
+}
+MedicineBin {
+  translation -0.2 1.67 0.15
+  name "bin_empty_2"
+  label ""
+}
+MedicineBin {
+  translation -0.8 1.27 0.15
+  name "bin_synac_ab"
+  label "SYNAC AB"
+}
+MedicineBin {
+  translation -0.6 1.27 0.15
+  name "bin_movex_plus"
+  label "MOVEX PLUS"
+}
+MedicineBin {
+  translation -0.4 1.27 0.15
+  name "bin_nicomnol_3mg"
+  label "NICOMNOL 3MG"
+}
+MedicineBin {
+  translation -0.2 1.27 0.15
+  name "bin_xeodine"
+  label "XEODINE"
+}
+MedicineBin {
+  translation 0 1.27 0.15
+  name "bin_nexpro_rd_40mg"
+  label "NEXPRO RD 40MG"
+}
+MedicineBin {
+  translation 0.2 1.27 0.15
+  name "bin_montair_lc"
+  label "MONTAIR LC"
+}
+MedicineBin {
+  translation -0.8 1.27 -0.05
+  name "bin_montair_10mg"
+  label "MONTAIR 10MG"
+}
+MedicineBin {
+  translation -0.6 1.27 -0.05
+  name "bin_movext_sp"
+  label "MOVEXT SP"
+}
+MedicineBin {
+  translation -0.4 1.27 -0.05
+  name "bin_nicardia_xl_30"
+  label "NICARDIA XL 30"
+}
+MedicineBin {
+  translation -0.2 1.27 -0.05
+  name "bin_nicardia_retard_10mg"
+  label "NICARDIA RETARD 10MG"
+}
+MedicineBin {
+  translation 0 1.27 -0.05
+  name "bin_nerodelm_2mg"
+  label "NERODELM 2MG"
+}
+MedicineBin {
+  translation 0.2 1.27 -0.05
+  name "bin_montepr_lc"
+  label "MONTEPR LC"
+}
+MedicineBin {
+  translation -0.8 0.87 0.15
+  name "bin_tramet_500"
+  label "TRAMET 500"
+}
+MedicineBin {
+  translation -0.6 0.87 0.15
+  name "bin_omnacortil_20mg"
+  label "OMNACORTIL 20MG"
+}
+MedicineBin {
+  translation -0.4 0.87 0.15
+  name "bin_belotas_oz"
+  label "BELOTAS-OZ"
+}
+MedicineBin {
+  translation -0.2 0.87 0.15
+  name "bin_empty_3"
+  label ""
+}
+MedicineBin {
+  translation 0 0.87 0.15
+  name "bin_omnacef"
+  label "OMNACEF"
+}
+MedicineBin {
+  translation 0.2 0.87 0.15
+  name "bin_acnesept"
+  label "ACNESEPT"
+}
+MedicineBin {
+  translation -0.8 0.87 -0.05
+  name "bin_okacet"
+  label "OKACET"
+}
+MedicineBin {
+  translation -0.6 0.87 -0.05
+  name "bin_omnacortil_5mg"
+  label "OMNACORTIL 5MG"
+}
+MedicineBin {
+  translation -0.4 0.87 -0.05
+  name "bin_nitrog_24"
+  label "NITROG 2.4"
+}
+MedicineBin {
+  translation -0.2 0.87 -0.05
+  name "bin_lactiflo"
+  label "LACTIFLO"
+}
+MedicineBin {
+  translation 0 0.87 -0.05
+  name "bin_niftran_mr"
+  label "NIFTRAN MR"
+}
+MedicineBin {
+  translation -0.8 0.47 0.15
+  name "bin_evabest_500mg"
+  label "EVABEST 500MG"
+}
+MedicineBin {
+  translation -0.6 0.47 0.15
+  name "bin_modlip_200mg"
+  label "MODLIP 200MG"
+}
+MedicineBin {
+  translation -0.4 0.47 0.15
+  name "bin_elmfast_ds"
+  label "ELMFAST DS"
+}
+MedicineBin {
+  translation -0.2 0.47 0.15
+  name "bin_empty_4"
+  label ""
+}
+MedicineBin {
+  translation 0 0.47 0.15
+  name "bin_roko"
+  label "ROKO"
+}
+MedicineBin {
+  translation 0.2 0.47 0.15
+  name "bin_aerotil_100"
+  label "AEROTIL 100"
+}
+Robot {
+  translation -1.5 0.1 0
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.5 0.1
+        }
+      }
+      geometry Cylinder {
+        height 0.2
+        radius 0.1
+      }
+    }
+    Camera {
+      translation 0 0.15 0
+      rotation 0 1 0 1.5708
+      name "shelf_camera"
+      width 640
+      height 480
+    }
+  ]
+  name "inspection_robot"
+  boundingObject Cylinder {
+    height 0.2
+    radius 0.1
+  }
+  physics Physics {
+    density 500
+  }
+  controller "shelf_inspector"
+}

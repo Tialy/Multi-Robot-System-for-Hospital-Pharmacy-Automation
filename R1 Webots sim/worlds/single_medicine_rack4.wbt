@@ -1,0 +1,408 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "../protos/SingleMedicineRack.proto"
+EXTERNPROTO "../protos/MedicineBinInRack.proto"
+EXTERNPROTO "../protos/UR5eRailSystem.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  FPS 30
+}
+Viewpoint {
+  orientation 0.4644102619183222 -0.03210775286395237 -0.885037965756827 3.194532715561756
+  position 2.8071167648976405 -0.08615500416096727 3.8537387398651095
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 12 12
+}
+SingleMedicineRack {
+}
+MedicineBinInRack {
+  translation 0.04986671855350452 -0.7942672409230596 0.5786551668703809
+  rotation 0.9999999792381585 0.00014408969871144032 0.0001440896987114598 1.5707963475567375
+  name "bin_s1_A"
+  medicineColor 0.85 0.1 0.1
+}
+MedicineBinInRack {
+  translation 0.04997237345731733 -0.004959535541278228 0.5659650397771429
+  rotation -0.10945845356619267 -0.8169406913094431 0.5662391313091553 0.002823507531831022
+  name "bin_s1_B"
+  medicineColor 0.1 0.8 0.15
+}
+MedicineBinInRack {
+  translation 0.06972637657892278 1.4448946465413628 0.16865516687038085
+  rotation 0.9999417338318934 0.01079485716751104 -1.5268246178911585e-17 3.141592653589793
+  name "bin_s1_C"
+  medicineColor 0.9 0.85 0.05
+}
+MedicineBinInRack {
+  translation 0.04960994862194602 -2.170313431254527 0.1686551668703807
+  rotation 0.9999999560821422 -0.0002963709055897201 4.501251940312009e-17 3.141592653589793
+  name "bin_s2_A"
+  medicineColor 0.05 0.8 0.85
+}
+MedicineBinInRack {
+  translation 0.048991550306580554 -0.017626802053452795 0.9032834244866809
+  rotation -0.24613759866457252 -0.9160971536925469 0.316515856664484 0.004904142446140416
+  name "bin_s2_B"
+  medicineColor 0.9 0.45 0.05
+}
+MedicineBinInRack {
+  translation 0.045199590618070884 1.9699941982415001 0.17865516687038072
+  rotation -0.9995782233513885 -0.02053503593473619 0.020535035934736278 1.5712181924037847
+  name "bin_s2_C"
+  medicineColor 0.61 0.05 0.9
+}
+MedicineBinInRack {
+  translation 0.0462225129699718 -3.5417243609786118 0.16865516687038073
+  rotation 0.9999982379579453 -0.0018772535802801917 -3.1817344153966064e-17 3.141592653589793
+  name "bin_s3_A"
+  medicineColor 0.9 0.05 0.61
+}
+MedicineBinInRack {
+  translation 0.01850373541406343 0.014987635676071491 1.2419349254006227
+  rotation -0.02130787460297885 -0.024039183176764876 0.9994839129031031 0.16751380447282313
+  name "bin_s3_B"
+  medicineColor 0.05 0.36 0.9
+}
+MedicineBinInRack {
+  translation 0.05292559877988054 2.4369373289796243 0.17865516687038072
+  rotation -0.9999118871941035 -0.009386635390974335 0.009386635390974417 1.570884443482841
+  name "bin_s3_C"
+  medicineColor 0.88 0.88 0.88
+}
+Solid {
+  translation 468119.8810969136 147424.82489649075 387335.37697371375
+  rotation -0.20101728514588915 0.8143217754356475 0.5444925133772833 -2.239373101534353
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.1 0.1
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_metolar"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity 3601.8046079867318 1134.3180116276803 2342.821575896643
+  angularVelocity 476.99724723659295 1773.089209193141 9829.986179154655
+}
+Solid {
+  translation -1.2469100320362365 0.5864080003579766 0.02999019
+  rotation -0.19519360883187892 0.96114458337046 0.19519360883187892 1.6104163875026665
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.8 0.15
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_misopal"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity -1.0809453457253499e-16 -1.1381730414033855e-17 8.334722296664549e-17
+  angularVelocity 4.169732481254775e-16 -4.603064759354446e-15 -1.9294806600438273e-17
+}
+Solid {
+  translation 465836.1861242718 -171843.0840553421 371975.13942934514
+  rotation -0.9292656107173142 0.34101347958021205 0.1420395419690361 3.0347651770685675
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.85 0.05
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_synac"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity 3584.23339215554 -1322.1970181842328 2224.6368296971564
+  angularVelocity -6537.770327209778 4429.755807760888 -6134.722702149141
+}
+Solid {
+  translation 0.5574792784833573 -0.3244052153842869 0.008990190001500222
+  rotation 0.8938948159903493 -0.4482767648959509 -4.587913080776589e-17 3.141592653589793
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.8 0.85
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_movex"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity -2.0797786714275174e-18 3.4085734766340744e-18 -2.3446720116457996e-11
+  angularVelocity -1.148041006747824e-16 7.119618936659854e-16 -4.24837035261871e-17
+}
+Solid {
+  translation 0.3162228699081527 -0.02860278594315729 0.008990190001500224
+  rotation -2.9470548925414884e-17 -3.2531858896923704e-17 1 0.7928831943568923
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.45 0.05
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_nicomnol"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity -4.89877905835352e-18 -1.1409131042334554e-17 -2.3446720124851098e-11
+  angularVelocity 1.0466849197156795e-15 -8.665188475159496e-16 -2.483902347103967e-17
+}
+Solid {
+  translation 0.5473505643472791 0.33431419637377774 0.008990190001500226
+  rotation 0.9386015592455689 0.3450030622788544 8.668748453148083e-18 3.141592653589793
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.61 0.05 0.9
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_augmentin"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity 1.0108116751954395e-18 1.8184354407527902e-17 -2.344672011453645e-11
+  angularVelocity -1.801175554465646e-16 -2.804305583206317e-16 -2.5039488809018242e-17
+}
+Solid {
+  translation -0.28001372180070055 -0.10969498860272163 0.008990189999999999
+  rotation -3.1591666414217075e-12 9.855017821749067e-13 -1 4.6503283462712745e-06
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.05 0.61
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_dolo"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity -3.681402393280576e-18 -4.48292478688903e-18 -3.630059721242753e-17
+  angularVelocity -5.69539024922918e-16 -9.1892581122005e-16 -6.745675006844885e-18
+}
+Solid {
+  translation 0.7267717481979101 0.3051742566749783 0.029990192757816173
+  rotation 0.2738768349434449 0.9219192727104534 -0.2739641105809109 1.651723004454363
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.36 0.9
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_pantocid"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity 3.135116018146943e-07 2.6200889984728825e-07 -9.18636899915486e-11
+  angularVelocity 7.325103720636362e-06 1.0433312418610391e-05 -3.2933434192332694e-06
+}
+Solid {
+  translation 0.2995454260329592 0.49952588239088364 0.008990190001500226
+  rotation 4.385897546069062e-14 -7.175039978193657e-14 -1 0.0006786315312702675
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.88 0.88 0.88
+        }
+      }
+      geometry Box {
+        size 0.06 0.12 0.018
+      }
+    }
+  ]
+  name "med_calpol"
+  boundingObject Box {
+    size 0.06 0.12 0.018
+  }
+  physics Physics {
+    density -1
+    mass 0.05
+  }
+  linearVelocity -7.088626463624511e-18 -4.572847993600084e-18 -2.3446737877188457e-11
+  angularVelocity 3.3888813802689973e-16 -8.481603134871724e-16 9.392468024804602e-17
+}
+Solid {
+  translation 1 1.04 0.85
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.25 0.55 0.25
+        }
+      }
+      geometry Box {
+        size 0.45 0.45 0.05
+      }
+    }
+    Pose {
+      translation -0.215 0 0.065
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.2 0.45 0.2
+            }
+          }
+          geometry Box {
+            size 0.02 0.45 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.215 0 0.065
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.2 0.45 0.2
+            }
+          }
+          geometry Box {
+            size 0.02 0.45 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.215 0.065
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.2 0.45 0.2
+            }
+          }
+          geometry Box {
+            size 0.45 0.02 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.215 0.065
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 1
+            }
+          }
+          geometry Box {
+            size 0.3 0.02 0.05
+          }
+        }
+      ]
+    }
+  ]
+  name "drop_tray"
+  boundingObject Box {
+    size 0.45 0.45 0.05
+  }
+}
+UR5eRailSystem {
+  hidden position_0_0 -2.370510676641402e-09
+  hidden translation_4 0 -2.370510676641402e-09 0.3
+  hidden position_4_0 -4.2127589381845174e-16
+  hidden position_5_0 -1.5700035141349047
+  hidden rotation_6 0 -1 0 1.570003514134905
+  hidden position_6_0 1.5699964939059745
+  hidden rotation_7 0 1 0 1.5699964939059743
+  hidden position_7_0 -1.5699998528500276
+  hidden rotation_8 0 -1 0 1.5699998528500276
+  hidden position_8_0 -1.5700000210767762
+  hidden rotation_9 0 0 -1 1.5700000210767762
+  hidden position_9_0 8.54272777138759e-09
+  translation 0.7 0 0.2
+}

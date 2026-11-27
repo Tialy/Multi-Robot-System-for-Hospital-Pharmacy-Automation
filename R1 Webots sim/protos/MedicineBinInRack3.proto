@@ -1,0 +1,128 @@
+#VRML_SIM R2025a utf8
+# MedicineBinInRack.proto
+# Blue bin body with a white label area and coloured medicine strips visible
+# from the front opening.  Each bin holds one medicine type – the strip colour
+# is set via the medicineColor field so OpenCV can distinguish them.
+
+PROTO MedicineBinInRack [
+  field SFVec3f    translation    0 0 0
+  field SFRotation rotation       0 1 0 0
+  field SFString   name           "medicine_bin"
+  field SFColor    medicineColor  0.8 0.1 0.1   # strip colour – unique per medicine
+  field SFString   medicineLabel  "MEDICINE"
+]
+{
+  Solid {
+    translation IS translation
+    rotation    IS rotation
+    name        IS name
+    children [
+
+      # ── BIN BODY ──────────────────────────────────────────────────────────
+      Shape {
+        appearance Appearance {
+          material Material { diffuseColor 0.10 0.30 0.80 }
+        }
+        geometry Box { size 0.25 0.55 0.38 }
+      }
+
+      # ── WHITE LABEL PANEL (front face, upper half) ────────────────────────
+      Transform {
+        translation 0.126 0 0.10
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 1 1 1 }
+            }
+            geometry Box { size 0.002 0.45 0.12 }
+          }
+        ]
+      }
+
+      # ── BLACK TEXT STRIP on label ─────────────────────────────────────────
+      Transform {
+        translation 0.128 0 0.10
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0 0 0 }
+            }
+            geometry Box { size 0.002 0.30 0.06 }
+          }
+        ]
+      }
+
+      # ── FRONT OPENING RECESS (darker blue indent) ─────────────────────────
+      Transform {
+        translation 0.10 0 -0.05
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.05 0.15 0.40 }
+            }
+            geometry Box { size 0.05 0.50 0.25 }
+          }
+        ]
+      }
+
+      # ── MEDICINE STRIPS (3 blister packs stacked, coloured by medicineColor)
+      # Strip 1 – bottom
+      Transform {
+        translation 0.04 0 -0.12
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor IS medicineColor }
+            }
+            geometry Box { size 0.14 0.40 0.018 }
+          }
+        ]
+      }
+      # Strip 2 – middle
+      Transform {
+        translation 0.04 0 -0.08
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor IS medicineColor }
+            }
+            geometry Box { size 0.14 0.40 0.018 }
+          }
+        ]
+      }
+      # Strip 3 – top (most visible from front opening)
+      Transform {
+        translation 0.04 0 -0.04
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor IS medicineColor }
+            }
+            geometry Box { size 0.14 0.40 0.018 }
+          }
+        ]
+      }
+
+      # ── STRIP FOIL HIGHLIGHT (silver sheen on top strip) ─────────────────
+      Transform {
+        translation 0.055 0 -0.04
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.85 0.85 0.85
+                shininess    0.9
+                specularColor 1 1 1
+              }
+            }
+            geometry Box { size 0.002 0.38 0.015 }
+          }
+        ]
+      }
+
+    ]  # end children
+
+    boundingObject Box { size 0.25 0.55 0.38 }
+    physics Physics { density 300 }
+  }
+}

@@ -1,0 +1,24 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "webots://projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/PharmacyRack.proto"
+EXTERNPROTO "../protos/R1RailRobot.proto"
+
+WorldInfo { basicTimeStep 32 }
+
+Viewpoint {
+  position 3 2 6
+}
+
+RectangleArena {
+  floorSize 10 10
+}
+
+PharmacyRack {
+  translation 0 0.8 0
+}
+
+R1RailRobot {
+  translation 0 0.2 1
+  rotation 0 1 0 3.14
+}

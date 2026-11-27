@@ -1,0 +1,127 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+
+PROTO UR5eRackPicker [
+  field SFVec3f translation 0 0 0
+  field SFRotation rotation 0 1 0 0
+  field SFString name "ur5e_picker"
+  field SFString controller "rack_picker_controller"
+]
+{
+  Robot {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    controller IS controller
+    children [
+      # ===== FIXED RAIL TRACK (no physics, acts as structure) =====
+      Solid {
+        translation 0 0 0.08
+        name "rail_structure"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.2 0.2 0.2
+              }
+            }
+            geometry Box {
+              size 0.08 2.6 0.08
+            }
+          }
+        ]
+        # No physics = fixed in world
+        boundingObject Box {
+          size 0.08 2.6 0.08
+        }
+      }
+      
+      # ===== SLIDER JOINT (carriage moves on Y-axis) =====
+      SliderJoint {
+        jointParameters JointParameters {
+          axis 0 1 0
+          minStop -1.15
+          maxStop 1.15
+        }
+        device [
+          LinearMotor {
+            name "rail_motor"
+            maxForce 8000
+          }
+          PositionSensor {
+            name "rail_sensor"
+          }
+        ]
+        endPoint Solid {
+          translation 0 0 0.2
+          name "carriage"
+          children [
+            # Carriage base
+            Shape {
+              appearance Appearance {
+                material Material {
+                  diffuseColor 0.5 0.5 0.5
+                }
+              }
+              geometry Box {
+                size 0.3 0.3 0.2
+              }
+            }
+            
+            # Vertical column
+            Transform {
+              translation 0 0 0.25
+              children [
+                Shape {
+                  appearance Appearance {
+                    material Material {
+                      diffuseColor 0.4 0.4 0.4
+                    }
+                  }
+                  geometry Box {
+                    size 0.2 0.2 0.5
+                  }
+                }
+              ]
+            }
+            
+            # UR5e robot
+            UR5e {
+              translation 0 0 0.55
+              rotation 0 0 1 0
+              controller ""
+              selfCollision FALSE
+            }
+          ]
+          boundingObject Group {
+            children [
+              Box {
+                size 0.3 0.3 0.2
+              }
+              Transform {
+                translation 0 0 0.25
+                children [
+                  Box {
+                    size 0.2 0.2 0.5
+                  }
+                ]
+              }
+            ]
+          }
+          physics Physics {
+            mass 70
+            density -1
+          }
+        }
+      }
+    ]
+    # Root bounding object (for robot base)
+    boundingObject Box {
+      size 0.4 0.4 0.4
+    }
+    physics Physics {
+      mass 150
+      density -1
+    }
+  }
+}

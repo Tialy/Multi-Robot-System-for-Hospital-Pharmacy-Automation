@@ -1,0 +1,94 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+
+PROTO R1RailRobot [
+  field SFVec3f translation 0 0 0
+  field SFRotation rotation 0 1 0 0
+  field SFString name "R1"
+  field SFString controller "r1_controller"
+]
+{
+  Robot {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    controller IS controller
+
+    children [
+
+      # ================= RAIL =================
+      Solid {
+        translation 0 0 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.2 0.2 0.2
+              }
+            }
+            geometry Box {
+              size 2.5 0.05 0.05
+            }
+          }
+        ]
+        boundingObject Box { size 2.5 0.05 0.05 }
+        physics Physics { mass 0 }
+      }
+
+      # ================= SLIDER =================
+      SliderJoint {
+        jointParameters JointParameters {
+          axis 1 0 0   # IMPORTANT: moves along shelf width
+          minStop -1.0
+          maxStop 1.0
+        }
+
+        device [
+          LinearMotor {
+            name "rail_motor"
+            maxForce 5000
+          }
+          PositionSensor {
+            name "rail_sensor"
+          }
+        ]
+
+        endPoint Solid {
+          translation 0 0 0
+          children [
+
+            # PLATFORM
+            Shape {
+              appearance Appearance {
+                material Material {
+                  diffuseColor 0.8 0.1 0.1
+                }
+              }
+              geometry Box {
+                size 0.3 0.05 0.3
+              }
+            }
+
+            # ================= UR5e =================
+            Transform {
+              translation 0 0 0.2
+              rotation 0 1 0 1.57   # FACE SHELF
+              children [
+                UR5e {
+                  name "ur5e"
+                }
+              ]
+            }
+          ]
+
+          boundingObject Box { size 0.3 0.05 0.3 }
+          physics Physics { mass 20 }
+        }
+      }
+    ]
+
+    boundingObject Box { size 0.5 0.5 0.5 }
+    physics Physics { mass 50 }
+  }
+}

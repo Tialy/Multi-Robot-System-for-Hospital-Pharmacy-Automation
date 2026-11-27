@@ -1,0 +1,176 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+
+PROTO UR5eRailSystem [
+  field SFVec3f translation 0 0 0
+  field SFRotation rotation 0 1 0 0
+  field SFString name "ur5e_rail_system"
+  field SFString controller "medicine_picker"
+]
+{
+  Robot {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    controller IS controller
+    children [
+      # ===== RAIL TRACK (Fixed structure - part of robot base) =====
+      # This is like the base/frame of the robot - doesn't move, provides structure
+      Solid {
+        translation 0 0 0.1
+        name "rail_track"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.25 0.25 0.25
+              }
+            }
+            geometry Box {
+              size 0.12 3.2 0.12
+            }
+          }
+        ]
+        # NO physics = fixed structure (won't fall)
+        boundingObject Box {
+          size 0.12 3.2 0.12
+        }
+      }
+      
+      # ===== RAIL SUPPORTS (mounting points) =====
+      # Left support
+      Solid {
+        translation 0 -1.5 0.05
+        name "rail_support_left"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.3 0.3 0.3
+              }
+            }
+            geometry Box {
+              size 0.15 0.15 0.1
+            }
+          }
+        ]
+        boundingObject Box {
+          size 0.15 0.15 0.1
+        }
+      }
+      
+      # Right support
+      Solid {
+        translation 0 1.5 0.05
+        name "rail_support_right"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.3 0.3 0.3
+              }
+            }
+            geometry Box {
+              size 0.15 0.15 0.1
+            }
+          }
+        ]
+        boundingObject Box {
+          size 0.15 0.15 0.1
+        }
+      }
+      
+      # ===== SLIDER JOINT (Carriage moves along Y-axis) =====
+      SliderJoint {
+        jointParameters JointParameters {
+          axis 0 1 0
+          minStop -1.35
+          maxStop 1.35
+        }
+        device [
+          LinearMotor {
+            name "rail_motor"
+            maxForce 10000
+          }
+          PositionSensor {
+            name "rail_position"
+          }
+        ]
+        endPoint Solid {
+          translation 0 0 0.3
+          name "mobile_carriage"
+          children [
+            # Carriage platform (slides on rail)
+            Shape {
+              appearance Appearance {
+                material Material {
+                  diffuseColor 0.6 0.6 0.6
+                }
+              }
+              geometry Box {
+                size 0.35 0.35 0.25
+              }
+            }
+            
+            # Vertical mounting column (raises UR5e to good working height)
+            Transform {
+              translation 0 0 0.35
+              children [
+                Shape {
+                  appearance Appearance {
+                    material Material {
+                      diffuseColor 0.5 0.5 0.5
+                    }
+                  }
+                  geometry Box {
+                    size 0.25 0.25 0.7
+                  }
+                }
+              ]
+            }
+            
+            # UR5e Robot Arm (mounted on top of column)
+            # Controller is inherited from parent robot
+            
+            
+            # Camera (for bin detection/verification)
+            Camera {
+              translation 0.15 0 0.9
+              rotation 0 1 0 1.5708
+              name "bin_camera"
+              width 640
+              height 480
+              far 5
+            }
+          ]
+          boundingObject Group {
+            children [
+              # Carriage
+              Box {
+                size 0.35 0.35 0.25
+              }
+              # Column
+              Transform {
+                translation 0 0 0.35
+                children [
+                  Box {
+                    size 0.25 0.25 0.7
+                  }
+                ]
+              }
+            ]
+          }
+          physics Physics {
+            mass 80
+            density -1
+          }
+        }
+      }
+    ]
+    # Robot base bounding object (no physics = fixed)
+    boundingObject Box {
+      size 0.5 0.5 0.5
+    }
+    # NO physics = robot base is fixed in world (won't fall!)
+  }
+}

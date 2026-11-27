@@ -1,0 +1,88 @@
+#VRML_SIM R2025a utf8
+PROTO MedicineBin [
+  field SFVec3f    translation 0 0 0
+  field SFRotation rotation    0 1 0 0
+  field SFString   name         "medicine_bin"
+  field SFString   label        "MEDICINE"
+  field SFColor    binColor     0.1 0.3 0.8
+  field SFVec3f    size         0.15 0.1 0.1
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      # Bin body
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor IS binColor
+            emissiveColor 0.02 0.05 0.15
+          }
+        }
+        geometry Box {
+          size IS size
+        }
+      }
+      # Label (front face)
+      Transform {
+        translation 0 0.035 0.051
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 1 1 1
+                emissiveColor 0.8 0.8 0.8
+              }
+            }
+            geometry Box {
+              size 0.12 0.02 0.001
+            }
+          }
+        ]
+      }
+      # Label text
+      Transform {
+        translation 0 0.035 0.052
+        rotation 0 1 0 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0
+              }
+            }
+            geometry Text {
+              string IS label
+              fontFamily "Arial"
+              size 0.012
+            }
+          }
+        ]
+      }
+      # Front opening (darker section)
+      Transform {
+        translation 0 -0.01 0.04
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.05 0.15 0.4
+              }
+            }
+            geometry Box {
+              size 0.13 0.06 0.02
+            }
+          }
+        ]
+      }
+    ]
+    boundingObject Box {
+      size IS size
+    }
+    physics Physics {
+      density 300
+    }
+  }
+}

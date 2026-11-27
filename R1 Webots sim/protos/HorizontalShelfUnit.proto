@@ -1,0 +1,209 @@
+#VRML_SIM R2025a utf8
+PROTO HorizontalShelfUnit [
+  field SFVec3f    translation 10 5 1
+  field SFRotation rotation    0 1 1 1.57
+  field SFString   name         "horizontal_shelf"
+  field SFInt32    numRows      4
+  field SFFloat    shelfLength  2.5
+  field SFFloat    shelfWidth   0.6
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      # Bottom base
+      Transform {
+        translation 0 5 5
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.3 0.3 0.3
+              }
+            }
+            geometry Box {
+              size 2.5 0.02 2.4
+            }
+          }
+        ]
+      }
+      # Row divider 1
+      Transform {
+        translation 0 0.03 0.6
+        children [
+          DEF ROW_DIVIDER Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.4 0.4 0.4
+              }
+            }
+            geometry Box {
+              size 2.5 0.06 0.02
+            }
+          }
+        ]
+      }
+      # Row divider 2
+      Transform {
+        translation 0 0.03 0
+        children [
+          USE ROW_DIVIDER
+        ]
+      }
+      # Row divider 3
+      Transform {
+        translation 0 0.03 -0.6
+        children [
+          USE ROW_DIVIDER
+        ]
+      }
+      # Side wall left
+      Transform {
+        translation -1.25 0.03 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.5 0.5 0.5
+              }
+            }
+            geometry Box {
+              size 0.02 0.06 2.4
+            }
+          }
+        ]
+      }
+      # Side wall right
+      Transform {
+        translation 1.25 0.03 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.5 0.5 0.5
+              }
+            }
+            geometry Box {
+              size 0.02 0.06 2.4
+            }
+          }
+        ]
+      }
+      # Row labels
+      Transform {
+        translation -1.15 0.065 0.9
+        rotation 1 0 0 -1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 1 1 1
+                emissiveColor 1 1 1
+              }
+            }
+            geometry Text {
+              string ["ROW 1"]
+              fontFamily "Arial"
+              size 0.04
+            }
+          }
+        ]
+      }
+      Transform {
+        translation -1.15 0.065 0.3
+        rotation 1 0 0 -1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 1 1 1
+                emissiveColor 1 1 1
+              }
+            }
+            geometry Text {
+              string ["ROW 2"]
+              fontFamily "Arial"
+              size 0.04
+            }
+          }
+        ]
+      }
+      Transform {
+        translation -1.15 0.065 -0.3
+        rotation 1 0 0 -1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 1 1 1
+                emissiveColor 1 1 1
+              }
+            }
+            geometry Text {
+              string ["ROW 3"]
+              fontFamily "Arial"
+              size 0.04
+            }
+          }
+        ]
+      }
+      Transform {
+        translation 0 0.065 -0.9
+        rotation 1 0 0 1.57
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 1 1 1
+                emissiveColor 1 1 1
+              }
+            }
+            geometry Text {
+              string ["ROW 4"]
+              fontFamily "Arial"
+              size 0.04
+            }
+          }
+        ]
+      }
+    ]
+    boundingObject Group {
+      children [
+        Transform {
+          translation 0 1 0
+          children [
+            Box {
+              size 2.5 0.02 2.4
+            }
+          ]
+        }
+        Transform {
+          translation 0 0.03 0.6
+          children [
+            Box {
+              size 2.5 0.06 0.02
+            }
+          ]
+        }
+        Transform {
+          translation 0 0.03 0
+          children [
+            Box {
+              size 2.5 0.06 0.02
+            }
+          ]
+        }
+        Transform {
+          translation 0 0.03 -0.6
+          children [
+            Box {
+              size 2.5 0.06 0.02
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

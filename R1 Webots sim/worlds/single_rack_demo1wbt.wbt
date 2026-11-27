@@ -1,0 +1,1236 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/MedicineBinInRack.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/GalvanizedMetal.proto"
+EXTERNPROTO "../protos/R1RailRobot.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  FPS 30
+  contactProperties [
+    ContactProperties {
+      material1 "rack"
+      material2 "bin"
+      coulombFriction [
+        0.8
+      ]
+    }
+  ]
+}
+Viewpoint {
+  orientation 0.26510689494855044 -0.5323155194075655 -0.8039642542107153 5.173959605747247
+  position -0.9404749582588958 -4.83335916230579 3.5825937116151123
+  follow "medicine_picker_robot"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 12 12
+}
+Solid {
+  rotation 0 1 0 0
+  children [
+    Pose {
+      translation 0 0 0.05
+      children [
+        Shape {
+          appearance GalvanizedMetal {
+            textureTransform TextureTransform {
+              scale 1 3
+            }
+          }
+          geometry Box {
+            size 0.8 3 0.1
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.35 0 0.8
+      children [
+        Shape {
+          appearance GalvanizedMetal {
+            textureTransform TextureTransform {
+              scale 3 2
+            }
+          }
+          geometry Box {
+            size 0.1 3 1.6
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -1.45 0.8
+      children [
+        Shape {
+          appearance GalvanizedMetal {
+          }
+          geometry Box {
+            size 0.7 0.1 1.6
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 1.45 0.8
+      children [
+        Shape {
+          appearance GalvanizedMetal {
+          }
+          geometry Box {
+            size 0.7 0.1 1.6
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 0.4
+      children [
+        DEF SHELF_LEVEL Group {
+          children [
+            Pose {
+              children [
+                Shape {
+                  appearance GalvanizedMetal {
+                  }
+                  geometry Box {
+                    size 0.5 3 0.04
+                  }
+                }
+              ]
+            }
+            Pose {
+              translation -0.3 0 0
+              children [
+                Shape {
+                  appearance GalvanizedMetal {
+                  }
+                  geometry Box {
+                    size 0.08 3 0.04
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 0.85
+      children [
+        USE SHELF_LEVEL
+      ]
+    }
+    Pose {
+      translation 0 0 1.3
+      children [
+        USE SHELF_LEVEL
+      ]
+    }
+  ]
+  name "medicine_rack"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.05
+        children [
+          Box {
+            size 0.8 3 0.1
+          }
+        ]
+      }
+      Pose {
+        translation -0.35 0 0.8
+        children [
+          Box {
+            size 0.1 3 1.6
+          }
+        ]
+      }
+      Pose {
+        translation 0 0 0.4
+        children [
+          Box {
+            size 0.7 3 0.04
+          }
+        ]
+      }
+      Pose {
+        translation 0 0 0.85
+        children [
+          Box {
+            size 0.7 3 0.04
+          }
+        ]
+      }
+      Pose {
+        translation 0 0 1.3
+        children [
+          Box {
+            size 0.7 3 0.04
+          }
+        ]
+      }
+    ]
+  }
+}
+MedicineBinInRack {
+  translation -0.14587133677359407 -1.1652896143446498 0.6069245651011415
+  rotation 4.663037663519184e-15 -2.874352499030251e-15 -0.9999999999999999 0.00605540469691883
+  name "bin_1"
+  label "METOLAR\\n25MG"
+}
+MedicineBinInRack {
+  translation 0.044591767010871725 -0.5975821634011131 0.6069245651011415
+  rotation 3.1479413844328894e-16 7.017045967926468e-16 -1 0.019569976401263182
+  name "bin_2"
+  label "MISOPAL\\n200MG"
+}
+MedicineBinInRack {
+  translation -0.1750074386156371 0.009762851970346861 0.6069261291796613
+  rotation -0.046638224181309834 0.7948741905864359 -0.6049792535159965 8.5972374568044e-05
+  name "bin_3"
+  label "SYNAC\\nAB"
+}
+MedicineBinInRack {
+  translation 0.04336024513782502 0.6038710677291708 0.6069245651011416
+  rotation 5.89727270298295e-16 -1.5970908925770965e-15 -0.9999999999999999 0.014130707211874071
+  name "bin_4"
+  label "MOVEX\\nPLUS"
+}
+MedicineBinInRack {
+  translation 0.05 1.17 0.6069245651011416
+  rotation -0.14914810088077884 0.01638086514002519 0.9886791750921637 1.5407699787739064e-16
+  name "bin_5"
+  label "NICOMNOL\\n3MG"
+}
+Robot {
+  translation 0.6645447661811308 0.5209244340952403 0.2107600568888536
+  rotation -2.1286825498759373e-17 6.914716652059137e-19 0.9999999999999999 3.0862548422485863
+  children [
+    Solid {
+      translation 0 0 0.1
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.25 0.25 0.25
+            }
+          }
+          geometry Box {
+            size 0.12 3.2 0.12
+          }
+        }
+      ]
+      name "rail_track"
+      boundingObject Box {
+        size 0.12 3.2 0.12
+      }
+    }
+    Solid {
+      translation 0 -1.5 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.3 0.3 0.3
+            }
+          }
+          geometry Box {
+            size 0.15 0.15 0.1
+          }
+        }
+      ]
+      name "rail_support_left"
+      boundingObject Box {
+        size 0.15 0.15 0.1
+      }
+    }
+    Solid {
+      translation 0 1.5 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.3 0.3 0.3
+            }
+          }
+          geometry Box {
+            size 0.15 0.15 0.1
+          }
+        }
+      ]
+      name "rail_support_right"
+      boundingObject Box {
+        size 0.15 0.15 0.1
+      }
+    }
+    SliderJoint {
+      jointParameters JointParameters {
+        position 0.6
+        axis 0 1 0
+        minStop -1.35
+        maxStop 1.35
+      }
+      device [
+        LinearMotor {
+          name "rail_motor"
+          maxForce 10000
+        }
+        PositionSensor {
+          name "rail_position"
+        }
+      ]
+      endPoint Solid {
+        translation 0 0.6 0.3
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.6 0.6 0.6
+              }
+            }
+            geometry Box {
+              size 0.35 0.35 0.25
+            }
+          }
+          Pose {
+            translation 0 0 0.35
+            children [
+              Shape {
+                appearance Appearance {
+                  material Material {
+                    diffuseColor 0.5 0.5 0.5
+                  }
+                }
+                geometry Box {
+                  size 0.25 0.25 0.7
+                }
+              }
+            ]
+          }
+          Robot {
+            translation 0 0 0.75
+            children [
+              Pose {
+                translation -0.0467 0.047 0.0252
+                rotation 1 0 0 -3.1415923071795864
+                children [
+                  DEF SCREW Group {
+                    children [
+                      Transform {
+                        scale 1.1 1.1 1.1
+                        children [
+                          Shape {
+                            appearance PBRAppearance {
+                              baseColorMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/old_steel/old_steel_base_color.jpg"
+                                ]
+                              }
+                              roughnessMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/old_steel/old_steel_roughness.jpg"
+                                ]
+                              }
+                              metalnessMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/old_steel/old_steel_metalness.jpg"
+                                ]
+                              }
+                              normalMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/old_steel/old_steel_normal.jpg"
+                                ]
+                              }
+                            }
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/screw.obj"
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                      DEF CYLINDER Pose {
+                        translation 0 0 0.02
+                        children [
+                          Shape {
+                            appearance PBRAppearance {
+                              baseColorMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/screw_thread/screw_thread_base_color.jpg"
+                                ]
+                              }
+                              roughnessMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/screw_thread/screw_thread_roughness.jpg"
+                                ]
+                              }
+                              normalMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/screw_thread/screw_thread_normal.jpg"
+                                ]
+                              }
+                              occlusionMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/screw_thread/screw_thread_occlusion.jpg"
+                                ]
+                              }
+                              textureTransform TextureTransform {
+                                rotation 1.5708
+                                scale 1.6 2
+                              }
+                            }
+                            geometry Cylinder {
+                              height 0.04
+                              radius 0.0044
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+              Pose {
+                translation -0.0467 -0.047 0.0252
+                rotation 1 0 0 -3.1415923071795864
+                children [
+                  USE SCREW
+                ]
+              }
+              Pose {
+                translation 0.0464 -0.047 0.0252
+                rotation 1 0 0 -3.1415923071795864
+                children [
+                  USE SCREW
+                ]
+              }
+              Pose {
+                translation 0.0464 0.047 0.0252
+                rotation 1 0 0 -3.1415923071795864
+                children [
+                  USE SCREW
+                ]
+              }
+              Shape {
+                appearance DEF METAL_APPEARANCE PBRAppearance {
+                  baseColor 0.6 0.6 0.6
+                  roughness 0.7
+                }
+                geometry Mesh {
+                  url [
+                    "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/base_link_0.obj"
+                  ]
+                }
+              }
+              Shape {
+                appearance DEF JOINT_APPEARANCE PBRAppearance {
+                  baseColor 0 0 0
+                  roughness 1
+                  metalness 0
+                }
+                geometry Mesh {
+                  url [
+                    "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/base_link_1.obj"
+                  ]
+                }
+              }
+              HingeJoint {
+                jointParameters HingeJointParameters {
+                  position -6.883365302688964e-05
+                  axis 0 0 1
+                  anchor 0 0 0.163
+                }
+                device [
+                  RotationalMotor {
+                    name "shoulder_pan_joint"
+                    maxVelocity 3.14
+                    minPosition -6.28318530718
+                    maxPosition 6.28318530718
+                    maxTorque 150
+                  }
+                  PositionSensor {
+                    name "shoulder_pan_joint_sensor"
+                  }
+                ]
+                endPoint Solid {
+                  translation 0 0 0.163
+                  rotation 0 0 -0.9999999999999999 6.883365570204654e-05
+                  children [
+                    Shape {
+                      appearance USE METAL_APPEARANCE
+                      geometry Mesh {
+                        url [
+                          "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/shoulder_link_0.obj"
+                        ]
+                      }
+                    }
+                    Shape {
+                      appearance USE JOINT_APPEARANCE
+                      geometry Mesh {
+                        url [
+                          "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/shoulder_link_1.obj"
+                        ]
+                      }
+                    }
+                    Shape {
+                      appearance PBRAppearance {
+                        baseColor 0.4902 0.678431 0.8
+                        roughness 0.4
+                        metalness 0
+                        normalMap ImageTexture {
+                          url [
+                            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/normal_0.jpg"
+                          ]
+                        }
+                        occlusionMap ImageTexture {
+                          url [
+                            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/occlusion_0.jpg"
+                          ]
+                        }
+                      }
+                      geometry Mesh {
+                        url [
+                          "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/shoulder_link_2.obj"
+                        ]
+                      }
+                    }
+                    Shape {
+                      appearance DEF SCREW_APPEARANCE PBRAppearance {
+                      }
+                      geometry Mesh {
+                        url [
+                          "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/shoulder_link_3.obj"
+                        ]
+                      }
+                    }
+                    HingeJoint {
+                      jointParameters HingeJointParameters {
+                        position -0.037049647751018926
+                        axis 0 1 0
+                        anchor 0 0.138 0
+                      }
+                      device [
+                        RotationalMotor {
+                          name "shoulder_lift_joint"
+                          maxVelocity 3.14
+                          minPosition -6.28318530718
+                          maxPosition 6.28318530718
+                          maxTorque 150
+                        }
+                        PositionSensor {
+                          name "shoulder_lift_joint_sensor"
+                        }
+                      ]
+                      endPoint Solid {
+                        translation 0 0.138 0
+                        rotation 0 0.9999999999999999 0 1.5337463522485368
+                        children [
+                          Shape {
+                            appearance PBRAppearance {
+                              baseColor 0.4902 0.678431 0.8
+                              roughness 0.4
+                              metalness 0
+                              normalMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/normal_1.jpg"
+                                ]
+                              }
+                              occlusionMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/occlusion_1.jpg"
+                                ]
+                              }
+                            }
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_0.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance USE SCREW_APPEARANCE
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_1.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance USE METAL_APPEARANCE
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_2.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance USE JOINT_APPEARANCE
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_3.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance PBRAppearance {
+                              baseColor 0.4902 0.678431 0.8
+                              roughness 0.4
+                              metalness 0
+                              normalMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/normal_2.jpg"
+                                ]
+                              }
+                              occlusionMap ImageTexture {
+                                url [
+                                  "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/occlusion_2.jpg"
+                                ]
+                              }
+                            }
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_4.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance USE SCREW_APPEARANCE
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_5.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance DEF METAL_APPEARANCE_LIGHT PBRAppearance {
+                              roughness 0.7
+                            }
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_6.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance USE JOINT_APPEARANCE
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_7.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance USE METAL_APPEARANCE
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_8.obj"
+                              ]
+                            }
+                          }
+                          Shape {
+                            appearance USE JOINT_APPEARANCE
+                            geometry Mesh {
+                              url [
+                                "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/upper_arm_link_9.obj"
+                              ]
+                            }
+                          }
+                          HingeJoint {
+                            jointParameters HingeJointParameters {
+                              position -0.0009766677624206555
+                              axis 0 1 0
+                              anchor 0 -0.131 0.425
+                            }
+                            device [
+                              RotationalMotor {
+                                name "elbow_joint"
+                                maxVelocity 3.14
+                                minPosition -3.14159265359
+                                maxPosition 3.14159265359
+                                maxTorque 150
+                              }
+                              PositionSensor {
+                                name "elbow_joint_sensor"
+                              }
+                            ]
+                            endPoint Solid {
+                              translation 0 -0.131 0.425
+                              rotation 0 -1 0 0.0009766677625827123
+                              children [
+                                Shape {
+                                  appearance USE METAL_APPEARANCE
+                                  geometry Mesh {
+                                    url [
+                                      "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/forearm_link_0.obj"
+                                    ]
+                                  }
+                                }
+                                Shape {
+                                  appearance USE METAL_APPEARANCE
+                                  geometry Mesh {
+                                    url [
+                                      "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/forearm_link_1.obj"
+                                    ]
+                                  }
+                                }
+                                Shape {
+                                  appearance USE JOINT_APPEARANCE
+                                  geometry Mesh {
+                                    url [
+                                      "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/forearm_link_2.obj"
+                                    ]
+                                  }
+                                }
+                                Shape {
+                                  appearance USE METAL_APPEARANCE_LIGHT
+                                  geometry Mesh {
+                                    url [
+                                      "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/forearm_link_3.obj"
+                                    ]
+                                  }
+                                }
+                                Shape {
+                                  appearance USE JOINT_APPEARANCE
+                                  geometry Mesh {
+                                    url [
+                                      "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/forearm_link_4.obj"
+                                    ]
+                                  }
+                                }
+                                Shape {
+                                  appearance PBRAppearance {
+                                    baseColor 0.4902 0.678431 0.8
+                                    roughness 0.4
+                                    metalness 0
+                                    normalMap ImageTexture {
+                                      url [
+                                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/normal_3.jpg"
+                                      ]
+                                    }
+                                    occlusionMap ImageTexture {
+                                      url [
+                                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/occlusion_3.jpg"
+                                      ]
+                                    }
+                                  }
+                                  geometry Mesh {
+                                    url [
+                                      "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/forearm_link_5.obj"
+                                    ]
+                                  }
+                                }
+                                Shape {
+                                  appearance USE SCREW_APPEARANCE
+                                  geometry Mesh {
+                                    url [
+                                      "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/forearm_link_6.obj"
+                                    ]
+                                  }
+                                }
+                                Shape {
+                                  appearance USE JOINT_APPEARANCE
+                                  geometry Mesh {
+                                    url [
+                                      "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/forearm_link_7.obj"
+                                    ]
+                                  }
+                                }
+                                HingeJoint {
+                                  jointParameters HingeJointParameters {
+                                    position 0.02038965407580622
+                                    axis 0 1 0
+                                    anchor 0 0 0.392
+                                  }
+                                  device [
+                                    RotationalMotor {
+                                      name "wrist_1_joint"
+                                      maxVelocity 6.28
+                                      minPosition -6.28318530718
+                                      maxPosition 6.28318530718
+                                      maxTorque 28
+                                    }
+                                    PositionSensor {
+                                      name "wrist_1_joint_sensor"
+                                    }
+                                  ]
+                                  endPoint Solid {
+                                    translation 0 0 0.392
+                                    rotation 0 1 0 1.5911856540754024
+                                    children [
+                                      Shape {
+                                        appearance USE METAL_APPEARANCE
+                                        geometry Mesh {
+                                          url [
+                                            "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_1_link_0.obj"
+                                          ]
+                                        }
+                                      }
+                                      Shape {
+                                        appearance PBRAppearance {
+                                          baseColor 0.4902 0.678431 0.8
+                                          roughness 0.4
+                                          metalness 0
+                                          normalMap ImageTexture {
+                                            url [
+                                              "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/normal_4.jpg"
+                                            ]
+                                          }
+                                          occlusionMap ImageTexture {
+                                            url [
+                                              "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/occlusion_4.jpg"
+                                            ]
+                                          }
+                                        }
+                                        geometry Mesh {
+                                          url [
+                                            "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_1_link_1.obj"
+                                          ]
+                                        }
+                                      }
+                                      Shape {
+                                        appearance USE SCREW_APPEARANCE
+                                        geometry Mesh {
+                                          url [
+                                            "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_1_link_2.obj"
+                                          ]
+                                        }
+                                      }
+                                      Shape {
+                                        appearance USE JOINT_APPEARANCE
+                                        geometry Mesh {
+                                          url [
+                                            "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_1_link_3.obj"
+                                          ]
+                                        }
+                                      }
+                                      HingeJoint {
+                                        jointParameters HingeJointParameters {
+                                          position -5.0496773015294014e-05
+                                          axis 0 0 1
+                                          anchor 0 0.127 0
+                                        }
+                                        device [
+                                          RotationalMotor {
+                                            name "wrist_2_joint"
+                                            maxVelocity 6.28
+                                            minPosition -6.28318530718
+                                            maxPosition 6.28318530718
+                                            maxTorque 28
+                                          }
+                                          PositionSensor {
+                                            name "wrist_2_joint_sensor"
+                                          }
+                                        ]
+                                        endPoint Solid {
+                                          translation 0 0.127 0
+                                          rotation 0 0 -0.9999999999999999 5.049677046880634e-05
+                                          children [
+                                            Shape {
+                                              appearance USE METAL_APPEARANCE
+                                              geometry Mesh {
+                                                url [
+                                                  "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_2_link_0.obj"
+                                                ]
+                                              }
+                                            }
+                                            Shape {
+                                              appearance PBRAppearance {
+                                                baseColor 0.4902 0.678431 0.8
+                                                roughness 0.4
+                                                metalness 0
+                                                normalMap ImageTexture {
+                                                  url [
+                                                    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/normal_5.jpg"
+                                                  ]
+                                                }
+                                                occlusionMap ImageTexture {
+                                                  url [
+                                                    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e/textures/occlusion_5.jpg"
+                                                  ]
+                                                }
+                                              }
+                                              geometry Mesh {
+                                                url [
+                                                  "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_2_link_1.obj"
+                                                ]
+                                              }
+                                            }
+                                            Shape {
+                                              appearance USE SCREW_APPEARANCE
+                                              geometry Mesh {
+                                                url [
+                                                  "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_2_link_2.obj"
+                                                ]
+                                              }
+                                            }
+                                            Shape {
+                                              appearance USE JOINT_APPEARANCE
+                                              geometry Mesh {
+                                                url [
+                                                  "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_2_link_3.obj"
+                                                ]
+                                              }
+                                            }
+                                            HingeJoint {
+                                              jointParameters HingeJointParameters {
+                                                position -9.011540568873127e-06
+                                                axis 0 1 0
+                                                anchor 0 0 0.1
+                                              }
+                                              device [
+                                                RotationalMotor {
+                                                  name "wrist_3_joint"
+                                                  maxVelocity 6.28
+                                                  minPosition -6.28318530718
+                                                  maxPosition 6.28318530718
+                                                  maxTorque 28
+                                                }
+                                                PositionSensor {
+                                                  name "wrist_3_joint_sensor"
+                                                }
+                                              ]
+                                              endPoint Solid {
+                                                translation 0 0 0.1
+                                                rotation 0 -1 0 9.01154422228284e-06
+                                                children [
+                                                  Shape {
+                                                    appearance USE METAL_APPEARANCE
+                                                    geometry Mesh {
+                                                      url [
+                                                        "/Users/adma/Documents/capstone/webotscapstoneAdithya/protos/UR5e/meshes/wrist_3_link_0.obj"
+                                                      ]
+                                                    }
+                                                  }
+                                                  Pose {
+                                                    translation 0 0.1 0
+                                                  }
+                                                ]
+                                                name "wrist_3_link"
+                                                boundingObject Group {
+                                                  children [
+                                                    Pose {
+                                                      translation 0 0.07 0
+                                                      rotation 1 0 0 -1.57079632679
+                                                      children [
+                                                        Cylinder {
+                                                          height 0.048
+                                                          radius 0.038
+                                                        }
+                                                      ]
+                                                    }
+                                                    Pose {
+                                                      translation 0 0.09 0
+                                                      rotation 1 0 0 -1.57079632679
+                                                      children [
+                                                        Cylinder {
+                                                          height 0.018
+                                                          radius 0.032
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                                physics Physics {
+                                                  density -1
+                                                  mass 0.365
+                                                  centerOfMass [
+                                                    0 0.071 0
+                                                  ]
+                                                }
+                                                linearVelocity -1.688300265928073e-05 1.2048540300183705e-05 -5.542450157439289e-05
+                                                angularVelocity -7.002147938493103e-05 -4.014195422505666e-05 -0.0006208296243796817
+                                              }
+                                            }
+                                          ]
+                                          name "wrist_2_link"
+                                          boundingObject Group {
+                                            children [
+                                              Pose {
+                                                translation 0 -0.001 0.0995
+                                                rotation 1 0 0 -1.57079632679
+                                                children [
+                                                  Cylinder {
+                                                    height 0.108
+                                                    radius 0.04
+                                                  }
+                                                ]
+                                              }
+                                              Pose {
+                                                translation 0 -0.001 0.0676
+                                                children [
+                                                  Cylinder {
+                                                    height 0.043
+                                                    radius 0.038
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                          physics Physics {
+                                            density -1
+                                            mass 1.3
+                                            centerOfMass [
+                                              0 0 0.1
+                                            ]
+                                          }
+                                          linearVelocity 1.2476487764475549e-06 3.623114905468407e-05 -6.133659997584079e-05
+                                          angularVelocity -6.648223519629936e-05 5.147639561814041e-06 -0.0006235484228603225
+                                        }
+                                      }
+                                    ]
+                                    name "wrist_1_link"
+                                    boundingObject Group {
+                                      children [
+                                        Pose {
+                                          translation 0 0.089 0
+                                          rotation 1 0 0 -1.57079632679
+                                          children [
+                                            Cylinder {
+                                              height 0.086
+                                              radius 0.038
+                                            }
+                                          ]
+                                        }
+                                        Pose {
+                                          translation 0 0.126 0
+                                          children [
+                                            Cylinder {
+                                              height 0.112
+                                              radius 0.038
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                    physics Physics {
+                                      density -1
+                                      mass 1.37
+                                      centerOfMass [
+                                        0 0.127 0
+                                      ]
+                                    }
+                                    linearVelocity -1.3372800001678643e-05 0.0001494447628289273 -6.366265663191159e-05
+                                    angularVelocity -5.2086022011954436e-05 7.238479162979491e-06 -0.0006672941566901474
+                                  }
+                                }
+                              ]
+                              name "forearm_link"
+                              boundingObject Group {
+                                children [
+                                  Pose {
+                                    translation 0 0 0.207
+                                    children [
+                                      Cylinder {
+                                        height 0.36
+                                        radius 0.038
+                                      }
+                                    ]
+                                  }
+                                  Pose {
+                                    translation 0 -0.001 0.39
+                                    rotation 1 0 0 -1.57079632679
+                                    children [
+                                      Cylinder {
+                                        height 0.109
+                                        radius 0.039
+                                      }
+                                    ]
+                                  }
+                                  Pose {
+                                    translation 0 0.06 0
+                                    rotation 1 0 0 1.57079632679
+                                    children [
+                                      Capsule {
+                                        height 0.05
+                                        radius 0.058
+                                        subdivision 16
+                                      }
+                                    ]
+                                  }
+                                  Pose {
+                                    translation 0 0 0.07
+                                    children [
+                                      Capsule {
+                                        height 0.1
+                                        radius 0.04
+                                        subdivision 16
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                              physics Physics {
+                                density -1
+                                mass 2.846
+                                centerOfMass [
+                                  0 0 0.15
+                                ]
+                              }
+                              linearVelocity 4.8791382504794366e-05 8.87944912144193e-05 -2.874670507551546e-05
+                              angularVelocity -4.7181557921538465e-05 -0.00017912621485555752 -0.0006769538345462438
+                            }
+                          }
+                        ]
+                        name "upper_arm_link"
+                        boundingObject Group {
+                          children [
+                            Pose {
+                              translation 0 0 0.22
+                              children [
+                                Cylinder {
+                                  height 0.407
+                                  radius 0.059
+                                }
+                              ]
+                            }
+                            Pose {
+                              rotation 1 0 0 -1.57079632679
+                              children [
+                                Cylinder {
+                                  height 0.133
+                                  radius 0.059
+                                }
+                              ]
+                            }
+                            Pose {
+                              translation 0 -0.005 0.424
+                              rotation 1 0 0 -1.57079632679
+                              children [
+                                Cylinder {
+                                  height 0.149
+                                  radius 0.059
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                        physics Physics {
+                          density -1
+                          mass 8.058
+                          centerOfMass [
+                            0 0 0.2125
+                          ]
+                        }
+                        linearVelocity -7.434113951788651e-05 -5.395080896257303e-05 2.7629675076574767e-06
+                        angularVelocity -2.4490087699333443e-05 -1.531788050480765e-05 -0.000728612727881622
+                      }
+                    }
+                  ]
+                  name "shoulder_link"
+                  boundingObject Group {
+                    children [
+                      Pose {
+                        children [
+                          Cylinder {
+                            height 0.135
+                            radius 0.059
+                          }
+                        ]
+                      }
+                      Pose {
+                        translation 0 0.03 0
+                        rotation 1 0 0 -1.57079632679
+                        children [
+                          Cylinder {
+                            height 0.093
+                            radius 0.059
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                  physics Physics {
+                    density -1
+                    mass 3.761
+                    centerOfMass [
+                      0 -0.02561 0.00193
+                    ]
+                  }
+                  linearVelocity 3.627580368708799e-05 -0.00010834692903918422 2.015122082376541e-06
+                  angularVelocity -1.200650968933575e-05 2.9938167726696146e-07 -0.0008231841050726526
+                }
+              }
+            ]
+            name "UR5e"
+            model "UR5e"
+            boundingObject Pose {
+              translation 0 0 0.05
+              children [
+                Cylinder {
+                  height 0.1
+                  radius 0.076
+                }
+              ]
+            }
+          }
+          Camera {
+            translation 0.15 0 0.9
+            rotation 0 1 0 1.5708
+            name "bin_camera"
+            width 640
+            height 480
+            far 5
+          }
+        ]
+        name "mobile_carriage"
+        boundingObject Group {
+          children [
+            Box {
+              size 0.35 0.35 0.25
+            }
+            Pose {
+              translation 0 0 0.35
+              children [
+                Box {
+                  size 0.25 0.25 0.7
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+  name "medicine_picker_robot"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+  physics Physics {
+    density -1
+    mass 200
+  }
+  controller "medicine_picker"
+  linearVelocity -3.344261175897469e-19 -1.1709504584407435e-17 -2.1885621975002844e-06
+  angularVelocity 2.728484105318789e-17 2.728484105318727e-17 9.659051327882773e-19
+}
+R1RailRobot {
+  hidden position_0_0 -2.9515735300732416e-05
+  hidden linearVelocity_0 0.002646554028950446 0.0004981184864899444 -0.00012874749822343545
+  hidden angularVelocity_0 5.244166013404246e-06 -0.009312444391859787 0.00013828955111399736
+  hidden translation_2 -2.9515735300732416e-05 0 0
+  hidden linearVelocity_2 0.002606019154621142 0.0004986415690898763 -0.00013616182931657837
+  hidden angularVelocity_2 4.840476558492519e-06 -0.009313829423313057 0.00013847847916954596
+  hidden position_3_0 1.9698717867274e-05
+  hidden rotation_4 0 0 1 1.9698726418213017e-05
+  hidden position_4_0 5.719313961922139e-05
+  hidden rotation_5 0 1 0 1.570853193139614
+  hidden position_5_0 1.3216955746277534e-05
+  hidden rotation_6 0 1 0 1.3216951984692843e-05
+  hidden position_6_0 1.3590689318781626e-06
+  hidden rotation_7 0 1 0 1.5707973590689293
+  hidden position_7_0 3.1949919711264577e-07
+  hidden rotation_8 0 0 1 3.1959430261741937e-07
+  hidden position_8_0 8.563081055606665e-08
+  hidden rotation_9 0 1 0 8.429369702178807e-08
+  translation 2.242903809744762 -1.3736722520566265 -0.027732241473652178
+  rotation -0.10735878031985041 -0.17514143918969094 0.9786723499551819 1.502425640738353
+}

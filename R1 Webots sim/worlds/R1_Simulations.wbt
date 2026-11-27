@@ -1,0 +1,43 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/R1RailRobot.proto"
+EXTERNPROTO "../protos/Shelves.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.27595999553858835 0.3635517212526035 -0.8897618933381063 1.347295795461592
+  position -2.5718203644712725 9.776552050551823 6.50555192875856
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 10 10
+}
+Shelves {
+  translation 1 1 0.01
+  rotation 0 0 1 -2.353595307179586
+}
+R1RailRobot {
+  hidden position_0_0 0.00010129597725779457
+  hidden translation_2 0.00010129597725779457 0 0
+  hidden position_3_0 0.3512314803578962
+  hidden rotation_4 0 0 1 0.3512314803578961
+  hidden position_4_0 -1.0240343073105402
+  hidden rotation_5 0 1 0 0.5467616926894595
+  hidden position_5_0 1.822092625246634
+  hidden rotation_6 0 1 0 1.8220926252466338
+  hidden position_6_0 -0.4413418266641543
+  hidden rotation_7 0 1 0 1.1294541733358459
+  hidden position_7_0 0.00013548864370112524
+  hidden rotation_8 0 0 1 0.00013548864409192014
+  hidden position_8_0 -0.00013215413181024658
+  hidden rotation_9 0 -1 0 0.00013215413018780877
+  translation -2.2591279244506337 0.3905437210162934 0.1432788006950306
+  rotation 0.4059280385205583 -0.31641504633777784 0.8573820303656439 0.23481426305090922
+}
