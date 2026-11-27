@@ -1,0 +1,159 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  FPS 30
+}
+Viewpoint {
+  orientation 0.016649003530752576 0.005232538156285794 0.9998477040159045 3.6802799826816712
+  position 3.317401948433237 1.0889975241314436 0.6860475960050586
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 4 4
+}
+DEF MEDICINE_SHELF Solid {
+  translation 0 0 0.06
+  children [
+    Pose {
+      translation -0.19 0 0.4
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.15 0.15 0.15
+            }
+          }
+          geometry Box {
+            size 0.02 0.6 0.8
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.1 -0.29 0.4
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.15 0.15 0.15
+            }
+          }
+          geometry Box {
+            size 0.2 0.02 0.8
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.1 0.29 0.4
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.15 0.15 0.15
+            }
+          }
+          geometry Box {
+            size 0.2 0.02 0.8
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.1 0 0.79
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.15 0.15 0.15
+            }
+          }
+          geometry Box {
+            size 0.2 0.6 0.02
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.1 0 0.01
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.15 0.15 0.15
+            }
+          }
+          geometry Box {
+            size 0.2 0.6 0.02
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.1 0 0.25
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.2 0.2 0.2
+            }
+          }
+          geometry Box {
+            size 0.18 0.58 0.02
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.1 0 0.52
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.2 0.2 0.2
+            }
+          }
+          geometry Box {
+            size 0.18 0.58 0.02
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.12 0 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.3 0.3 0.3
+            }
+          }
+          geometry Box {
+            size 0.06 0.6 0.1
+          }
+        }
+      ]
+    }
+  ]
+  name "medicine_shelf"
+  boundingObject Group {
+    children [
+      Pose {
+        translation -0.1 0 0.4
+        children [
+          Box {
+            size 0.2 0.6 0.8
+          }
+        ]
+      }
+    ]
+  }
+}

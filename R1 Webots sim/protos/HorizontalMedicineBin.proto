@@ -1,0 +1,90 @@
+#VRML_SIM R2025a utf8
+PROTO HorizontalMedicineBin [
+  field SFVec3f    translation 0 0 0
+  field SFRotation rotation    0 1 0 0
+  field SFString   name         "medicine_bin"
+  field SFString   label        "MEDICINE"
+  field SFColor    binColor     0.1 0.3 0.8
+  field SFFloat    width        0.25
+  field SFFloat    length       0.35
+  field SFFloat    height       0.12
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      # Main bin body (horizontal box)
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor IS binColor
+            emissiveColor 0.02 0.05 0.15
+          }
+        }
+        geometry Box {
+          size IS width IS length IS height
+        }
+      }
+      # White label on top
+      Transform {
+        translation 0 0.061 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 1 1 1
+                emissiveColor 0.9 0.9 0.9
+              }
+            }
+            geometry Box {
+              size 0.2 0.001 0.08
+            }
+          }
+        ]
+      }
+      # Label text on top
+      Transform {
+        translation 0 0.065 0
+        rotation 1 0 0 -1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0
+              }
+            }
+            geometry Text {
+              string IS label
+              fontFamily "Arial"
+              size 0.02
+            }
+          }
+        ]
+      }
+      # Front opening (darker section)
+      Transform {
+        translation 0 0.03 0.15
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.05 0.15 0.4
+              }
+            }
+            geometry Box {
+              size 0.22 0.08 0.05
+            }
+          }
+        ]
+      }
+    ]
+    boundingObject Box {
+      size IS width IS length IS height
+    }
+    physics Physics {
+      density 300
+    }
+  }
+}

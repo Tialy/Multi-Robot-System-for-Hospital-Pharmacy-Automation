@@ -1,0 +1,33 @@
+#VRML_SIM R2025a utf8
+
+PROTO MedicineBox [
+  field SFVec3f translation 0 0 0
+  field SFColor color 1 0 0
+]
+{
+  Solid {
+    translation IS translation
+    name "MedicineBox"
+
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor IS color
+          }
+        }
+        geometry Box {
+          size 0.15 0.03 0.08
+        }
+      }
+    ]
+
+    boundingObject Box {
+      size 0.15 0.03 0.08
+    }
+
+    physics Physics {
+      mass 0.05
+    }
+  }
+}

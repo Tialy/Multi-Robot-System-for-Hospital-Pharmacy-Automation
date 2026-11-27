@@ -1,0 +1,48 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "Bin.proto"
+
+PROTO PharmacyRack [
+  field SFVec3f translation 0 0 0
+]
+{
+  Solid {
+    translation IS translation
+
+    children [
+
+      # frame
+      Shape {
+        appearance Appearance {
+          material Material { diffuseColor 0.6 0.6 0.6 }
+        }
+        geometry Box { size 1.2 1.6 0.5 }
+      }
+
+      # shelf levels
+      Transform { translation 0 0.4 0 children [ Shape { geometry Box { size 1.2 0.02 0.5 } } ] }
+      Transform { translation 0 0 0 children [ Shape { geometry Box { size 1.2 0.02 0.5 } } ] }
+      Transform { translation 0 -0.4 0 children [ Shape { geometry Box { size 1.2 0.02 0.5 } } ] }
+
+      # bins row 1
+      Bin { translation -0.4 0.35 0 }
+      Bin { translation 0 0.35 0 }
+      Bin { translation 0.4 0.35 0 }
+
+      # bins row 2
+      Bin { translation -0.4 -0.05 0 }
+      Bin { translation 0 -0.05 0 }
+      Bin { translation 0.4 -0.05 0 }
+
+      # bins row 3
+      Bin { translation -0.4 -0.45 0 }
+      Bin { translation 0 -0.45 0 }
+      Bin { translation 0.4 -0.45 0 }
+    ]
+
+    boundingObject Box {
+      size 1.2 1.6 0.5
+    }
+
+    physics NULL
+  }
+}

@@ -1,0 +1,90 @@
+#VRML_SIM R2025a utf8
+
+PROTO MedicineBinRack [
+  field SFVec3f    translation 0 0 0
+  field SFRotation rotation    0 1 0 0
+  field SFString   name         "medicine_bin"
+  field SFString   label        "MEDICINE"
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      # Main bin body
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.1 0.3 0.8
+            emissiveColor 0.02 0.05 0.15
+          }
+        }
+        geometry Box {
+          size 0.2 0.55 0.25
+        }
+      }
+      
+      # White label on front
+      Transform {
+        translation 0.101 0 0.08
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 1 1 1
+                emissiveColor 0.9 0.9 0.9
+              }
+            }
+            geometry Box {
+              size 0.002 0.45 0.08
+            }
+          }
+        ]
+      }
+      
+      # Label text
+      Transform {
+        translation 0.103 0 0.08
+        rotation 0 1 0 1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0
+              }
+            }
+            geometry Text {
+              string IS label
+              fontFamily "Arial"
+              size 0.025
+            }
+          }
+        ]
+      }
+      
+      # Front opening (darker)
+      Transform {
+        translation 0.08 0 -0.02
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.05 0.15 0.4
+              }
+            }
+            geometry Box {
+              size 0.04 0.5 0.18
+            }
+          }
+        ]
+      }
+    ]
+    boundingObject Box {
+      size 0.2 0.55 0.25
+    }
+    physics Physics {
+      density 300
+    }
+  }
+}

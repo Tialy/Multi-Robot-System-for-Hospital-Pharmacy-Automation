@@ -1,0 +1,66 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/MedicineBinInRack.proto"
+EXTERNPROTO "../protos/SingleMedicineRack.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  FPS 30
+  contactProperties [
+    ContactProperties {
+      material1 "rack"
+      material2 "bin"
+      coulombFriction [
+        0.8
+      ]
+    }
+  ]
+}
+Viewpoint {
+  orientation -0.20254383151465838 0.1303344690090056 0.9705611379524229 2.3179664237365367
+  position 6.232983274447821 -6.164112763151337 5.2590039690268835
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  rotation 0 0 1 -0.261795307179586
+  floorSize 12 12
+}
+SingleMedicineRack {
+  rotation 0 0 1 4.07987e-06
+}
+MedicineBinInRack {
+  translation 0.05 -1.17 0.6069245648400479
+  rotation 0.48757427639690537 0.8708748742644552 -0.0620344933960399 4.153996083470935e-17
+  name "bin_1"
+  label "METOLAR\\n25MG"
+}
+MedicineBinInRack {
+  translation 0.05 -0.6 0.6069245648400479
+  rotation 0.18584950668748848 0.9701257417514604 0.1559359036758237 3.772372901205018e-17
+  name "bin_2"
+  label "MISOPAL\\n200MG"
+}
+MedicineBinInRack {
+  translation 0.05 -2.632031402276886e-18 0.6069245648400479
+  rotation 0.18584950668748848 0.9701257417514604 0.1559359036758237 3.772372901205018e-17
+  name "bin_3"
+  label "SYNAC\\nAB"
+}
+MedicineBinInRack {
+  translation 0.05 0.6 0.6069245648400479
+  rotation 0.18584950668748848 0.9701257417514604 0.1559359036758237 3.772372901205018e-17
+  name "bin_4"
+  label "MOVEX\\nPLUS"
+}
+MedicineBinInRack {
+  translation 0.05 1.17 0.606924564840048
+  rotation -1.07362e-16 3.03872e-17 1 0.261799
+  name "bin_5"
+  label "NICOMNOL\\n3MG"
+}

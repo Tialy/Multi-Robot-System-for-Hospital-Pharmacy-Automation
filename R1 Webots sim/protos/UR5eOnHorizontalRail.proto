@@ -1,0 +1,123 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+
+PROTO UR5eOnHorizontalRail [
+  field SFVec3f translation 0 0 0
+  field SFRotation rotation 0 1 0 0
+  field SFString name "ur5e_horizontal_rail"
+  field SFString controller "ur5e_horizontal_picker"
+]
+{
+  Robot {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    controller IS controller
+    children [
+      # ================= HORIZONTAL RAIL TRACK =================
+      # Fixed rail running along Y-axis (left-right along shelf)
+      Solid {
+        translation 0 0 0.05
+        name "rail_track"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.3 0.3 0.3
+              }
+            }
+            geometry Box {
+              size 0.06 2.2 0.06
+            }
+          }
+        ]
+        boundingObject Box {
+          size 0.06 2.2 0.06
+        }
+      }
+      physics NULL
+      
+      # ================= SLIDER JOINT (Y-AXIS MOVEMENT) =================
+      SliderJoint {
+        jointParameters JointParameters {
+          axis 0 1 0
+          minStop -0.95
+          maxStop 0.95
+        }
+        device [
+          LinearMotor {
+            name "rail_motor"
+            maxForce 5000
+          }
+          PositionSensor {
+            name "rail_position_sensor"
+          }
+        ]
+        endPoint Solid {
+          translation 0 0 0.15
+          name "carriage"
+          children [
+            # Carriage platform (base that sits on rail)
+            Shape {
+              appearance Appearance {
+                material Material {
+                  diffuseColor 0.6 0.6 0.6
+                }
+              }
+              geometry Box {
+                size 0.25 0.25 0.15
+              }
+            }
+            
+            # Vertical support post (lifts UR5e higher)
+            Transform {
+              translation 0 0 0.15
+              children [
+                Shape {
+                  appearance Appearance {
+                    material Material {
+                      diffuseColor 0.5 0.5 0.5
+                    }
+                  }
+                  geometry Box {
+                    size 0.15 0.15 0.3
+                  }
+                }
+              ]
+            }
+            
+            # UR5e Robot mounted on top
+            # Positioned to reach UP and INTO the shelf bins
+            UR5e {
+              translation 0 0 0.35
+              rotation 0 0 1 0
+              controller ""
+              selfCollision FALSE
+            }
+            
+            # Camera for bin detection
+            Camera {
+              translation 0.1 0 0.4
+              rotation 0 1 0 1.5708
+              name "bin_camera"
+              width 640
+              height 480
+            }
+          ]
+          boundingObject Box {
+            size 0.25 0.25 0.15
+          }
+          physics Physics {
+            mass 60
+          }
+        }
+      }
+    ]
+    boundingObject Box {
+      size 0.3 0.3 0.3
+    }
+    physics Physics {
+      mass 120
+    }
+  }
+}

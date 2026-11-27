@@ -1,0 +1,123 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  contactProperties [
+    ContactProperties {
+      material1 "shelf"
+      material2 "bin"
+      coulombFriction [
+        0.8
+      ]
+    }
+  ]
+}
+Viewpoint {
+  orientation 0.2650387428193714 0.019590216138939964 -0.9640387379334694 2.6540708263124655
+  position 7.057404370860444 4.047552290689364 5.604392810985009
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0 0 -1.54
+  floorSize 8 8
+}
+HorizontalShelfUnit {
+  name "medicine_shelf_horizontal"
+}
+Solid {
+  translation -1.5 0.4 0
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.3 0.3 0.3
+        }
+      }
+      geometry Box {
+        size 0.1 0.8 3
+      }
+    }
+  ]
+  name "rail_base"
+  boundingObject Box {
+    size 0.1 0.8 3
+  }
+}
+Robot {
+  translation -1.5 0.8 0
+  children [
+    Solid {
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.7 0.7 0.7
+            }
+          }
+          geometry Box {
+            size 0.3 0.1 0.4
+          }
+        }
+      ]
+      name "carriage"
+      boundingObject Box {
+        size 0.3 0.1 0.4
+      }
+    }
+    SliderJoint {
+      jointParameters JointParameters {
+        minStop -1.4
+        maxStop 1.4
+      }
+      device [
+        LinearMotor {
+          name "rail_motor"
+          maxForce 1000
+        }
+        PositionSensor {
+          name "rail_position_sensor"
+        }
+      ]
+      endPoint Solid {
+        translation 0.4 0 0
+        rotation 0 1 0 1.5708
+        children [
+          UR5e {
+            controller "ur5e_medicine_picker"
+            selfCollision FALSE
+          }
+        ]
+        name "ur5e_mount"
+        boundingObject Box {
+          size 0.2 0.2 0.2
+        }
+        physics Physics {
+          density 500
+        }
+      }
+    }
+    Camera {
+      translation 0.2 0.3 0
+      rotation 0 1 0 1.5708
+      name "shelf_camera"
+      width 640
+      height 480
+    }
+  ]
+  name "ur5e_picker"
+  boundingObject Box {
+    size 0.3 0.1 0.4
+  }
+  physics Physics {
+    density 500
+  }
+  controller "ur5e_medicine_picker"
+}

@@ -1,0 +1,132 @@
+#VRML_SIM R2025a utf8
+# MedicineBinInRack.proto
+# Open-top bin: 4 walls + floor, no lid.
+# Arm enters from the top to pick the medicine strip inside.
+
+PROTO MedicineBinInRack [
+  field SFVec3f    translation    0 0 0
+  field SFRotation rotation       0 1 0 0
+  field SFString   name           "medicine_bin"
+  field SFColor    medicineColor  0.8 0.1 0.1
+]
+{
+  Solid {
+    translation IS translation
+    rotation    IS rotation
+    name        IS name
+    children [
+
+      # ── FLOOR ─────────────────────────────────────────────────────────────
+      Transform {
+        translation 0 0 -0.17
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.10 0.30 0.80 }
+            }
+            geometry Box { size 0.28 0.36 0.02 }
+          }
+        ]
+      }
+
+      # ── BACK WALL (away from robot) ────────────────────────────────────────
+      Transform {
+        translation -0.13 0 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.10 0.30 0.80 }
+            }
+            geometry Box { size 0.02 0.36 0.34 }
+          }
+        ]
+      }
+
+      # ── FRONT WALL (toward robot) – half-height so arm clears easily ───────
+      Transform {
+        translation 0.13 0 -0.08
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.10 0.30 0.80 }
+            }
+            geometry Box { size 0.02 0.36 0.18 }
+          }
+        ]
+      }
+
+      # ── LEFT SIDE WALL ─────────────────────────────────────────────────────
+      Transform {
+        translation 0 -0.17 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.08 0.22 0.65 }
+            }
+            geometry Box { size 0.28 0.02 0.34 }
+          }
+        ]
+      }
+
+      # ── RIGHT SIDE WALL ────────────────────────────────────────────────────
+      Transform {
+        translation 0  0.17 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.08 0.22 0.65 }
+            }
+            geometry Box { size 0.28 0.02 0.34 }
+          }
+        ]
+      }
+
+      # ── MEDICINE STRIP (lies flat inside bin, visible from above) ──────────
+      Transform {
+        translation 0 0 -0.07
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor IS medicineColor }
+            }
+            geometry Box { size 0.18 0.28 0.014 }
+          }
+        ]
+      }
+
+      # ── FOIL HIGHLIGHT on strip ────────────────────────────────────────────
+      Transform {
+        translation 0 0 -0.063
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor  0.85 0.85 0.85
+                shininess     0.90
+                specularColor 1 1 1
+              }
+            }
+            geometry Box { size 0.16 0.12 0.003 }
+          }
+        ]
+      }
+
+      # ── WHITE LABEL on front wall ──────────────────────────────────────────
+      Transform {
+        translation 0.132 0 -0.05
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 1 1 1 }
+            }
+            geometry Box { size 0.002 0.26 0.10 }
+          }
+        ]
+      }
+
+    ]  # end children
+
+    boundingObject Box { size 0.28 0.36 0.34 }
+    physics Physics { density 200 }
+  }
+}

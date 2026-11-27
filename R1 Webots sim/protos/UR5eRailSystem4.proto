@@ -1,0 +1,330 @@
+#VRML_SIM R2025a utf8
+# UR5eRailSystem.proto
+# Rail + embedded UR5e arm + VacuumGripper on tool0.
+# No camera (removed for simplicity).
+# Arm picks from open-top bins by approaching from above.
+
+PROTO UR5eRailSystem [
+  field SFVec3f    translation  0 0 0
+  field SFRotation rotation     0 1 0 0
+  field SFString   name         "ur5e_rail_system"
+  field SFString   controller   "medicine_picker"
+]
+{
+  Robot {
+    translation IS translation
+    rotation    IS rotation
+    name        IS name
+    controller  IS controller
+    children [
+
+      # ── RAIL TRACK (static) ────────────────────────────────────────────────
+      Solid {
+        translation 0 0 0.10
+        name "rail_track"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.25 0.25 0.25 }
+            }
+            geometry Box { size 0.12 2.70 0.12 }
+          }
+        ]
+        boundingObject Box { size 0.12 2.70 0.12 }
+      }
+
+      Solid {
+        translation 0 -1.30 0.05
+        name "rail_support_left"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.30 0.30 0.30 }
+            }
+            geometry Box { size 0.15 0.15 0.10 }
+          }
+        ]
+        boundingObject Box { size 0.15 0.15 0.10 }
+      }
+
+      Solid {
+        translation 0 1.30 0.05
+        name "rail_support_right"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0.30 0.30 0.30 }
+            }
+            geometry Box { size 0.15 0.15 0.10 }
+          }
+        ]
+        boundingObject Box { size 0.15 0.15 0.10 }
+      }
+
+      # ── SLIDER JOINT ───────────────────────────────────────────────────────
+      SliderJoint {
+        jointParameters JointParameters {
+          axis    0 1 0
+          minStop -1.20
+          maxStop  1.20
+        }
+        device [
+          LinearMotor    { name "rail_motor"    maxForce 10000 }
+          PositionSensor { name "rail_position" }
+        ]
+
+        endPoint Solid {
+          translation 0 0 0.30
+          name "mobile_carriage"
+          children [
+
+            # Carriage box
+            Shape {
+              appearance Appearance {
+                material Material { diffuseColor 0.60 0.60 0.60 }
+              }
+              geometry Box { size 0.35 0.35 0.25 }
+            }
+
+            # Mounting column (top at Z=0.825 in carriage frame)
+            Transform {
+              translation 0 0 0.45
+              children [
+                Shape {
+                  appearance Appearance {
+                    material Material { diffuseColor 0.50 0.50 0.50 }
+                  }
+                  geometry Box { size 0.20 0.20 0.70 }
+                }
+              ]
+            }
+
+            # ── ARM BASE MOUNT ─────────────────────────────────────────────
+            # Rotated 90° around world-Z:
+            #   J1 =  0.00  → arm faces +Y
+            #   J1 = -1.57  → arm faces -X (toward rack)
+            Transform {
+              translation 0 0 0.825
+              rotation 0 0 1 1.5708
+              children [
+
+                # J1 shoulder_pan
+                HingeJoint {
+                  jointParameters HingeJointParameters {
+                    axis 0 0 1   minStop -6.28   maxStop 6.28
+                  }
+                  device [
+                    RotationalMotor { name "shoulder_pan_joint"  maxVelocity 2.094  maxTorque 150 }
+                    PositionSensor  { name "shoulder_pan_joint_sensor" }
+                  ]
+                  endPoint Solid {
+                    name "shoulder_link"
+                    translation 0 0 0.162
+                    children [
+                      Shape {
+                        appearance Appearance { material Material { diffuseColor 0.18 0.18 0.72 } }
+                        geometry Cylinder { radius 0.056 height 0.044 }
+                      }
+
+                      # J2 shoulder_lift
+                      HingeJoint {
+                        jointParameters HingeJointParameters {
+                          axis 0 1 0   minStop -6.28   maxStop 6.28
+                        }
+                        device [
+                          RotationalMotor { name "shoulder_lift_joint"  maxVelocity 2.094  maxTorque 150 }
+                          PositionSensor  { name "shoulder_lift_joint_sensor" }
+                        ]
+                        endPoint Solid {
+                          name "upper_arm_link"
+                          children [
+                            Transform {
+                              translation -0.2125 0 0
+                              children [
+                                Shape {
+                                  appearance Appearance { material Material { diffuseColor 0.18 0.18 0.72 } }
+                                  geometry Box { size 0.425 0.048 0.048 }
+                                }
+                              ]
+                            }
+                            Transform {
+                              translation -0.425 0 0
+                              children [
+                                Shape {
+                                  appearance Appearance { material Material { diffuseColor 0.13 0.13 0.58 } }
+                                  geometry Cylinder { radius 0.046 height 0.040 }
+                                }
+                              ]
+                            }
+
+                            # J3 elbow
+                            HingeJoint {
+                              jointParameters HingeJointParameters {
+                                axis 0 1 0   anchor -0.425 0 0   minStop -3.14   maxStop 3.14
+                              }
+                              device [
+                                RotationalMotor { name "elbow_joint"  maxVelocity 2.094  maxTorque 150 }
+                                PositionSensor  { name "elbow_joint_sensor" }
+                              ]
+                              endPoint Solid {
+                                name "forearm_link"
+                                translation -0.425 0 0
+                                children [
+                                  Transform {
+                                    translation -0.196 0 0
+                                    children [
+                                      Shape {
+                                        appearance Appearance { material Material { diffuseColor 0.18 0.18 0.72 } }
+                                        geometry Box { size 0.392 0.040 0.040 }
+                                      }
+                                    ]
+                                  }
+                                  Transform {
+                                    translation -0.392 0 0
+                                    children [
+                                      Shape {
+                                        appearance Appearance { material Material { diffuseColor 0.13 0.13 0.58 } }
+                                        geometry Cylinder { radius 0.034 height 0.036 }
+                                      }
+                                    ]
+                                  }
+
+                                  # J4 wrist_1
+                                  HingeJoint {
+                                    jointParameters HingeJointParameters {
+                                      axis 0 1 0   anchor -0.392 0 0   minStop -6.28   maxStop 6.28
+                                    }
+                                    device [
+                                      RotationalMotor { name "wrist_1_joint"  maxVelocity 3.14  maxTorque 28 }
+                                      PositionSensor  { name "wrist_1_joint_sensor" }
+                                    ]
+                                    endPoint Solid {
+                                      name "wrist_1_link"
+                                      translation -0.392 0 0
+                                      children [
+                                        Shape {
+                                          appearance Appearance { material Material { diffuseColor 0.13 0.13 0.58 } }
+                                          geometry Cylinder { radius 0.032 height 0.095 }
+                                        }
+
+                                        # J5 wrist_2
+                                        HingeJoint {
+                                          jointParameters HingeJointParameters {
+                                            axis 0 0 1   anchor 0 0.133 0   minStop -6.28   maxStop 6.28
+                                          }
+                                          device [
+                                            RotationalMotor { name "wrist_2_joint"  maxVelocity 3.14  maxTorque 28 }
+                                            PositionSensor  { name "wrist_2_joint_sensor" }
+                                          ]
+                                          endPoint Solid {
+                                            name "wrist_2_link"
+                                            translation 0 0.133 0
+                                            children [
+                                              Shape {
+                                                appearance Appearance { material Material { diffuseColor 0.13 0.13 0.58 } }
+                                                geometry Cylinder { radius 0.032 height 0.095 }
+                                              }
+
+                                              # J6 wrist_3
+                                              HingeJoint {
+                                                jointParameters HingeJointParameters {
+                                                  axis 0 1 0   anchor 0 0 -0.100   minStop -6.28   maxStop 6.28
+                                                }
+                                                device [
+                                                  RotationalMotor { name "wrist_3_joint"  maxVelocity 3.14  maxTorque 28 }
+                                                  PositionSensor  { name "wrist_3_joint_sensor" }
+                                                ]
+
+                                                # TOOL FLANGE
+                                                endPoint Solid {
+                                                  name "tool0"
+                                                  translation 0 0 -0.100
+                                                  children [
+
+                                                    Shape {
+                                                      appearance Appearance { material Material { diffuseColor 0.40 0.40 0.40 } }
+                                                      geometry Cylinder { radius 0.030 height 0.018 }
+                                                    }
+
+                                                    # ── VACUUM CUP ────────────────────────────
+                                                    # Disc representing the suction pad, extends in tool +X
+                                                    Transform {
+                                                      translation 0.040 0 0
+                                                      children [
+                                                        Shape {
+                                                          appearance Appearance { material Material { diffuseColor 0.15 0.15 0.15 } }
+                                                          geometry Cylinder { radius 0.028 height 0.020 }
+                                                        }
+                                                      ]
+                                                    }
+
+                                                    # ── VACUUM GRIPPER DEVICE ─────────────────
+                                                    VacuumGripper {
+                                                      name            "gripper"
+                                                      isOn            FALSE
+                                                      tensileStrength -1
+                                                      shearStrength   -1
+                                                    }
+
+                                                  ]  # tool0 children
+                                                  boundingObject Group {
+                                                    children [
+                                                      Cylinder { radius 0.030 height 0.018 }
+                                                      Transform {
+                                                        translation 0.040 0 0
+                                                        children [ Cylinder { radius 0.028 height 0.020 } ]
+                                                      }
+                                                    ]
+                                                  }
+                                                  physics Physics { mass 0.15 density -1 }
+                                                }
+
+                                              }  # wrist_3
+                                            ]
+                                            boundingObject Cylinder { radius 0.032 height 0.095 }
+                                            physics Physics { mass 0.30 density -1 }
+                                          }
+                                        }  # wrist_2
+                                      ]
+                                      boundingObject Cylinder { radius 0.032 height 0.095 }
+                                      physics Physics { mass 0.50 density -1 }
+                                    }
+                                  }  # wrist_1
+                                ]
+                                boundingObject Box { size 0.392 0.040 0.040 }
+                                physics Physics { mass 1.50 density -1 }
+                              }
+                            }  # elbow
+                          ]
+                          boundingObject Box { size 0.425 0.048 0.048 }
+                          physics Physics { mass 2.50 density -1 }
+                        }
+                      }  # shoulder_lift
+                    ]
+                    boundingObject Cylinder { radius 0.056 height 0.056 }
+                    physics Physics { mass 1.00 density -1 }
+                  }
+                }  # shoulder_pan
+
+              ]  # arm Transform children
+            }  # arm Transform
+
+          ]  # carriage children
+          boundingObject Group {
+            children [
+              Box { size 0.35 0.35 0.25 }
+              Transform {
+                translation 0 0 0.45
+                children [ Box { size 0.20 0.20 0.70 } ]
+              }
+            ]
+          }
+          physics Physics { mass 80 density -1 }
+        }  # mobile_carriage
+      }  # SliderJoint
+
+    ]  # Robot children
+    boundingObject Box { size 0.50 0.50 0.50 }
+    # no physics → base fixed
+  }
+}

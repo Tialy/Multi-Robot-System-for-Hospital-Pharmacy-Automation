@@ -1,0 +1,77 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "MedicineBox.proto"
+
+PROTO Bin [
+  field SFVec3f translation 0 0 0
+]
+{
+  Solid {
+    translation IS translation
+
+    children [
+
+      # bottom
+      Transform {
+        translation 0 -0.08 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0 0.3 1 }
+            }
+            geometry Box { size 0.3 0.02 0.4 }
+          }
+        ]
+      }
+
+      # back wall
+      Transform {
+        translation 0 0 -0.19
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0 0.3 1 }
+            }
+            geometry Box { size 0.3 0.16 0.02 }
+          }
+        ]
+      }
+
+      # left wall
+      Transform {
+        translation -0.14 0 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0 0.3 1 }
+            }
+            geometry Box { size 0.02 0.16 0.4 }
+          }
+        ]
+      }
+
+      # right wall
+      Transform {
+        translation 0.14 0 0
+        children [
+          Shape {
+            appearance Appearance {
+              material Material { diffuseColor 0 0.3 1 }
+            }
+            geometry Box { size 0.02 0.16 0.4 }
+          }
+        ]
+      }
+
+      # medicine inside
+      MedicineBox {
+        translation 0 -0.03 0.05
+      }
+    ]
+
+    boundingObject Box {
+      size 0.3 0.16 0.4
+    }
+
+    physics NULL
+  }
+}

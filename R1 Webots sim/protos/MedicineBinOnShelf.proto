@@ -1,0 +1,91 @@
+#VRML_SIM R2025a utf8
+
+PROTO MedicineBinOnShelf [
+  field SFVec3f    translation 0 0 0
+  field SFRotation rotation    0 1 0 0
+  field SFString   name         "medicine_bin"
+  field SFString   label        "MEDICINE"
+  field SFColor    binColor     0.1 0.3 0.8
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      # Main bin body (box with open front for robot access)
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor IS binColor
+            emissiveColor 0.02 0.05 0.15
+          }
+        }
+        geometry Box {
+          size 0.18 0.35 0.22
+        }
+      }
+      
+      # White label on front top
+      Transform {
+        translation 0.091 0 0.08
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 1 1 1
+                emissiveColor 0.9 0.9 0.9
+              }
+            }
+            geometry Box {
+              size 0.002 0.3 0.05
+            }
+          }
+        ]
+      }
+      
+      # Label text
+      Transform {
+        translation 0.093 0 0.08
+        rotation 0 1 0 1.5708
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0
+              }
+            }
+            geometry Text {
+              string IS label
+              fontFamily "Arial"
+              size 0.018
+            }
+          }
+        ]
+      }
+      
+      # Front opening (darker, where robot enters)
+      Transform {
+        translation 0.07 0 -0.03
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.05 0.15 0.4
+              }
+            }
+            geometry Box {
+              size 0.04 0.32 0.14
+            }
+          }
+        ]
+      }
+    ]
+    boundingObject Box {
+      size 0.18 0.35 0.22
+    }
+    physics Physics {
+      density 300
+    }
+  }
+}

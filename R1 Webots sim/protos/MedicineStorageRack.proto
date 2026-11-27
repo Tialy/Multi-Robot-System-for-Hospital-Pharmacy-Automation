@@ -1,0 +1,274 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/GalvanizedMetal.proto"
+
+PROTO MedicineStorageRack [
+  field SFVec3f translation 0 0 0
+  field SFRotation rotation 0 1 0 0
+  field SFString name "storage_rack"
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      # ===== BOTTOM BASE PLATFORM (where rail attaches) =====
+      Pose {
+        translation 0 0 0.03
+        children [
+          Shape {
+            appearance GalvanizedMetal {
+              textureTransform TextureTransform {
+                scale 2 4
+              }
+            }
+            geometry Box {
+              size 0.6 2.5 0.06
+            }
+          }
+        ]
+      }
+      
+      # ===== VERTICAL SUPPORT POSTS (4 corners) =====
+      # Front-Left post
+      Pose {
+        translation 0.27 -1.2 0.6
+        children [
+          DEF POST Shape {
+            appearance GalvanizedMetal {
+            }
+            geometry Box {
+              size 0.06 0.06 1.2
+            }
+          }
+        ]
+      }
+      # Front-Right post
+      Pose {
+        translation 0.27 1.2 0.6
+        children [
+          USE POST
+        ]
+      }
+      # Back-Left post
+      Pose {
+        translation -0.27 -1.2 0.6
+        children [
+          USE POST
+        ]
+      }
+      # Back-Right post
+      Pose {
+        translation -0.27 1.2 0.6
+        children [
+          USE POST
+        ]
+      }
+      
+      # ===== HORIZONTAL SHELVES (4 levels) =====
+      # Shelf 1 (bottom)
+      Pose {
+        translation 0 0 0.3
+        children [
+          DEF SHELF_FRAME Group {
+            children [
+              # Front bar
+              Pose {
+                translation 0.27 0 0
+                children [
+                  Shape {
+                    appearance GalvanizedMetal {
+                    }
+                    geometry Box {
+                      size 0.06 2.5 0.03
+                    }
+                  }
+                ]
+              }
+              # Back bar
+              Pose {
+                translation -0.27 0 0
+                children [
+                  Shape {
+                    appearance GalvanizedMetal {
+                    }
+                    geometry Box {
+                      size 0.06 2.5 0.03
+                    }
+                  }
+                ]
+              }
+              # Left bar
+              Pose {
+                translation 0 -1.2 0
+                children [
+                  Shape {
+                    appearance GalvanizedMetal {
+                    }
+                    geometry Box {
+                      size 0.6 0.06 0.03
+                    }
+                  }
+                ]
+              }
+              # Right bar
+              Pose {
+                translation 0 1.2 0
+                children [
+                  Shape {
+                    appearance GalvanizedMetal {
+                    }
+                    geometry Box {
+                      size 0.6 0.06 0.03
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+      
+      # Shelf 2
+      Pose {
+        translation 0 0 0.6
+        children [
+          USE SHELF_FRAME
+        ]
+      }
+      
+      # Shelf 3
+      Pose {
+        translation 0 0 0.9
+        children [
+          USE SHELF_FRAME
+        ]
+      }
+      
+      # Shelf 4 (top)
+      Pose {
+        translation 0 0 1.2
+        children [
+          USE SHELF_FRAME
+        ]
+      }
+      
+      # ===== VERTICAL DIVIDERS (separate bins) =====
+      # Divider at Y = -0.6
+      Pose {
+        translation 0 -0.6 0.75
+        children [
+          DEF DIVIDER Shape {
+            appearance GalvanizedMetal {
+            }
+            geometry Box {
+              size 0.54 0.02 1.2
+            }
+          }
+        ]
+      }
+      # Divider at Y = 0
+      Pose {
+        translation 0 0 0.75
+        children [
+          USE DIVIDER
+        ]
+      }
+      # Divider at Y = 0.6
+      Pose {
+        translation 0 0.6 0.75
+        children [
+          USE DIVIDER
+        ]
+      }
+      
+      # ===== BACK PANELS (behind bins) =====
+      Pose {
+        translation -0.3 0 0.75
+        children [
+          Shape {
+            appearance GalvanizedMetal {
+              textureTransform TextureTransform {
+                scale 3 2
+              }
+            }
+            geometry Box {
+              size 0.02 2.5 1.2
+            }
+          }
+        ]
+      }
+    ]
+    boundingObject Group {
+      children [
+        # Base
+        Pose {
+          translation 0 0 0.03
+          children [
+            Box {
+              size 0.6 2.5 0.06
+            }
+          ]
+        }
+        # Posts
+        Pose {
+          translation 0.27 -1.2 0.6
+          children [
+            Box {
+              size 0.06 0.06 1.2
+            }
+          ]
+        }
+        Pose {
+          translation 0.27 1.2 0.6
+          children [
+            Box {
+              size 0.06 0.06 1.2
+            }
+          ]
+        }
+        Pose {
+          translation -0.27 -1.2 0.6
+          children [
+            Box {
+              size 0.06 0.06 1.2
+            }
+          ]
+        }
+        Pose {
+          translation -0.27 1.2 0.6
+          children [
+            Box {
+              size 0.06 0.06 1.2
+            }
+          ]
+        }
+        # Shelves (collision for bins to rest on)
+        Pose {
+          translation 0 0 0.3
+          children [
+            Box {
+              size 0.6 2.5 0.03
+            }
+          ]
+        }
+        Pose {
+          translation 0 0 0.6
+          children [
+            Box {
+              size 0.6 2.5 0.03
+            }
+          ]
+        }
+        Pose {
+          translation 0 0 0.9
+          children [
+            Box {
+              size 0.6 2.5 0.03
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

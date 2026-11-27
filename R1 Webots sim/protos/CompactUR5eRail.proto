@@ -1,0 +1,179 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+
+PROTO CompactUR5eRail [
+  field SFVec3f translation 0 0 0
+  field SFRotation rotation 0 1 0 0
+  field SFString name "compact_ur5e_rail"
+  field SFString controller "medicine_picker"
+]
+{
+  Robot {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    controller IS controller
+    children [
+      # Rail track (slim, compact)
+      Solid {
+        translation 0 0 0.03
+        name "rail_track"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.2 0.2 0.2
+              }
+            }
+            geometry Box {
+              size 0.04 0.6 0.04
+            }
+          }
+        ]
+        boundingObject Box {
+          size 0.04 0.6 0.04
+        }
+      }
+      
+      # Left support bracket
+      Solid {
+        translation 0 -0.28 0.015
+        name "support_left"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.25 0.25 0.25
+              }
+            }
+            geometry Box {
+              size 0.05 0.04 0.03
+            }
+          }
+        ]
+        boundingObject Box {
+          size 0.05 0.04 0.03
+        }
+      }
+      
+      # Right support bracket
+      Solid {
+        translation 0 0.28 0.015
+        name "support_right"
+        children [
+          Shape {
+            appearance Appearance {
+              material Material {
+                diffuseColor 0.25 0.25 0.25
+              }
+            }
+            geometry Box {
+              size 0.05 0.04 0.03
+            }
+          }
+        ]
+        boundingObject Box {
+          size 0.05 0.04 0.03
+        }
+      }
+      
+      # Slider joint for carriage movement
+      SliderJoint {
+        jointParameters JointParameters {
+          axis 0 1 0
+          minStop -0.25
+          maxStop 0.25
+        }
+        device [
+          LinearMotor {
+            name "rail_motor"
+            maxForce 5000
+          }
+          PositionSensor {
+            name "rail_position"
+          }
+        ]
+        endPoint Solid {
+          translation 0 0 0.08
+          name "mobile_carriage"
+          children [
+            # Compact carriage base
+            Shape {
+              appearance Appearance {
+                material Material {
+                  diffuseColor 0.5 0.5 0.5
+                }
+              }
+              geometry Box {
+                size 0.08 0.08 0.06
+              }
+            }
+            
+            # Small mounting post
+            Pose {
+              translation 0 0 0.06
+              children [
+                Shape {
+                  appearance Appearance {
+                    material Material {
+                      diffuseColor 0.45 0.45 0.45
+                    }
+                  }
+                  geometry Box {
+                    size 0.06 0.06 0.12
+                  }
+                }
+              ]
+            }
+            
+            # Scaled-down UR5e (35% of normal size)
+            UR5e {
+              translation 0 0 0.12
+              rotation 0 0 1 0
+              controller ""
+              selfCollision FALSE
+              staticBase FALSE
+              scale 0.35 0.35 0.35
+            }
+            
+            # Small camera
+            Camera {
+              translation 0.04 0 0.15
+              rotation 0 1 0 1.5708
+              name "bin_camera"
+              width 320
+              height 240
+              far 2
+            }
+          ]
+          boundingObject Group {
+            children [
+              Box {
+                size 0.08 0.08 0.06
+              }
+              Pose {
+                translation 0 0 0.06
+                children [
+                  Box {
+                    size 0.06 0.06 0.12
+                  }
+                ]
+              }
+            ]
+          }
+          physics Physics {
+            mass 15
+            density -1
+          }
+        }
+      }
+    ]
+    boundingObject Box {
+      size 0.15 0.15 0.15
+    }
+    physics Physics {
+      mass 30
+      density -1
+    }
+  }
+}
