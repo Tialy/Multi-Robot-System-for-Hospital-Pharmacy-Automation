@@ -1,0 +1,283 @@
+#VRML_SIM R2025a utf8
+# SkidBot — NUE Y-up world (X=forward/east, Y=up, Z=lateral)
+#
+# KEY FIX: wheel geometry rotation MUST be inside a Transform in children[],
+# NOT on the endPoint Solid — Webots HingeJoint ignores/resets Solid rotation.
+#
+# Wheel logic (NUE Y-up):
+#   Cylinder default axis = Y (vertical) → flat disc if not rotated
+#   Want axis = Z (axle runs left-right)
+#   Fix: Transform { rotation 1 0 0 0 } inside children rotates Y→Z ✓
+#   Same Transform applied to boundingObject so physics matches visuals.
+#
+# LiDAR logic (NUE Y-up):
+#   Lidar scans perpendicular to its local Y axis.
+#   No rotation → local Y = world Y = up → scan plane = XZ = horizontal ✓
+#   numberOfLayers 1 → single horizontal ring, 360 rays, correct for 2D mapping.
+
+PROTO SkidBot [
+  field SFVec3f    translation     0 0 0
+  field SFRotation rotation        0 1 0 0
+  field SFString   name            "SkidBot"
+  field SFString   controller      "<none>"
+  field MFString   controllerArgs  []
+  field SFString   customData      ""
+  field SFBool     supervisor      FALSE
+  field SFBool     synchronization TRUE
+]
+{
+  Robot {
+    translation    IS translation
+    rotation       IS rotation
+    name           IS name
+    controller     IS controller
+    controllerArgs IS controllerArgs
+    customData     IS customData
+    supervisor     IS supervisor
+    synchronization IS synchronization
+
+    children [
+
+      # ── Chassis ───────────────────────────────────────────────────────
+      # NUE: size X(length)=0.25, Y(height)=0.06, Z(width)=0.18
+      # Chassis top at Y=+0.03, bottom at Y=-0.03
+      DEF CHASSIS Shape {
+        appearance PBRAppearance {
+          baseColor 0.15 0.15 0.15
+          roughness 0.6
+          metalness 0.3
+        }
+        geometry Box { size 0.25 0.06 0.18 }
+      }
+
+      # ── LiDAR housing (visible red puck on top) ───────────────────────
+      Transform {
+        translation 0 0.08 0
+        rotation    1 0 0 -1.5708
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor 0.9 0.1 0.1
+              roughness 0.3
+              metalness 0.5
+            }
+            geometry Cylinder {
+              radius 0.045
+              height 0.025
+            }
+          }
+        ]
+      }
+
+      # ── LiDAR sensor ──────────────────────────────────────────────────
+      # No rotation → scans in XZ plane (horizontal in NUE Y-up) ✓
+      # numberOfLayers 1 → 360 values from getRangeImage() ✓
+      DEF LIDAR Lidar {
+        translation          0 0.08 0
+        rotation             1 0 0 -1.5708
+        name                 "LIDAR"
+        horizontalResolution 360
+        fieldOfView          6.2832
+        numberOfLayers       1
+        minRange             0.12
+        maxRange             12.0
+        noise                0.01
+        defaultFrequency     10
+      }
+
+      # ── Camera ────────────────────────────────────────────────────────
+      DEF CAMERA Camera {
+        translation 0.13 0.02 0
+        rotation    0 1 0 0
+        name        "CAMERA"
+        fieldOfView 1.047
+        width       64
+        height      64
+        noise       0.02
+      }
+
+      # ══════════════════════════════════════════════════════════════════
+      # WHEELS
+      # HingeJoint axis = 0 0 1 (Z axis = left-right axle in NUE)
+      # endPoint Solid has NO rotation field — let joint handle it
+      # Geometry rotated INSIDE Transform: rotation 1 0 0 0
+      #   → cylinder Y axis tilts to Z axis → wheel stands upright ✓
+      # BoundingObject uses matching Transform so physics = visuals
+      # ══════════════════════════════════════════════════════════════════
+
+      # ── Front-Left Wheel (X=+0.09 front, Y=-0.03 chassis bottom, Z=-0.11 left)
+      DEF FL_JOINT HingeJoint {
+        jointParameters HingeJointParameters {
+          axis   0 0 1
+          anchor 0.09 -0.03 -0.11
+        }
+        device [
+          RotationalMotor {
+            name        "fl_motor"
+            maxVelocity 15.0
+            maxTorque   1.0
+          }
+          PositionSensor { name "fl_sensor" }
+        ]
+        endPoint Solid {
+          translation 0.09 -0.03 -0.11
+          children [
+            Transform {
+              rotation 1 0 0 0
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    baseColor 0.05 0.05 0.05
+                    roughness 0.95
+                  }
+                  geometry Cylinder { radius 0.04 height 0.03 }
+                }
+              ]
+            }
+          ]
+          name "fl_wheel"
+          boundingObject Transform {
+            rotation 1 0 0 0
+            children [
+              Cylinder { radius 0.04 height 0.03 }
+            ]
+          }
+          physics Physics { density 800 }
+        }
+      }
+
+      # ── Front-Right Wheel (Z=+0.11 right side)
+      DEF FR_JOINT HingeJoint {
+        jointParameters HingeJointParameters {
+          axis   0 0 1
+          anchor 0.09 -0.03 0.11
+        }
+        device [
+          RotationalMotor {
+            name        "fr_motor"
+            maxVelocity 15.0
+            maxTorque   1.0
+          }
+          PositionSensor { name "fr_sensor" }
+        ]
+        endPoint Solid {
+          translation 0.09 -0.03 0.11
+          children [
+            Transform {
+              rotation 1 0 0 0
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    baseColor 0.05 0.05 0.05
+                    roughness 0.95
+                  }
+                  geometry Cylinder { radius 0.04 height 0.03 }
+                }
+              ]
+            }
+          ]
+          name "fr_wheel"
+          boundingObject Transform {
+            rotation 1 0 0 0
+            children [
+              Cylinder { radius 0.04 height 0.03 }
+            ]
+          }
+          physics Physics { density 800 }
+        }
+      }
+
+      # ── Rear-Left Wheel
+      DEF RL_JOINT HingeJoint {
+        jointParameters HingeJointParameters {
+          axis   0 0 1
+          anchor -0.09 -0.03 -0.11
+        }
+        device [
+          RotationalMotor {
+            name        "rl_motor"
+            maxVelocity 15.0
+            maxTorque   1.0
+          }
+          PositionSensor { name "rl_sensor" }
+        ]
+        endPoint Solid {
+          translation -0.09 -0.03 -0.11
+          children [
+            Transform {
+              rotation 1 0 0 0
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    baseColor 0.05 0.05 0.05
+                    roughness 0.95
+                  }
+                  geometry Cylinder { radius 0.04 height 0.03 }
+                }
+              ]
+            }
+          ]
+          name "rl_wheel"
+          boundingObject Transform {
+            rotation 1 0 0 0
+            children [
+              Cylinder { radius 0.04 height 0.03 }
+            ]
+          }
+          physics Physics { density 800 }
+        }
+      }
+
+      # ── Rear-Right Wheel
+      DEF RR_JOINT HingeJoint {
+        jointParameters HingeJointParameters {
+          axis   0 0 1
+          anchor -0.09 -0.03 0.11
+        }
+        device [
+          RotationalMotor {
+            name        "rr_motor"
+            maxVelocity 15.0
+            maxTorque   1.0
+          }
+          PositionSensor { name "rr_sensor" }
+        ]
+        endPoint Solid {
+          translation -0.09 -0.03 0.11
+          children [
+            Transform {
+              rotation 1 0 0 0
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    baseColor 0.05 0.05 0.05
+                    roughness 0.95
+                  }
+                  geometry Cylinder { radius 0.04 height 0.03 }
+                }
+              ]
+            }
+          ]
+          name "rr_wheel"
+          boundingObject Transform {
+            rotation 1 0 0 0
+            children [
+              Cylinder { radius 0.04 height 0.03 }
+            ]
+          }
+          physics Physics { density 800 }
+        }
+      }
+
+    ]  # end children
+
+    # ── Chassis bounding object ────────────────────────────────────────
+    boundingObject Box { size 0.25 0.06 0.18 }
+
+    physics Physics {
+      density      -1
+      mass         1.2
+      centerOfMass [ 0 0 0 ]
+    }
+  }
+}

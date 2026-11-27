@@ -1,0 +1,40 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/SkidBot.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.37122801532845306 0.3004434901710238 0.8785917538021579 1.90537334074211
+  position 0.7707479255832187 -2.155300685749051 2.621593619153439
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 2
+}
+DEF GOAL Solid {
+  translation 0.5 0.5 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 1 0
+      }
+      geometry Cylinder {
+        height 0.01
+        radius 0.05
+      }
+    }
+  ]
+  name "goal"
+}
+SkidBot {
+  translation 0 0 0.04
+  controller "2nd"
+  supervisor TRUE
+}

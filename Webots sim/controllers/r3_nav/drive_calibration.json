@@ -1,0 +1,10 @@
+{
+  "invert": true,
+  "swap": false,
+  "k_v": 0.04000431974882376,
+  "k_w": 0.122080455457308,
+  "nominal_k_v": 0.04,
+  "nominal_k_w": 0.18181818181818182,
+  "confidence": "measured",
+  "note": ""
+}

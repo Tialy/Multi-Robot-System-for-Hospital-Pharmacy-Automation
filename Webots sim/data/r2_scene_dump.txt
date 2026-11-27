@@ -1,0 +1,498 @@
+R2 SCENE DUMP — what the simulator actually has
+==========================================================================
+pruned to 1.40 m around (+9.945 +0.000 +10.700)
+
+WorldInfo   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+Viewpoint   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+  [skipped Floor                                 33.62 m away]
+  [skipped Chair                                 14.96 m away]
+  [skipped Chair                                 15.78 m away]
+  [skipped Chair                                 18.39 m away]
+  [skipped Chair                                 19.44 m away]
+  [skipped Chair                                 17.77 m away]
+  [skipped Chair                                 22.50 m away]
+  [skipped Chair                                 21.65 m away]
+  [skipped Chair                                 23.42 m away]
+  [skipped Chair                                 24.15 m away]
+  [skipped Chair                                 15.08 m away]
+  [skipped Chair                                 16.60 m away]
+  [skipped Chair                                 14.81 m away]
+  [skipped Chair                                 13.04 m away]
+  [skipped Chair                                 16.58 m away]
+  [skipped Wall                                  15.41 m away]
+  [skipped Wall                                  23.04 m away]
+  [skipped Wall                                   8.71 m away]
+  [skipped Wall                                  31.46 m away]
+  [skipped Wall                                   9.51 m away]
+  [skipped Wall                                  17.93 m away]
+  [skipped Wall                                  12.94 m away]
+  [skipped Wall                                  20.36 m away]
+  [skipped Wall                                  24.99 m away]
+  [skipped Wall                                  30.14 m away]
+  [skipped Wall                                  24.72 m away]
+  [skipped Wall                                  24.72 m away]
+  [skipped Wall                                  27.25 m away]
+  [skipped Wall                                  30.08 m away]
+  [skipped Wall                                  56.01 m away]
+  [skipped Wall                                  48.05 m away]
+  [skipped Wall                                  38.92 m away]
+  [skipped Wall                                  49.24 m away]
+  [skipped Wall                                  54.89 m away]
+  [skipped Wall                                  65.04 m away]
+  [skipped Wall                                  42.05 m away]
+  [skipped Wall                                  33.82 m away]
+  [skipped Wall                                  34.06 m away]
+  [skipped Wall                                  29.05 m away]
+  [skipped Wall                                  42.49 m away]
+  [skipped Wall                                  47.70 m away]
+  [skipped Wall                                  60.43 m away]
+  [skipped Wall                                  66.18 m away]
+  [skipped Wall                                  50.34 m away]
+  [skipped Wall                                  55.36 m away]
+  [skipped Wall                                  53.60 m away]
+  [skipped Wall                                  36.29 m away]
+  [skipped Wall                                  27.34 m away]
+  [skipped Wall                                  30.39 m away]
+  [skipped Wall                                  28.30 m away]
+  [skipped Wall                                  30.31 m away]
+  [skipped Wall                                  29.09 m away]
+  [skipped Wall                                  26.24 m away]
+  [skipped CeilingLight                          57.11 m away]
+  [skipped CeilingLight                          76.40 m away]
+  [skipped CeilingLight                          48.70 m away]
+  [skipped CeilingLight                          69.76 m away]
+  [skipped WoodenBox                             31.96 m away]
+  [skipped WoodenBox                             31.62 m away]
+  [skipped WoodenBox                             32.28 m away]
+  [skipped WoodenBox                             31.83 m away]
+  [skipped TrashBin                              35.87 m away]
+  [skipped TrashBin                              34.78 m away]
+  [skipped TrashBin                              33.60 m away]
+  [skipped TrashBin                              32.50 m away]
+  [skipped CardboardBox                          12.24 m away]
+  [skipped CardboardBox                          19.31 m away]
+  [skipped Fridge                                23.47 m away]
+  [skipped Fridge                                19.62 m away]
+  [skipped Sink                                  29.91 m away]
+  [skipped PanelWithTubes                        15.72 m away]
+  [skipped PanelWithTubes                        15.68 m away]
+  [skipped PanelWithTubes                        13.97 m away]
+  [skipped Table                                 12.32 m away]
+  [skipped Table                                 18.52 m away]
+  [skipped Table                                 15.71 m away]
+  [skipped Table                                 22.44 m away]
+  [skipped Table                                 24.21 m away]
+  [skipped Table                                 29.65 m away]
+  [skipped RoCKInShelf                           41.78 m away]
+  [skipped RoCKInShelf                           54.52 m away]
+  [skipped RoCKInShelf                           49.34 m away]
+  [skipped RoCKInShelf                           64.81 m away]
+  [skipped PottedTree                            48.47 m away]
+  [skipped PottedTree                            67.97 m away]
+  [skipped PottedTree                            66.49 m away]
+  [skipped PottedTree                            44.59 m away]
+  [skipped Sofa                                  46.40 m away]
+  [skipped Sofa                                  67.16 m away]
+  [skipped PortraitPainting                      39.65 m away]
+  [skipped Pedestrian                            42.72 m away]
+  [skipped Pedestrian                            52.35 m away]
+  [skipped Pedestrian                            55.25 m away]
+  [skipped Pedestrian                            51.65 m away]
+  [skipped Pedestrian                            65.91 m away]
+  [skipped Bed                                   42.29 m away]
+  [skipped Bed                                   47.87 m away]
+  [skipped Bed                                   52.30 m away]
+  [skipped Bed                                   62.40 m away]
+  [skipped Bed                                   65.67 m away]
+  [skipped Bed                                   55.31 m away]
+  [skipped Bed                                   51.70 m away]
+  [skipped Wall                                  21.53 m away]
+  [skipped Wall                                  26.78 m away]
+  [skipped Wall                                  32.88 m away]
+  [skipped Wall                                  46.59 m away]
+  [skipped Wall                                  60.09 m away]
+  [skipped Wall                                  47.67 m away]
+  [skipped Wall                                  65.91 m away]
+  [skipped Wall                                  67.79 m away]
+  [skipped Wall                                  47.26 m away]
+  [skipped Wall                                  41.04 m away]
+  [skipped Wall                                  38.89 m away]
+  [skipped Clock                                 18.32 m away]
+  [skipped WoodenPalletStack                     34.95 m away]
+  [skipped WoodenPalletStack                     34.46 m away]
+  [skipped SkidBot                R3_DELIVERY     3.73 m away]
+  [skipped Wall                                   4.62 m away]
+  [skipped Wall                                   5.43 m away]
+Wall   world (+10.890 +0.000 +11.340)  its +Y -> UP (0.0 deg)
+  [skipped Wall                                  12.89 m away]
+R2SortingStation   world (+9.945 +0.000 +10.700)  its +Y -> UP (0.0 deg)
+Solid   world (+9.960 +0.002 +9.630)  its +Y -> UP (0.0 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[1.1, 0.004, 2.4]
+Solid   world (+9.925 +0.000 +9.580)  its +Y -> +X (0.0 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Plane size=[6.0, 6.0]
+Solid   world (+9.945 +0.271 +9.630)  its +Y -> +X (0.0 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[1.24, 0.46, 0.018]
+Solid   world (+9.945 +0.691 +9.630)  its +Y -> +X (0.0 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[1.24, 0.46, 0.018]
+  [skipped Solid                                  1.54 m away]
+  [skipped Solid                                  1.87 m away]
+  [skipped Solid                                  1.94 m away]
+  [skipped Solid                                  1.94 m away]
+Solid   world (+9.745 +0.980 +10.220)  its +Y -> +X (0.0 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.03, 0.03, 1.96]
+Solid   world (+10.145 +0.980 +10.220)  its +Y -> +X (0.0 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.03, 0.03, 1.96]
+  [skipped Solid                                  1.47 m away]
+  [skipped Solid                  BIN_T1B1        1.51 m away]
+Solid DEF BIN_T1B2   world (+9.945 +0.280 +9.363)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.282 +9.363)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +0.322 +9.362)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +0.321 +9.426)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  [skipped Pose                                   1.44 m away]
+  Pose   world (+9.847 +0.293 +9.363)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.294 +9.363)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+Solid DEF BIN_T1B3   world (+9.945 +0.280 +9.508)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.282 +9.508)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +0.322 +9.507)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +0.321 +9.571)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.945 +0.322 +9.445)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.847 +0.293 +9.508)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.294 +9.508)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+Solid DEF BIN_T1B4   world (+9.945 +0.280 +9.652)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.282 +9.653)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +0.322 +9.652)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +0.321 +9.716)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.945 +0.322 +9.590)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.847 +0.293 +9.653)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.294 +9.653)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+Solid DEF BIN_T1B5   world (+9.945 +0.280 +9.797)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.282 +9.798)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +0.322 +9.797)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +0.321 +9.861)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.945 +0.322 +9.735)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.847 +0.293 +9.798)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.294 +9.798)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+Solid DEF BIN_T1B6   world (+9.945 +0.280 +9.943)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.282 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +0.322 +9.942)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +0.321 +10.006)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.945 +0.322 +9.880)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.847 +0.293 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.294 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+  [skipped Solid                  BIN_T2B1        1.64 m away]
+  [skipped Solid                  BIN_T2B2        1.51 m away]
+Solid DEF BIN_T2B3   world (+9.945 +0.700 +9.508)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.702 +9.508)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  [skipped Pose                                   1.41 m away]
+  Pose   world (+9.945 +0.741 +9.571)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  [skipped Pose                                   1.46 m away]
+  Pose   world (+9.847 +0.713 +9.508)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.714 +9.508)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+Solid DEF BIN_T2B4   world (+9.945 +0.700 +9.652)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.702 +9.653)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +0.742 +9.652)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +0.741 +9.716)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.945 +0.742 +9.590)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.847 +0.713 +9.653)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.714 +9.653)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+Solid DEF BIN_T2B5   world (+9.945 +0.700 +9.797)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.702 +9.798)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +0.742 +9.797)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +0.741 +9.861)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.945 +0.742 +9.735)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.847 +0.713 +9.798)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.714 +9.798)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+Solid DEF BIN_T2B6   world (+9.945 +0.700 +9.943)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +0.702 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +0.742 +9.942)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +0.741 +10.006)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.945 +0.742 +9.880)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  Pose   world (+9.847 +0.713 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +0.714 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+  [skipped Solid                  BIN_T3B1        1.86 m away]
+  [skipped Solid                  BIN_T3B2        1.74 m away]
+  [skipped Solid                  BIN_T3B3        1.64 m away]
+  [skipped Solid                  BIN_T3B4        1.53 m away]
+  [skipped Solid                  BIN_T3B5        1.44 m away]
+Solid DEF BIN_T3B6   world (+9.945 +1.120 +9.943)  its +Y -> +X (0.0 deg)
+  Pose   world (+9.945 +1.122 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.2, 0.004]
+  Pose   world (+10.043 +1.162 +9.942)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.075]
+  Pose   world (+9.945 +1.161 +10.006)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.004, 0.192, 0.075]
+  [skipped Pose                                   1.42 m away]
+  Pose   world (+9.847 +1.133 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.13, 0.004, 0.018]
+  Pose   world (+9.845 +1.134 +9.943)  its +Y -> +X (0.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0806, 0.0016, 0.0099]
+  [skipped Solid                  BIN_T4B1        2.14 m away]
+  [skipped Solid                  BIN_T4B2        2.04 m away]
+  [skipped Solid                  BIN_T4B3        1.95 m away]
+  [skipped Solid                  BIN_T4B4        1.86 m away]
+  [skipped Solid                  BIN_T4B5        1.78 m away]
+  [skipped Solid                  BIN_T4B6        1.72 m away]
+  [skipped Solid                  STRIP_T1B1_0    1.52 m away]
+  [skipped Solid                  STRIP_T1B1_1    1.51 m away]
+Solid DEF STRIP_T1B2_0   world (+9.890 +0.288 +9.363)  its +Y -> +Z (10.4 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.07, 0.03, 0.008]
+  Pose   world (+9.861 +0.292 +9.368)  its +Y -> +Z (10.4 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0112, 0.0198, 0.0008]
+Solid DEF STRIP_T1B2_1   world (+9.974 +0.288 +9.346)  its +Y -> +X (11.9 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.07, 0.03, 0.008]
+  Pose   world (+9.968 +0.292 +9.374)  its +Y -> +X (11.9 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0112, 0.0198, 0.0008]
+Solid DEF STRIP_T1B3_0   world (+9.877 +0.287 +9.525)  its +Y -> +X (13.6 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.055, 0.024, 0.007]
+  Pose   world (+9.871 +0.291 +9.547)  its +Y -> +X (13.6 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0088, 0.01584, 0.0008]
+Solid DEF STRIP_T1B3_1   world (+10.008 +0.287 +9.515)  its +Y -> +Z (40.2 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.055, 0.024, 0.007]
+  Pose   world (+9.990 +0.291 +9.530)  its +Y -> +Z (40.2 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0088, 0.01584, 0.0008]
+Solid DEF STRIP_T1B4_0   world (+9.915 +0.288 +9.651)  its +Y -> +X (13.9 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.09, 0.032, 0.009]
+  Pose   world (+9.924 +0.293 +9.686)  its +Y -> +X (13.9 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0144, 0.02112, 0.0008]
+Solid DEF STRIP_T1B4_1   world (+9.989 +0.288 +9.644)  its +Y -> +X (37.9 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.09, 0.032, 0.009]
+  Pose   world (+9.967 +0.293 +9.673)  its +Y -> +X (37.9 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0144, 0.02112, 0.0008]
+Solid DEF STRIP_T1B5_0   world (+9.887 +0.288 +9.812)  its +Y -> +X (34.5 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.065, 0.028, 0.008]
+  Pose   world (+9.872 +0.292 +9.834)  its +Y -> +X (34.5 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0104, 0.01848, 0.0008]
+Solid DEF STRIP_T1B5_1   world (+9.987 +0.288 +9.804)  its +Y -> +X (14.7 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.065, 0.028, 0.008]
+  Pose   world (+9.994 +0.292 +9.829)  its +Y -> +X (14.7 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0104, 0.01848, 0.0008]
+Solid DEF STRIP_T1B6_0   world (+9.875 +0.288 +9.927)  its +Y -> +X (8.6 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.075, 0.03, 0.008]
+  Pose   world (+9.880 +0.292 +9.957)  its +Y -> +X (8.6 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.012, 0.0198, 0.0008]
+Solid DEF STRIP_T1B6_1   world (+9.992 +0.288 +9.951)  its +Y -> +Z (37.1 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.075, 0.03, 0.008]
+  Pose   world (+9.968 +0.292 +9.969)  its +Y -> +Z (37.1 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.012, 0.0198, 0.0008]
+  [skipped Solid                  STRIP_T2B1_0    1.64 m away]
+  [skipped Solid                  STRIP_T2B1_1    1.63 m away]
+  [skipped Solid                  STRIP_T2B2_0    1.51 m away]
+  [skipped Solid                  STRIP_T2B2_1    1.50 m away]
+  [skipped Solid                  STRIP_T2B3_0    1.42 m away]
+  [skipped Solid                  STRIP_T2B3_1    1.40 m away]
+Solid DEF STRIP_T2B4_0   world (+9.898 +0.708 +9.658)  its +Y -> +X (30.3 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.09, 0.032, 0.009]
+  Pose   world (+9.917 +0.713 +9.690)  its +Y -> +X (30.3 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0144, 0.02112, 0.0008]
+Solid DEF STRIP_T2B4_1   world (+9.994 +0.708 +9.657)  its +Y -> +X (33.5 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.09, 0.032, 0.009]
+  Pose   world (+9.974 +0.713 +9.687)  its +Y -> +X (33.5 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0144, 0.02112, 0.0008]
+Solid DEF STRIP_T2B5_0   world (+9.913 +0.708 +9.796)  its +Y -> +X (14.4 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.065, 0.028, 0.008]
+  Pose   world (+9.920 +0.712 +9.821)  its +Y -> +X (14.4 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0104, 0.01848, 0.0008]
+Solid DEF STRIP_T2B5_1   world (+9.996 +0.708 +9.796)  its +Y -> -Z (10.0 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.065, 0.028, 0.008]
+  Pose   world (+10.023 +0.712 +9.800)  its +Y -> -Z (10.0 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.0104, 0.01848, 0.0008]
+Solid DEF STRIP_T2B6_0   world (+9.899 +0.708 +9.957)  its +Y -> +Z (10.9 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.075, 0.03, 0.008]
+  Pose   world (+9.868 +0.712 +9.962)  its +Y -> +Z (10.9 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.012, 0.0198, 0.0008]
+Solid DEF STRIP_T2B6_1   world (+9.990 +0.708 +9.969)  its +Y -> -Z (1.2 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.075, 0.03, 0.008]
+  Pose   world (+10.021 +0.712 +9.970)  its +Y -> -Z (1.2 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.012, 0.0198, 0.0008]
+  [skipped Solid                  STRIP_T3B1_0    1.86 m away]
+  [skipped Solid                  STRIP_T3B1_1    1.87 m away]
+  [skipped Solid                  STRIP_T3B2_0    1.74 m away]
+  [skipped Solid                  STRIP_T3B2_1    1.75 m away]
+  [skipped Solid                  STRIP_T3B3_0    1.64 m away]
+  [skipped Solid                  STRIP_T3B3_1    1.63 m away]
+  [skipped Solid                  STRIP_T3B4_0    1.54 m away]
+  [skipped Solid                  STRIP_T3B4_1    1.55 m away]
+  [skipped Solid                  STRIP_T3B5_0    1.45 m away]
+  [skipped Solid                  STRIP_T3B5_1    1.45 m away]
+Solid DEF STRIP_T3B6_0   world (+9.897 +1.128 +9.956)  its +Y -> -Z (8.4 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.075, 0.03, 0.008]
+  Pose   world (+9.928 +1.132 +9.961)  its +Y -> -Z (8.4 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.012, 0.0198, 0.0008]
+Solid DEF STRIP_T3B6_1   world (+9.977 +1.128 +9.948)  its +Y -> +X (21.2 deg)
+  Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+    * Box size=[0.075, 0.03, 0.008]
+  Pose   world (+9.989 +1.132 +9.977)  its +Y -> +X (21.2 deg)
+    Shape   world (+nan +nan +nan)  its +Y -> ? (180.0 deg)
+      * Box size=[0.012, 0.0198, 0.0008]
+  [skipped Solid                  STRIP_T4B1_0    2.13 m away]
+  [skipped Solid                  STRIP_T4B1_1    2.15 m away]
+  [skipped Solid                  STRIP_T4B2_0    2.04 m away]
+  [skipped Solid                  STRIP_T4B2_1    2.06 m away]
+  [skipped Solid                  STRIP_T4B3_0    1.97 m away]
+  [skipped Solid                  STRIP_T4B3_1    1.97 m away]
+  [skipped Solid                  STRIP_T4B4_0    1.87 m away]
+  [skipped Solid                  STRIP_T4B4_1    1.87 m away]
+  [skipped Solid                  STRIP_T4B5_0    1.78 m away]
+  [skipped Solid                  STRIP_T4B5_1    1.80 m away]
+  [skipped Solid                  STRIP_T4B6_0    1.73 m away]
+  [skipped Solid                  STRIP_T4B6_1    1.74 m away]
+  [skipped Robot                  ARM_T3          1.58 m away]
+  [skipped Robot                  ARM_T4          1.90 m away]
+Pose DEF R1_DROP_POINT   world (+9.945 +0.620 +10.125)  its +Y -> UP (0.0 deg)
+MedicineContainer DEF C1   world (+10.035 +0.325 +10.510)  its +Y -> UP (0.0 deg)
+MedicineContainer DEF C2   world (+9.945 +0.325 +10.510)  its +Y -> UP (0.0 deg)
+MedicineContainer DEF C3   world (+9.855 +0.325 +10.510)  its +Y -> UP (0.0 deg)
+MedicineContainer DEF C4   world (+10.035 +0.325 +10.600)  its +Y -> UP (0.0 deg)
+
+==========================================================================
+EVERY CYLINDER, and whether it is a flat disc or on edge
+==========================================================================
+  0 cylinder(s) appear in the tree above — search for '* Cylinder'
+  the line ABOVE each one gives the Solid that carries it and which way its +Y points

@@ -1,0 +1,6808 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bedroom/protos/Bed.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/school_furniture/protos/Clock.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/pallet/protos/WoodenPalletStack.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/paintings/protos/PortraitPainting.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/humans/pedestrian/protos/Pedestrian.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/samples/contests/rockin/protos/RoCKInShelf.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/plants/protos/PottedTree.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Sofa.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/chairs/protos/Chair.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/panels/protos/PanelWithTubes.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/fridge/protos/Fridge.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/street_furniture/protos/TrashBin.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Roughcast.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/CeilingLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/Sink.proto"
+EXTERNPROTO "../protos/SkidBot.proto"
+EXTERNPROTO "../protos/R2SortingStation.proto"
+IMPORTABLE EXTERNPROTO "../protos/MedicineContainer.proto"
+
+WorldInfo {
+  basicTimeStep 8
+  FPS 15
+  coordinateSystem "NUE"
+}
+Viewpoint {
+  orientation -0.33999461159607813 0.7034090693179554 0.624194957755091 2.9380027394193697
+  position 39.2164698790875 23.12243600850171 37.65944314042021
+}
+Floor {
+  translation -18 0 -8
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  size 67 50
+  tileSize 3 3
+  appearance Parquetry {
+    type "light strip"
+  }
+}
+Chair {
+  translation 2.76 0 -2.42
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(9)"
+}
+Chair {
+  translation 2.79 0 -3.37
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "chair(10)"
+}
+Chair {
+  translation -1.9 0 -3.37
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "chair(11)"
+}
+Chair {
+  translation -3.35267 -0.01 -3.48716
+  rotation -0.9571280932104734 -0.1541564939219404 -0.2452378204294311 1.85694
+  name "chair(13)"
+}
+Chair {
+  translation -1.92 0 -2.53
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+  name "chair(12)"
+}
+Chair {
+  translation 2.85088 0 -10.6539
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "chair(8)"
+}
+Chair {
+  translation 2.82088 0 -9.7439
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "chair(14)"
+}
+Chair {
+  translation -1.25 0 -9.8739
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(15)"
+}
+Chair {
+  translation -1.25 0 -10.6939
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(16)"
+}
+Chair {
+  translation -1.88258 0 1.3379
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(3)"
+}
+Chair {
+  translation -6.31258 0 14.0479
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(5)"
+}
+Chair {
+  translation -4.48258 0 14.0479
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(6)"
+}
+Chair {
+  translation -2.66258 0 14.0479
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(7)"
+}
+Chair {
+  translation -3.74258 0 1.3379
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(4)"
+}
+Wall {
+  translation -1.04 0 -0.11
+  size 12 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -10.46 0 0
+  name "wall(2)"
+  size 2 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 1.93 0 14.1
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(8)"
+  size 2.25 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -21.3 0 14.37
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(33)"
+  size 1.5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.02 0 5.45
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(5)"
+  size 11 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 4.88 0 -6.5
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(11)"
+  size 13 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -2.18 0 15.22
+  rotation 0 1 0 3.14159
+  name "wall(7)"
+  size 18.5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -5.5 0 -2.56
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(3)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -11.35 0 -2.37
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(32)"
+  size 4.7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -11.57 0 -10.41
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(16)"
+  size 5.1 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.9 0 -12.99
+  rotation 0 1 0 3.14159
+  name "wall(12)"
+  size 4 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.9 0 -12.99
+  rotation 0 1 0 3.14159
+  name "wall(49)"
+  size 4 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -3.53 0 -12.99
+  rotation 0 1 0 3.14159
+  name "wall(50)"
+  size 4 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -8.59 0 -12.99
+  rotation 0 1 0 3.14159
+  name "wall(13)"
+  size 6 2.4 0.2
+}
+Wall {
+  translation -35.06 0 -22.65
+  rotation 0 1 0 3.14159
+  name "wall(40)"
+  size 11 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -18.84 0 -27.77
+  rotation 0 1 0 3.14159
+  name "wall(21)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.4 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -23.84 0 -8.62
+  rotation 0 1 0 3.14159
+  name "wall(28)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -33.63 0 -12.23
+  rotation 0 1 0 3.14159
+  name "wall(34)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -28.55 0 -28.43
+  rotation 0 1 0 3.14159
+  name "wall(39)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -41.75 0 -28.77
+  rotation 0 1 0 3.14159
+  name "wall(43)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -23.84 0 -14.33
+  rotation 0 1 0 3.14159
+  name "wall(27)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -23.84 0 9.23
+  rotation 0 1 0 3.14159
+  name "wall(36)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -23.84 0 15.02
+  rotation 0 1 0 3.14159
+  name "wall(47)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -18.79 0 14.94
+  rotation 0 1 0 3.14159
+  name "wall(48)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -26.32 0 -11.44
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(29)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -30.18 0 -15.1
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(31)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -38.31 0 -25.68
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(42)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -45.22 0 -25.86
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(44)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -25 0 -25.54
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(38)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -31.9 0 -25.54
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(41)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -37.04 0 -15.1
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(35)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -26.32 0 12.17
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(30)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.11 0 -15.49
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(1)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -0.34 0 -17.9
+  rotation 0 1 0 3.14159
+  name "wall(15)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -13.84 0 -4.64
+  rotation 0 1 0 3.14159
+  name "wall(17)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 1 0.3
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -13.99 0 -7.9
+  rotation 0 1 0 3.14159
+  name "wall(18)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 1 0.3
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -2.72 0 -15.49
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(14)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -5.52 0 -10.5
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(4)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+CeilingLight {
+  translation 0 54.52 -3.1
+  rotation 0 1 0 0.261799
+  name "ceiling light(1)"
+  pointLightIntensity 94
+}
+CeilingLight {
+  translation -59.0568 32.74 12.7242
+  rotation 0 1 0 0.261799
+  name "ceiling light(4)"
+  pointLightIntensity 94
+}
+CeilingLight {
+  translation 13.3176 32.74 46.5973
+  rotation 0 1 0 0.261799
+  name "ceiling light(3)"
+  pointLightIntensity 94
+}
+CeilingLight {
+  translation -11.7505 32.74 -46.953
+  rotation 0 1 0 0.261799
+  name "ceiling light(2)"
+  pointLightIntensity 94
+}
+WoodenBox {
+  translation -22 0.3 9.63
+}
+WoodenBox {
+  translation -21.67 0.3 10.27
+  name "wooden box(3)"
+}
+WoodenBox {
+  translation -22.32 0.3 9.63
+  name "wooden box(1)"
+}
+WoodenBox {
+  translation -21.85 0.91 9.63
+  name "wooden box(2)"
+}
+TrashBin {
+  translation -25.73 0 14.44
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+}
+TrashBin {
+  translation -24.63 0 14.44
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "trash bin(1)"
+}
+TrashBin {
+  translation -23.45 0 14.44
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "trash bin(2)"
+}
+TrashBin {
+  translation -22.34 0 14.44
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "trash bin(3)"
+}
+CardboardBox {
+  translation 0.56 1.32 2.95
+}
+CardboardBox {
+  translation -9.23 0.2 12.97
+  name "cardboard box(1)"
+}
+Fridge {
+  translation 4 0 -12
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(6)"
+}
+Fridge {
+  translation 4 0 -8
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(7)"
+}
+Sink {
+  translation -2.36 0.79 -16.55
+  rotation 0 -1 0 1.5708
+}
+PanelWithTubes {
+  translation -2.69 0 1.35
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+}
+PanelWithTubes {
+  translation -5.35 0 14.16
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "panel with tubes(2)"
+}
+PanelWithTubes {
+  translation -3.59 0 14.16
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "panel with tubes(3)"
+}
+Table {
+  translation 0.47 0 2.82
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(1)"
+  size 2 1 1
+}
+Table {
+  translation -2.56 0 -2.96
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(2)"
+  size 0.9 1.5 1
+}
+Table {
+  translation 2.19 0 -2.96
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(3)"
+  size 0.7 1.5 1
+}
+Table {
+  translation 2.2 0 -10.36
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(4)"
+  size 0.7 1.5 1
+}
+Table {
+  translation -2 0 -10.36
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(6)"
+  size 0.7 1.5 1
+}
+Table {
+  translation -2.34 0 -16.29
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(5)"
+  size 0.5 1.5 1
+}
+RoCKInShelf {
+  translation -23.72 0 -14.04
+  rotation 0 1 0 -1.5707953071795862
+}
+RoCKInShelf {
+  translation -28.37 0 -28.09
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+  name "RoCKIn shelf(1)"
+}
+RoCKInShelf {
+  translation -33.58 0 -12.54
+  rotation 0 1 0 -1.5707953071795862
+  name "RoCKIn shelf(3)"
+}
+RoCKInShelf {
+  translation -41.78 0 -28.35
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+  name "RoCKIn shelf(2)"
+}
+PottedTree {
+  translation -20.29 0 -27.18
+}
+PottedTree {
+  translation -49.64 0 -22.01
+  name "potted tree(2)"
+}
+PottedTree {
+  translation -49.64 0 -18.8
+  name "potted tree(3)"
+}
+PottedTree {
+  translation -17.18 0 -24.69
+  name "potted tree(1)"
+}
+Sofa {
+  translation -17.1 0 -27
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+}
+Sofa {
+  translation -49.59 0 -20.39
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "sofa(1)"
+}
+PortraitPainting {
+  translation -21.3 0.8 -13.7
+  rotation 0 0 1 3.14
+}
+Pedestrian {
+  translation -25.5 0.91 -13.13
+  rotation -0.7071067811865475 0 0.7071067811865476 3.14
+  controller "<none>"
+}
+Pedestrian {
+  translation -26 0.91 -27.35
+  rotation 0.7071067811865475 0 0.7071067811865475 3.14
+  name "pedestrian(1)"
+  controller "<none>"
+}
+Pedestrian {
+  translation -30.2 0.91 -27.25
+  rotation 0.7071067811865475 0 0.7071067811865475 3.14
+  name "pedestrian(2)"
+  controller "<none>"
+}
+Pedestrian {
+  translation -35.85 0.909999 -13.16
+  rotation 0.7071067811865475 0 0.7071067811865475 3.14
+  name "pedestrian(4)"
+  controller "<none>"
+}
+Pedestrian {
+  translation -43.67 0.91 -27.63
+  rotation 0.7071067811865475 0 0.7071067811865475 3.14
+  name "pedestrian(3)"
+  controller "<none>"
+}
+Bed {
+  translation -25.11 0 -12.95
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+}
+Bed {
+  translation -31.37 0 -13.47
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(2)"
+}
+Bed {
+  translation -26.34 0 -26.96
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+  name "bed(4)"
+}
+Bed {
+  translation -39.63 0 -27.2
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(6)"
+}
+Bed {
+  translation -43.68 0 -27.2
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(7)"
+}
+Bed {
+  translation -30.56 0 -26.96
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(5)"
+}
+Bed {
+  translation -35.74 0 -13.51
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(3)"
+}
+Wall {
+  translation -11.38 0 7.73
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(6)"
+  size 15.2 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -16.28 0 5.29
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(19)"
+  size 20 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -21.27 0 0.37
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(26)"
+  size 21 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -26.72 0 -18.05
+  rotation 0 1 0 3.14159
+  name "wall(24)"
+  size 11 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -42.82 0 -18.05
+  rotation 0 1 0 3.14159
+  name "wall(37)"
+  size 15 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -24.13 0 -22.64
+  rotation 0 1 0 3.14159
+  name "wall(22)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -46.84 0 -22.77
+  rotation 0 1 0 3.14159
+  name "wall(45)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -50.29 0 -20.39
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(46)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -21.27 0 -24.78
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(23)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.4 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -21.27 0 -15.95
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(25)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -16.38 0 -17.92
+  rotation 0 -0.9999999999999999 0 1.5707953071795862
+  name "wall(20)"
+  size 20 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Clock {
+  translation 4.68 1 -6.82
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+}
+WoodenPalletStack {
+  translation -25 0 10.03
+}
+WoodenPalletStack {
+  translation -24.5 0 9.75
+  rotation 0 1 0 -1.5707953071795862
+  name "wooden pallet stack(1)"
+}
+DEF R3_DELIVERY SkidBot {
+  translation 6.57101 0.07 12.28
+  controller "<none>"
+  supervisor TRUE
+}
+Wall {
+  translation 6.5 0 7.62
+  rotation 0 1 0 0
+  name "pharmacy_wall_n"
+  size 9 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.55 0.78 0.72
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 6.43 0 14.84
+  rotation 0 1 0 0
+  name "pharmacy_wall_s"
+  size 9 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.55 0.78 0.72
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 10.89 0 11.34
+  rotation 0 1 0 -1.5707953071795862
+  name "pharmacy_wall_w"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.55 0.78 0.72
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -1 0 3.9
+  rotation 0 1 0 -1.5707953071795862
+  name "pharmacy_wall_e1"
+  size 2.8 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.55 0.78 0.72
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+R2SortingStation {
+  controller "r2_station"
+  translation 9.945 0 10.7
+  rotation 0 1 0 -1.570796
+}
+Solid {
+  translation 9.96 0.002 9.63
+  rotation 0 1 0 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.75 0.15
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 1.1 0.004 2.4
+      }
+    }
+  ]
+  name "r1_reserved_footprint"
+}
+
+# ====================================================================
+# R1 picking rack - generated by tools/build_merged.py
+# Authored in ENU (Z-up), lifted into this NUE world by a -90 deg
+# rotation about X, then yawed -90 deg onto the reserved footprint.
+# DO NOT HAND-EDIT: re-run build_merged.py instead.
+# ====================================================================
+Solid {
+  translation 9.925 0 9.58
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.42 0.43 0.45
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Plane { size 6 6 }
+    }
+  ]
+  name "floor"
+  boundingObject Plane { size 6 6 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.271 9.63
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.86 0.86 0.83
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 1.24 0.46 0.018 }
+    }
+  ]
+  name "shelf_1"
+  contactMaterial "bin"
+  boundingObject Box { size 1.24 0.46 0.018 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.691 9.63
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.86 0.86 0.83
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 1.24 0.46 0.018 }
+    }
+  ]
+  name "shelf_2"
+  contactMaterial "bin"
+  boundingObject Box { size 1.24 0.46 0.018 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.111 9.63
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.86 0.86 0.83
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 1.24 0.46 0.018 }
+    }
+  ]
+  name "shelf_3"
+  contactMaterial "bin"
+  boundingObject Box { size 1.24 0.46 0.018 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.531 9.63
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.86 0.86 0.83
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 1.24 0.46 0.018 }
+    }
+  ]
+  name "shelf_4"
+  contactMaterial "bin"
+  boundingObject Box { size 1.24 0.46 0.018 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.745 0.98 9.04
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.78 0.78 0.76
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.03 0.03 1.96 }
+    }
+  ]
+  name "upright_-539_-180"
+  boundingObject Box { size 0.03 0.03 1.96 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 10.145 0.98 9.04
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.78 0.78 0.76
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.03 0.03 1.96 }
+    }
+  ]
+  name "upright_-539_220"
+  boundingObject Box { size 0.03 0.03 1.96 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.745 0.98 10.22
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.78 0.78 0.76
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.03 0.03 1.96 }
+    }
+  ]
+  name "upright_640_-180"
+  boundingObject Box { size 0.03 0.03 1.96 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 10.145 0.98 10.22
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.78 0.78 0.76
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.03 0.03 1.96 }
+    }
+  ]
+  name "upright_640_220"
+  boundingObject Box { size 0.03 0.03 1.96 }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 10.175 0.98 9.63
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.7 0.71 0.69
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 1.24 0.006 1.96 }
+    }
+  ]
+  name "back_panel"
+  boundingObject Box { size 1.24 0.006 1.96 }
+}
+DEF BIN_T1B1 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.28 9.2175
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T1B1"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T1B2 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.28 9.3625
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T1B2"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T1B3 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.28 9.5075
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T1B3"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T1B4 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.28 9.6525
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T1B4"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T1B5 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.28 9.7975
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T1B5"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T1B6 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.28 9.9425
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T1B6"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T2B1 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.7 9.2175
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T2B1"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T2B2 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.7 9.3625
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T2B2"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T2B3 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.7 9.5075
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T2B3"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T2B4 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.7 9.6525
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T2B4"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T2B5 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.7 9.7975
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T2B5"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T2B6 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.7 9.9425
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T2B6"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T3B1 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.12 9.2175
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T3B1"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T3B2 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.12 9.3625
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T3B2"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T3B3 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.12 9.5075
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T3B3"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T3B4 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.12 9.6525
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T3B4"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T3B5 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.12 9.7975
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T3B5"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T3B6 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.12 9.9425
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T3B6"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T4B1 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.54 9.2175
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T4B1"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T4B2 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.54 9.3625
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T4B2"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T4B3 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.54 9.5075
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T4B3"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T4B4 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.54 9.6525
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T4B4"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T4B5 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.54 9.7975
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T4B5"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+DEF BIN_T4B6 Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 1.54 9.9425
+  children [
+    Pose {
+      translation 0 0 0.002
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.82 0.83 0.8
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.2 0.004 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.098 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation -0.063 0 0.0415
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.09 0.24 0.72
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.004 0.192 0.075 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.098 0.013
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.06 0.17 0.55
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.13 0.004 0.018 }
+        }
+      ]
+    }
+    Pose {
+      translation 0 -0.1004 0.0139
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.4275 0.4275 0.4275
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0806 0.0016 0.0099 }
+        }
+      ]
+    }
+  ]
+  name "bin_T4B6"
+  contactMaterial "bin"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.002
+        children [
+          Box { size 0.13 0.2 0.004 }
+        ]
+      }
+      Pose {
+        translation 0 0.098 0.0415
+        children [
+          Box { size 0.13 0.004 0.075 }
+        ]
+      }
+      Pose {
+        translation 0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation -0.063 0 0.0415
+        children [
+          Box { size 0.004 0.192 0.075 }
+        ]
+      }
+      Pose {
+        translation 0 -0.098 0.013
+        children [
+          Box { size 0.13 0.004 0.018 }
+        ]
+      }
+    ]
+  }
+}
+Solid {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.945 0.31 10.125
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.38 0.4 0.44
+          emissiveColor 0 0 0
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.1416 0.1736 0.62 }
+    }
+  ]
+  name "tray_pedestal"
+  boundingObject Box { size 0.1416 0.1736 0.62 }
+}
+DEF STRIP_T1B1_0 Solid {
+  translation 9.9009 0.288 9.20623
+  rotation -0.366812763 -0.657817755 -0.657817755 2.43844551
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.35 0.9
+          emissiveColor 0.035 0.1225 0.315
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.08 0.026 0.008 }
+    }
+    Pose {
+      translation 0.0328 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0128 0.01716 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b1_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.08 0.026 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B1_1 Solid {
+  translation 9.99217 0.288 9.22003
+  rotation -0.0805429842 -0.704809488 -0.704809488 2.98085367
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.35 0.9
+          emissiveColor 0.035 0.1225 0.315
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.08 0.026 0.008 }
+    }
+    Pose {
+      translation 0.0328 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0128 0.01716 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b1_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.08 0.026 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B2_0 Solid {
+  translation 9.88973 0.288 9.36303
+  rotation -0.0644651811 -0.705635969 -0.705635969 3.01284045
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.7 0.25
+          emissiveColor 0.035 0.245 0.0875
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.07 0.03 0.008 }
+    }
+    Pose {
+      translation 0.0287 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0112 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b2_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.07 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B2_1 Solid {
+  translation 9.97411 0.288 9.34559
+  rotation -0.497283063 -0.61347761 -0.61347761 2.21864926
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.7 0.25
+          emissiveColor 0.035 0.245 0.0875
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.07 0.03 0.008 }
+    }
+    Pose {
+      translation 0.0287 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0112 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b2_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.07 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B3_0 Solid {
+  translation 9.87678 0.2875 9.52544
+  rotation -0.486321857 -0.617855586 -0.617855586 2.23630197
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.95 0.7 0.05
+          emissiveColor 0.3325 0.245 0.0175
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.055 0.024 0.007 }
+    }
+    Pose {
+      translation 0.02255 0 0.0039
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0088 0.01584 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b3_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.055 0.024 0.007 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B3_1 Solid {
+  translation 10.0076 0.2875 9.51517
+  rotation -0.250405484 -0.684579102 -0.684579102 2.65087214
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.95 0.7 0.05
+          emissiveColor 0.3325 0.245 0.0175
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.055 0.024 0.007 }
+    }
+    Pose {
+      translation 0.02255 0 0.0039
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0088 0.01584 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b3_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.055 0.024 0.007 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B4_0 Solid {
+  translation 9.91479 0.2885 9.65054
+  rotation -0.670226883 -0.524783729 -0.524783729 1.96066601
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.15 0.2
+          emissiveColor 0.2975 0.0525 0.07
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.09 0.032 0.009 }
+    }
+    Pose {
+      translation 0.0369 0 0.0049
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0144 0.02112 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b4_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.09 0.032 0.009 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B4_1 Solid {
+  translation 9.98937 0.2885 9.64421
+  rotation -0.326871035 -0.668264666 -0.668264666 2.50974614
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.15 0.2
+          emissiveColor 0.2975 0.0525 0.07
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.09 0.032 0.009 }
+    }
+    Pose {
+      translation 0.0369 0 0.0049
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0144 0.02112 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b4_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.09 0.032 0.009 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B5_0 Solid {
+  translation 9.88738 0.288 9.81159
+  rotation -0.348852667 -0.662684622 -0.662684622 2.47028799
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.55 0.2 0.75
+          emissiveColor 0.1925 0.07 0.2625
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.065 0.028 0.008 }
+    }
+    Pose {
+      translation 0.02665 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0104 0.01848 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b5_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.065 0.028 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B5_1 Solid {
+  translation 9.98707 0.288 9.80362
+  rotation -0.675594869 -0.521330784 -0.521330784 1.95327621
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.55 0.2 0.75
+          emissiveColor 0.1925 0.07 0.2625
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.065 0.028 0.008 }
+    }
+    Pose {
+      translation 0.02665 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0104 0.01848 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b5_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.065 0.028 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B6_0 Solid {
+  translation 9.87536 0.288 9.92704
+  rotation -0.635003314 -0.546246643 -0.546246643 2.01007187
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.75 0.8
+          emissiveColor 0.0175 0.2625 0.28
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.075 0.03 0.008 }
+    }
+    Pose {
+      translation 0.03075 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.012 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b6_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.075 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T1B6_1 Solid {
+  translation 9.99213 0.288 9.95059
+  rotation -0.230697199 -0.688032994 -0.688032994 2.68813174
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.75 0.8
+          emissiveColor 0.0175 0.2625 0.28
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.075 0.03 0.008 }
+    }
+    Pose {
+      translation 0.03075 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.012 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t1b6_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.075 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B1_0 Solid {
+  translation 9.89587 0.708 9.22032
+  rotation -0.3554725 -0.660923332 -0.660923332 2.45850914
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.35 0.9
+          emissiveColor 0.035 0.1225 0.315
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.08 0.026 0.008 }
+    }
+    Pose {
+      translation 0.0328 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0128 0.01716 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b1_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.08 0.026 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B1_1 Solid {
+  translation 9.99736 0.708 9.22751
+  rotation -0.338688451 -0.665315765 -0.665315765 2.48846787
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.35 0.9
+          emissiveColor 0.035 0.1225 0.315
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.08 0.026 0.008 }
+    }
+    Pose {
+      translation 0.0328 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0128 0.01716 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b1_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.08 0.026 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B2_0 Solid {
+  translation 9.89747 0.708 9.36576
+  rotation -0.27429947 -0.679985221 -0.679985221 2.60616302
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.7 0.25
+          emissiveColor 0.035 0.245 0.0875
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.07 0.03 0.008 }
+    }
+    Pose {
+      translation 0.0287 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0112 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b2_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.07 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B2_1 Solid {
+  translation 9.99006 0.708 9.37616
+  rotation -0.962716851 -0.191280245 -0.191280245 1.60878313
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.7 0.25
+          emissiveColor 0.035 0.245 0.0875
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.07 0.03 0.008 }
+    }
+    Pose {
+      translation 0.0287 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0112 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b2_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.07 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B3_0 Solid {
+  translation 9.89425 0.7075 9.47442
+  rotation -0.999031011 -0.0311210487 -0.0311210487 1.57176579
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.95 0.7 0.05
+          emissiveColor 0.3325 0.245 0.0175
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.055 0.024 0.007 }
+    }
+    Pose {
+      translation 0.02255 0 0.0039
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0088 0.01584 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b3_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.055 0.024 0.007 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B3_1 Solid {
+  translation 9.99263 0.7075 9.48709
+  rotation -0.869790724 -0.348901201 -0.348901201 1.70984868
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.95 0.7 0.05
+          emissiveColor 0.3325 0.245 0.0175
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.055 0.024 0.007 }
+    }
+    Pose {
+      translation 0.02255 0 0.0039
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0088 0.01584 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b3_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.055 0.024 0.007 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B4_0 Solid {
+  translation 9.89824 0.7085 9.65783
+  rotation -0.776336545 -0.445702574 -0.445702574 1.82130357
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.15 0.2
+          emissiveColor 0.2975 0.0525 0.07
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.09 0.032 0.009 }
+    }
+    Pose {
+      translation 0.0369 0 0.0049
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0144 0.02112 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b4_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.09 0.032 0.009 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B4_1 Solid {
+  translation 9.99428 0.7085 9.65666
+  rotation -0.355005389 -0.661048854 -0.661048854 2.45933868
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.15 0.2
+          emissiveColor 0.2975 0.0525 0.07
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.09 0.032 0.009 }
+    }
+    Pose {
+      translation 0.0369 0 0.0049
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0144 0.02112 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b4_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.09 0.032 0.009 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B5_0 Solid {
+  translation 9.91289 0.708 9.79557
+  rotation -0.673560869 -0.522645078 -0.522645078 1.95607198
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.55 0.2 0.75
+          emissiveColor 0.1925 0.07 0.2625
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.065 0.028 0.008 }
+    }
+    Pose {
+      translation 0.02665 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0104 0.01848 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b5_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.065 0.028 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B5_1 Solid {
+  translation 9.99647 0.708 9.79555
+  rotation -0.992496453 -0.0864603665 -0.0864603665 1.5783281
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.55 0.2 0.75
+          emissiveColor 0.1925 0.07 0.2625
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.065 0.028 0.008 }
+    }
+    Pose {
+      translation 0.02665 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0104 0.01848 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b5_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.065 0.028 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B6_0 Solid {
+  translation 9.89857 0.708 9.95667
+  rotation -0.0674375568 -0.70549705 -0.70549705 3.00692145
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.75 0.8
+          emissiveColor 0.0175 0.2625 0.28
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.075 0.03 0.008 }
+    }
+    Pose {
+      translation 0.03075 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.012 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b6_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.075 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T2B6_1 Solid {
+  translation 9.98991 0.708 9.96902
+  rotation -0.999882405 -0.0108438132 -0.0108438132 1.57091393
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.75 0.8
+          emissiveColor 0.0175 0.2625 0.28
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.075 0.03 0.008 }
+    }
+    Pose {
+      translation 0.03075 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.012 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t2b6_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.075 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B1_0 Solid {
+  translation 9.87907 1.128 9.22255
+  rotation -0.440023612 -0.634972134 -0.634972134 2.31253934
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.35 0.9
+          emissiveColor 0.035 0.1225 0.315
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.08 0.026 0.008 }
+    }
+    Pose {
+      translation 0.0328 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0128 0.01716 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b1_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.08 0.026 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B1_1 Solid {
+  translation 9.9721 1.128 9.20706
+  rotation -0.531066524 -0.59915288 -0.59915288 2.16521096
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.35 0.9
+          emissiveColor 0.035 0.1225 0.315
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.08 0.026 0.008 }
+    }
+    Pose {
+      translation 0.0328 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0128 0.01716 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b1_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.08 0.026 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B2_0 Solid {
+  translation 9.89119 1.128 9.38171
+  rotation -0.0655284242 -0.705586999 -0.705586999 3.01072291
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.7 0.25
+          emissiveColor 0.035 0.245 0.0875
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.07 0.03 0.008 }
+    }
+    Pose {
+      translation 0.0287 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0112 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b2_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.07 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B2_1 Solid {
+  translation 10.0001 1.128 9.35776
+  rotation -0.27834227 -0.679163302 -0.679163302 2.59865099
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.7 0.25
+          emissiveColor 0.035 0.245 0.0875
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.07 0.03 0.008 }
+    }
+    Pose {
+      translation 0.0287 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0112 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b2_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.07 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B3_0 Solid {
+  translation 9.89852 1.1275 9.50359
+  rotation -0.0896221851 -0.704261267 -0.704261267 2.96282589
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.95 0.7 0.05
+          emissiveColor 0.3325 0.245 0.0175
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.055 0.024 0.007 }
+    }
+    Pose {
+      translation 0.02255 0 0.0039
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0088 0.01584 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b3_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.055 0.024 0.007 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B3_1 Solid {
+  translation 10.0039 1.1275 9.53045
+  rotation -0.967351339 -0.17920852 -0.17920852 1.60398375
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.95 0.7 0.05
+          emissiveColor 0.3325 0.245 0.0175
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.055 0.024 0.007 }
+    }
+    Pose {
+      translation 0.02255 0 0.0039
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0088 0.01584 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b3_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.055 0.024 0.007 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B4_0 Solid {
+  translation 9.89591 1.1285 9.65043
+  rotation -0.313890702 -0.671368985 -0.671368985 2.53328997
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.15 0.2
+          emissiveColor 0.2975 0.0525 0.07
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.09 0.032 0.009 }
+    }
+    Pose {
+      translation 0.0369 0 0.0049
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0144 0.02112 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b4_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.09 0.032 0.009 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B4_1 Solid {
+  translation 9.99298 1.1285 9.64445
+  rotation -0.260378141 -0.682716348 -0.682716348 2.63214821
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.15 0.2
+          emissiveColor 0.2975 0.0525 0.07
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.09 0.032 0.009 }
+    }
+    Pose {
+      translation 0.0369 0 0.0049
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0144 0.02112 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b4_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.09 0.032 0.009 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B5_0 Solid {
+  translation 9.87462 1.128 9.78711
+  rotation -0.684554851 -0.515453517 -0.515453517 1.94102324
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.55 0.2 0.75
+          emissiveColor 0.1925 0.07 0.2625
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.065 0.028 0.008 }
+    }
+    Pose {
+      translation 0.02665 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0104 0.01848 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b5_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.065 0.028 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B5_1 Solid {
+  translation 9.99609 1.128 9.79174
+  rotation -0.479637722 -0.620462592 -0.620462592 2.24714166
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.55 0.2 0.75
+          emissiveColor 0.1925 0.07 0.2625
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.065 0.028 0.008 }
+    }
+    Pose {
+      translation 0.02665 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0104 0.01848 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b5_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.065 0.028 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B6_0 Solid {
+  translation 9.89718 1.128 9.95647
+  rotation -0.994596603 -0.0734084391 -0.0734084391 1.57621435
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.75 0.8
+          emissiveColor 0.0175 0.2625 0.28
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.075 0.03 0.008 }
+    }
+    Pose {
+      translation 0.03075 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.012 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b6_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.075 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T3B6_1 Solid {
+  translation 9.97742 1.128 9.94835
+  rotation -0.718173611 -0.492050132 -0.492050132 1.89595431
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.75 0.8
+          emissiveColor 0.0175 0.2625 0.28
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.075 0.03 0.008 }
+    }
+    Pose {
+      translation 0.03075 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.012 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t3b6_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.075 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B1_0 Solid {
+  translation 9.8992 1.548 9.23554
+  rotation -0.975598694 -0.155253322 -0.155253322 1.59549777
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.35 0.9
+          emissiveColor 0.035 0.1225 0.315
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.08 0.026 0.008 }
+    }
+    Pose {
+      translation 0.0328 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0128 0.01716 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b1_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.08 0.026 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B1_1 Solid {
+  translation 9.99197 1.548 9.21259
+  rotation -0.906853255 -0.298007695 -0.298007695 1.66841555
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.35 0.9
+          emissiveColor 0.035 0.1225 0.315
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.08 0.026 0.008 }
+    }
+    Pose {
+      translation 0.0328 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0128 0.01716 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b1_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.08 0.026 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B2_0 Solid {
+  translation 9.89083 1.548 9.37099
+  rotation -0.115252395 -0.702394791 -0.702394791 2.91210041
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.7 0.25
+          emissiveColor 0.035 0.245 0.0875
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.07 0.03 0.008 }
+    }
+    Pose {
+      translation 0.0287 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0112 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b2_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.07 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B2_1 Solid {
+  translation 9.98785 1.548 9.34212
+  rotation -0.0748737822 -0.705121946 -0.705121946 2.99212398
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.1 0.7 0.25
+          emissiveColor 0.035 0.245 0.0875
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.07 0.03 0.008 }
+    }
+    Pose {
+      translation 0.0287 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0112 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b2_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.07 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B3_0 Solid {
+  translation 9.87577 1.5475 9.48323
+  rotation -0.385869369 -0.652343786 -0.652343786 2.40506113
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.95 0.7 0.05
+          emissiveColor 0.3325 0.245 0.0175
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.055 0.024 0.007 }
+    }
+    Pose {
+      translation 0.02255 0 0.0039
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0088 0.01584 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b3_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.055 0.024 0.007 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B3_1 Solid {
+  translation 9.98889 1.5475 9.4806
+  rotation -0.16879074 -0.696961149 -0.696961149 2.8071634
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.95 0.7 0.05
+          emissiveColor 0.3325 0.245 0.0175
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.055 0.024 0.007 }
+    }
+    Pose {
+      translation 0.02255 0 0.0039
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0088 0.01584 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b3_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.055 0.024 0.007 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B4_0 Solid {
+  translation 9.88995 1.5485 9.646
+  rotation -0.714040532 -0.495048542 -0.495048542 1.90141842
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.15 0.2
+          emissiveColor 0.2975 0.0525 0.07
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.09 0.032 0.009 }
+    }
+    Pose {
+      translation 0.0369 0 0.0049
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0144 0.02112 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b4_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.09 0.032 0.009 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B4_1 Solid {
+  translation 9.98542 1.5485 9.64987
+  rotation -0.394513684 -0.649753397 -0.649753397 2.39005692
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.85 0.15 0.2
+          emissiveColor 0.2975 0.0525 0.07
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.09 0.032 0.009 }
+    }
+    Pose {
+      translation 0.0369 0 0.0049
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0144 0.02112 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b4_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.09 0.032 0.009 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B5_0 Solid {
+  translation 9.89634 1.548 9.82679
+  rotation -0.946188378 -0.228831328 -0.228831328 1.62608174
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.55 0.2 0.75
+          emissiveColor 0.1925 0.07 0.2625
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.065 0.028 0.008 }
+    }
+    Pose {
+      translation 0.02665 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0104 0.01848 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b5_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.065 0.028 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B5_1 Solid {
+  translation 9.96963 1.548 9.77776
+  rotation -0.557805821 -0.586878465 -0.586878465 2.12395985
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.55 0.2 0.75
+          emissiveColor 0.1925 0.07 0.2625
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.065 0.028 0.008 }
+    }
+    Pose {
+      translation 0.02665 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.0104 0.01848 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b5_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.065 0.028 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B6_0 Solid {
+  translation 9.90621 1.548 9.93456
+  rotation -0.388910246 -0.651440259 -0.651440259 2.39977297
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.75 0.8
+          emissiveColor 0.0175 0.2625 0.28
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.075 0.03 0.008 }
+    }
+    Pose {
+      translation 0.03075 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.012 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b6_0"
+  contactMaterial "strip"
+  boundingObject Box { size 0.075 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF STRIP_T4B6_1 Solid {
+  translation 9.99745 1.548 9.91801
+  rotation -0.18025654 -0.695524112 -0.695524112 2.78490982
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.75 0.8
+          emissiveColor 0.0175 0.2625 0.28
+          specularColor 0.05 0.05 0.05
+        }
+      }
+      geometry Box { size 0.075 0.03 0.008 }
+    }
+    Pose {
+      translation 0.03075 0 0.0044
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.95 0.95 0.95
+              emissiveColor 0.38 0.38 0.38
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.012 0.0198 0.0008 }
+        }
+      ]
+    }
+  ]
+  name "strip_t4b6_1"
+  contactMaterial "strip"
+  boundingObject Box { size 0.075 0.03 0.008 }
+  physics Physics { density -1 mass 0.02 }
+}
+DEF ARM_T3 Robot {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.925 1.12 9.58
+  children [
+    Solid {
+      translation 0.06 -0.15 0.36
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.38 0.4 0.44
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 1.3 0.034 0.03 }
+        }
+      ]
+      name "rail_t3"
+    }
+    Solid {
+      translation -0.57 -0.15 0.38
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.38 0.4 0.44
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.03 0.05 0.07 }
+        }
+      ]
+      name "rail_post_t3_-57"
+    }
+    Solid {
+      translation 0.69 -0.15 0.38
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.38 0.4 0.44
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.03 0.05 0.07 }
+        }
+      ]
+      name "rail_post_t3_69"
+    }
+    SliderJoint {
+      jointParameters JointParameters { axis 1 0 0 minStop -0.505 maxStop 0.625 }
+      device [
+        LinearMotor { name "rail_motor" maxVelocity 0.45 maxForce 600 minPosition -0.5 maxPosition 0.62 }
+        PositionSensor { name "rail_sensor" }
+      ]
+      endPoint DEF CARRIAGE_T3 Solid {
+        translation 0 -0.15 0.32
+        children [
+          Pose {
+            translation 0 0 0.04
+            children [
+              Shape {
+                appearance Appearance {
+                  material Material {
+                    diffuseColor 0.95 0.55 0.1
+                    emissiveColor 0.1425 0.0825 0.015
+                    specularColor 0.05 0.05 0.05
+                  }
+                }
+                geometry Box { size 0.09 0.06 0.04 }
+              }
+            ]
+          }
+          Pose {
+            translation 0 0 0.02
+            children [
+              Shape {
+                appearance Appearance {
+                  material Material {
+                    diffuseColor 0.55 0.57 0.6
+                    emissiveColor 0 0 0
+                    specularColor 0.05 0.05 0.05
+                  }
+                }
+                geometry Box { size 0.048 0.048 0.04 }
+              }
+            ]
+          }
+          Pose {
+            translation 0 0 0
+            children [
+              Shape {
+                appearance Appearance {
+                  material Material {
+                    diffuseColor 0.42 0.86 0.24
+                    emissiveColor 0.0504 0.1032 0.0288
+                    specularColor 0.05 0.05 0.05
+                  }
+                }
+                geometry Sphere { radius 0.04 subdivision 3 }
+              }
+            ]
+          }
+          HingeJoint {
+            jointParameters HingeJointParameters { axis 1 0 0 anchor 0 0 0 }
+            device [
+              RotationalMotor { name "shoulder_motor" maxVelocity 2.2 maxTorque 120 minPosition -2.8 maxPosition 2.8 }
+              PositionSensor { name "shoulder_sensor" }
+            ]
+            endPoint DEF UPPER_ARM Solid {
+              translation 0 0.21 0
+              children [
+                Pose {
+                  translation 0 -0.105 0
+                  children [
+                    Shape {
+                      appearance Appearance {
+                        material Material {
+                          diffuseColor 0.22 0.23 0.26
+                          emissiveColor 0 0 0
+                          specularColor 0.05 0.05 0.05
+                        }
+                      }
+                      geometry Box { size 0.052 0.18 0.052 }
+                    }
+                  ]
+                }
+                Pose {
+                  translation 0 0 0
+                  children [
+                    Shape {
+                      appearance Appearance {
+                        material Material {
+                          diffuseColor 0.42 0.86 0.24
+                          emissiveColor 0.0504 0.1032 0.0288
+                          specularColor 0.05 0.05 0.05
+                        }
+                      }
+                      geometry Sphere { radius 0.036 subdivision 3 }
+                    }
+                  ]
+                }
+                HingeJoint {
+                  jointParameters HingeJointParameters { axis 1 0 0 anchor 0 0 0 }
+                  device [
+                    RotationalMotor { name "elbow_motor" maxVelocity 2.2 maxTorque 80 minPosition -2.8 maxPosition 2.8 }
+                    PositionSensor { name "elbow_sensor" }
+                  ]
+                  endPoint DEF FOREARM Solid {
+                    translation 0 0.21 0
+                    children [
+                      Pose {
+                        translation 0 -0.105 0
+                        children [
+                          Shape {
+                            appearance Appearance {
+                              material Material {
+                                diffuseColor 0.22 0.23 0.26
+                                emissiveColor 0 0 0
+                                specularColor 0.05 0.05 0.05
+                              }
+                            }
+                            geometry Box { size 0.046 0.18 0.046 }
+                          }
+                        ]
+                      }
+                      Pose {
+                        translation 0 0 0
+                        children [
+                          Shape {
+                            appearance Appearance {
+                              material Material {
+                                diffuseColor 0.42 0.86 0.24
+                                emissiveColor 0.0504 0.1032 0.0288
+                                specularColor 0.05 0.05 0.05
+                              }
+                            }
+                            geometry Sphere { radius 0.032 subdivision 3 }
+                          }
+                        ]
+                      }
+                      HingeJoint {
+                        jointParameters HingeJointParameters { axis 1 0 0 anchor 0 0 0 }
+                        device [
+                          RotationalMotor { name "wrist_pitch_motor" maxVelocity 2.2 maxTorque 40 minPosition -2.8 maxPosition 2.8 }
+                          PositionSensor { name "wrist_pitch_sensor" }
+                        ]
+                        endPoint DEF WRIST Solid {
+                          translation 0 0 0
+                          children [
+                            Pose {
+                              translation 0 0 0
+                              children [
+                                Shape {
+                                  appearance Appearance {
+                                    material Material {
+                                      diffuseColor 0.42 0.86 0.24
+                                      emissiveColor 0.0504 0.1032 0.0288
+                                      specularColor 0.05 0.05 0.05
+                                    }
+                                  }
+                                  geometry Sphere { radius 0.03 subdivision 3 }
+                                }
+                              ]
+                            }
+                            Camera {
+                              translation 0.13 -0.055 0
+                              rotation 0.5773503 0.5773503 0.5773503 2.0943951
+                              name "camera"
+                              fieldOfView 1
+                              width 640
+                              height 480
+                              near 0.03
+                              children [
+                                Shape {
+                                  appearance Appearance {
+                                    material Material {
+                                      diffuseColor 0.1 0.1 0.12
+                                      emissiveColor 0 0 0
+                                      specularColor 0.05 0.05 0.05
+                                    }
+                                  }
+                                  geometry Box { size 0.03 0.026 0.026 }
+                                }
+                              ]
+                            }
+                            HingeJoint {
+                              jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0 0 }
+                              device [
+                                RotationalMotor { name "tool_roll_motor" maxVelocity 2.2 maxTorque 20 minPosition -1.6 maxPosition 1.6 }
+                                PositionSensor { name "tool_roll_sensor" }
+                              ]
+                              endPoint DEF TOOL Solid {
+                                translation 0 0 0
+                                children [
+                                  Pose {
+                                    translation 0 0.03 0
+                                    children [
+                                      Shape {
+                                        appearance Appearance {
+                                          material Material {
+                                            diffuseColor 0.62 0.64 0.68
+                                            emissiveColor 0 0 0
+                                            specularColor 0.05 0.05 0.05
+                                          }
+                                        }
+                                        geometry Box { size 0.062 0.048 0.04 }
+                                      }
+                                    ]
+                                  }
+                                  SliderJoint {
+                                    jointParameters JointParameters {
+                                      axis 1 0 0
+                                      minStop -0.011
+                                      maxStop 0.021
+                                    }
+                                    device [
+                                      LinearMotor { name "finger_left_motor" maxVelocity 0.2 maxForce 60 minPosition -0.01 maxPosition 0.02 }
+                                      PositionSensor { name "finger_left_sensor" }
+                                    ]
+                                    endPoint Solid {
+                                      translation 0.02 0.076 0
+                                      children [
+                                        Shape {
+                                          appearance Appearance {
+                                            material Material {
+                                              diffuseColor 0.92 0.38 0.1
+                                              emissiveColor 0.138 0.057 0.015
+                                              specularColor 0.05 0.05 0.05
+                                            }
+                                          }
+                                          geometry Box { size 0.006 0.048 0.028 }
+                                        }
+                                      ]
+                                      name "finger_left"
+                                    }
+                                  }
+                                  SliderJoint {
+                                    jointParameters JointParameters {
+                                      axis 1 0 0
+                                      minStop -0.021
+                                      maxStop 0.011
+                                    }
+                                    device [
+                                      LinearMotor { name "finger_right_motor" maxVelocity 0.2 maxForce 60 minPosition -0.02 maxPosition 0.01 }
+                                      PositionSensor { name "finger_right_sensor" }
+                                    ]
+                                    endPoint Solid {
+                                      translation -0.02 0.076 0
+                                      children [
+                                        Shape {
+                                          appearance Appearance {
+                                            material Material {
+                                              diffuseColor 0.92 0.38 0.1
+                                              emissiveColor 0.138 0.057 0.015
+                                              specularColor 0.05 0.05 0.05
+                                            }
+                                          }
+                                          geometry Box { size 0.006 0.048 0.028 }
+                                        }
+                                      ]
+                                      name "finger_right"
+                                    }
+                                  }
+                                ]
+                                name "tool"
+                              }
+                            }
+                          ]
+                          name "wrist"
+                        }
+                      }
+                    ]
+                    name "forearm"
+                  }
+                }
+              ]
+              name "upper_arm"
+            }
+          }
+        ]
+        name "carriage_t3"
+      }
+    }
+  ]
+  name "R1_T3"
+  controller "r1_controller"
+  controllerArgs [ "--merged-frame" ]
+  supervisor TRUE
+}
+DEF ARM_T4 Robot {
+  rotation -0.577350269 -0.577350269 -0.577350269 2.0943951
+  translation 9.925 1.54 9.58
+  children [
+    Solid {
+      translation 0.06 -0.15 0.36
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.38 0.4 0.44
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 1.3 0.034 0.03 }
+        }
+      ]
+      name "rail_t4"
+    }
+    Solid {
+      translation -0.57 -0.15 0.38
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.38 0.4 0.44
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.03 0.05 0.07 }
+        }
+      ]
+      name "rail_post_t4_-57"
+    }
+    Solid {
+      translation 0.69 -0.15 0.38
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.38 0.4 0.44
+              emissiveColor 0 0 0
+              specularColor 0.05 0.05 0.05
+            }
+          }
+          geometry Box { size 0.03 0.05 0.07 }
+        }
+      ]
+      name "rail_post_t4_69"
+    }
+    SliderJoint {
+      jointParameters JointParameters { axis 1 0 0 minStop -0.505 maxStop 0.625 }
+      device [
+        LinearMotor { name "rail_motor" maxVelocity 0.45 maxForce 600 minPosition -0.5 maxPosition 0.62 }
+        PositionSensor { name "rail_sensor" }
+      ]
+      endPoint DEF CARRIAGE_T4 Solid {
+        translation 0 -0.15 0.32
+        children [
+          Pose {
+            translation 0 0 0.04
+            children [
+              Shape {
+                appearance Appearance {
+                  material Material {
+                    diffuseColor 0.95 0.55 0.1
+                    emissiveColor 0.1425 0.0825 0.015
+                    specularColor 0.05 0.05 0.05
+                  }
+                }
+                geometry Box { size 0.09 0.06 0.04 }
+              }
+            ]
+          }
+          Pose {
+            translation 0 0 0.02
+            children [
+              Shape {
+                appearance Appearance {
+                  material Material {
+                    diffuseColor 0.55 0.57 0.6
+                    emissiveColor 0 0 0
+                    specularColor 0.05 0.05 0.05
+                  }
+                }
+                geometry Box { size 0.048 0.048 0.04 }
+              }
+            ]
+          }
+          Pose {
+            translation 0 0 0
+            children [
+              Shape {
+                appearance Appearance {
+                  material Material {
+                    diffuseColor 0.42 0.86 0.24
+                    emissiveColor 0.0504 0.1032 0.0288
+                    specularColor 0.05 0.05 0.05
+                  }
+                }
+                geometry Sphere { radius 0.04 subdivision 3 }
+              }
+            ]
+          }
+          HingeJoint {
+            jointParameters HingeJointParameters { axis 1 0 0 anchor 0 0 0 }
+            device [
+              RotationalMotor { name "shoulder_motor" maxVelocity 2.2 maxTorque 120 minPosition -2.8 maxPosition 2.8 }
+              PositionSensor { name "shoulder_sensor" }
+            ]
+            endPoint DEF UPPER_ARM Solid {
+              translation 0 0.21 0
+              children [
+                Pose {
+                  translation 0 -0.105 0
+                  children [
+                    Shape {
+                      appearance Appearance {
+                        material Material {
+                          diffuseColor 0.22 0.23 0.26
+                          emissiveColor 0 0 0
+                          specularColor 0.05 0.05 0.05
+                        }
+                      }
+                      geometry Box { size 0.052 0.18 0.052 }
+                    }
+                  ]
+                }
+                Pose {
+                  translation 0 0 0
+                  children [
+                    Shape {
+                      appearance Appearance {
+                        material Material {
+                          diffuseColor 0.42 0.86 0.24
+                          emissiveColor 0.0504 0.1032 0.0288
+                          specularColor 0.05 0.05 0.05
+                        }
+                      }
+                      geometry Sphere { radius 0.036 subdivision 3 }
+                    }
+                  ]
+                }
+                HingeJoint {
+                  jointParameters HingeJointParameters { axis 1 0 0 anchor 0 0 0 }
+                  device [
+                    RotationalMotor { name "elbow_motor" maxVelocity 2.2 maxTorque 80 minPosition -2.8 maxPosition 2.8 }
+                    PositionSensor { name "elbow_sensor" }
+                  ]
+                  endPoint DEF FOREARM Solid {
+                    translation 0 0.21 0
+                    children [
+                      Pose {
+                        translation 0 -0.105 0
+                        children [
+                          Shape {
+                            appearance Appearance {
+                              material Material {
+                                diffuseColor 0.22 0.23 0.26
+                                emissiveColor 0 0 0
+                                specularColor 0.05 0.05 0.05
+                              }
+                            }
+                            geometry Box { size 0.046 0.18 0.046 }
+                          }
+                        ]
+                      }
+                      Pose {
+                        translation 0 0 0
+                        children [
+                          Shape {
+                            appearance Appearance {
+                              material Material {
+                                diffuseColor 0.42 0.86 0.24
+                                emissiveColor 0.0504 0.1032 0.0288
+                                specularColor 0.05 0.05 0.05
+                              }
+                            }
+                            geometry Sphere { radius 0.032 subdivision 3 }
+                          }
+                        ]
+                      }
+                      HingeJoint {
+                        jointParameters HingeJointParameters { axis 1 0 0 anchor 0 0 0 }
+                        device [
+                          RotationalMotor { name "wrist_pitch_motor" maxVelocity 2.2 maxTorque 40 minPosition -2.8 maxPosition 2.8 }
+                          PositionSensor { name "wrist_pitch_sensor" }
+                        ]
+                        endPoint DEF WRIST Solid {
+                          translation 0 0 0
+                          children [
+                            Pose {
+                              translation 0 0 0
+                              children [
+                                Shape {
+                                  appearance Appearance {
+                                    material Material {
+                                      diffuseColor 0.42 0.86 0.24
+                                      emissiveColor 0.0504 0.1032 0.0288
+                                      specularColor 0.05 0.05 0.05
+                                    }
+                                  }
+                                  geometry Sphere { radius 0.03 subdivision 3 }
+                                }
+                              ]
+                            }
+                            Camera {
+                              translation 0.13 -0.055 0
+                              rotation 0.5773503 0.5773503 0.5773503 2.0943951
+                              name "camera"
+                              fieldOfView 1
+                              width 640
+                              height 480
+                              near 0.03
+                              children [
+                                Shape {
+                                  appearance Appearance {
+                                    material Material {
+                                      diffuseColor 0.1 0.1 0.12
+                                      emissiveColor 0 0 0
+                                      specularColor 0.05 0.05 0.05
+                                    }
+                                  }
+                                  geometry Box { size 0.03 0.026 0.026 }
+                                }
+                              ]
+                            }
+                            HingeJoint {
+                              jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0 0 }
+                              device [
+                                RotationalMotor { name "tool_roll_motor" maxVelocity 2.2 maxTorque 20 minPosition -1.6 maxPosition 1.6 }
+                                PositionSensor { name "tool_roll_sensor" }
+                              ]
+                              endPoint DEF TOOL Solid {
+                                translation 0 0 0
+                                children [
+                                  Pose {
+                                    translation 0 0.03 0
+                                    children [
+                                      Shape {
+                                        appearance Appearance {
+                                          material Material {
+                                            diffuseColor 0.62 0.64 0.68
+                                            emissiveColor 0 0 0
+                                            specularColor 0.05 0.05 0.05
+                                          }
+                                        }
+                                        geometry Box { size 0.062 0.048 0.04 }
+                                      }
+                                    ]
+                                  }
+                                  SliderJoint {
+                                    jointParameters JointParameters {
+                                      axis 1 0 0
+                                      minStop -0.011
+                                      maxStop 0.021
+                                    }
+                                    device [
+                                      LinearMotor { name "finger_left_motor" maxVelocity 0.2 maxForce 60 minPosition -0.01 maxPosition 0.02 }
+                                      PositionSensor { name "finger_left_sensor" }
+                                    ]
+                                    endPoint Solid {
+                                      translation 0.02 0.076 0
+                                      children [
+                                        Shape {
+                                          appearance Appearance {
+                                            material Material {
+                                              diffuseColor 0.92 0.38 0.1
+                                              emissiveColor 0.138 0.057 0.015
+                                              specularColor 0.05 0.05 0.05
+                                            }
+                                          }
+                                          geometry Box { size 0.006 0.048 0.028 }
+                                        }
+                                      ]
+                                      name "finger_left"
+                                    }
+                                  }
+                                  SliderJoint {
+                                    jointParameters JointParameters {
+                                      axis 1 0 0
+                                      minStop -0.021
+                                      maxStop 0.011
+                                    }
+                                    device [
+                                      LinearMotor { name "finger_right_motor" maxVelocity 0.2 maxForce 60 minPosition -0.02 maxPosition 0.01 }
+                                      PositionSensor { name "finger_right_sensor" }
+                                    ]
+                                    endPoint Solid {
+                                      translation -0.02 0.076 0
+                                      children [
+                                        Shape {
+                                          appearance Appearance {
+                                            material Material {
+                                              diffuseColor 0.92 0.38 0.1
+                                              emissiveColor 0.138 0.057 0.015
+                                              specularColor 0.05 0.05 0.05
+                                            }
+                                          }
+                                          geometry Box { size 0.006 0.048 0.028 }
+                                        }
+                                      ]
+                                      name "finger_right"
+                                    }
+                                  }
+                                ]
+                                name "tool"
+                              }
+                            }
+                          ]
+                          name "wrist"
+                        }
+                      }
+                    ]
+                    name "forearm"
+                  }
+                }
+              ]
+              name "upper_arm"
+            }
+          }
+        ]
+        name "carriage_t4"
+      }
+    }
+  ]
+  name "R1_T4"
+  controller "r1_controller"
+  controllerArgs [ "--merged-frame" ]
+  supervisor TRUE
+}
+DEF R1_DROP_POINT Transform {
+  translation 9.945 0.62 10.125
+  children [
+  ]
+}
+DEF R1_R2_CHUTE Solid {
+  # GENERATED by tools/handover.py via build_merged.py — do not hand-edit.
+  #
+  # R1 cannot reach R2's funnel: its rail stops 120 mm short of a 220 mm
+  # mouth. This chute spans the gap. R1 walks each strip down it under
+  # supervisor control (a free strip tunnels at this timestep) and lets go
+  # inside the funnel's capture volume, where R2 takes ownership.
+  name "r1_r2_transfer_chute"
+  translation 0 0 0
+  children [
+    DEF CHUTE_APP PBRAppearance {
+      baseColor 0.62 0.64 0.68
+      roughness 0.35
+      metalness 0.85
+    }
+    Pose {
+      translation 9.9450 0.6580 10.2150
+      rotation 1 0 0 0.43633
+      children [
+        Shape {
+          appearance USE CHUTE_APP
+          geometry Box { size 0.205 0.0080 0.1986 }
+        }
+      ]
+    }
+      Pose {
+        translation 10.0475 0.6805 10.2150
+        rotation 0.823034 -0.554528 0.122936 0.52624
+        children [
+          Shape {
+            appearance USE CHUTE_APP
+            geometry Box { size 0.006 0.045 0.1986 }
+          }
+        ]
+      }
+      Pose {
+        translation 9.8425 0.6805 10.2150
+        rotation 0.823034 0.554528 -0.122936 0.52624
+        children [
+          Shape {
+            appearance USE CHUTE_APP
+            geometry Box { size 0.006 0.045 0.1986 }
+          }
+        ]
+      }
+  ]
+  # NO boundingObject, NO physics -- deliberately, and at the cost of a crash
+  # to learn it twice.
+  #
+  # The strip's whole journey down this chute is written by the supervisor:
+  # arm.py sets its translation every tick and calls resetPhysics(). The chute
+  # never has to hold anything up, so a collision shell buys nothing -- and
+  # what it costs is a dynamic body being teleported into a static box once
+  # per tick, which is the same mistake that had R2's belt flinging containers
+  # across the deck, except this one took Webots down with it.
+  #
+  # The guided path still rides 6 mm above the floor's top face, so it
+  # LOOKS like a strip sliding down a chute. It just isn't being simulated
+  # as one.
+}

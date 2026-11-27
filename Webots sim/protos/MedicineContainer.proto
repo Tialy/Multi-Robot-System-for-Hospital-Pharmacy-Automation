@@ -1,0 +1,115 @@
+#VRML_SIM R2025a utf8
+# MedicineContainer -- one tray the R2 gantry moves between grids.
+#
+# NUE world (Y up). Size 0.060 (X) x 0.050 (Y) x 0.060 (Z), matching
+# CONTAINER_SIZE in controllers/r2_station/config.py. If you change one, change
+# both -- geometry.py computes every gantry target from the config value, so a
+# mismatch shows up as the head stopping 1 cm above the lid.
+#
+# WHY A Connector AND NOT A GRIPPER
+# ---------------------------------
+# A friction gripper in Webots at a 32 ms timestep is a coin flip: contact
+# solving at that step size lets small objects squirt out of the jaws, and the
+# failure is intermittent, which is the worst kind. A Connector is a declarative
+# joint -- lock() welds the two bodies, unlock() frees them -- so pick-and-place
+# becomes deterministic and the state machine is testing its own logic rather
+# than the contact solver's mood.
+#
+# The cost of that choice is honesty: R2's real gantry will use an electromagnet
+# or a vacuum cup, and those DO fail to pick up. station_core.Transfer therefore
+# still verifies the latch took (VERIFY_ON) even though in Webots it always
+# will. Simulating a mechanism you do not have is fine; simulating away a
+# failure mode you will have is not.
+#
+# CONNECTOR AXIS
+# --------------
+# A Webots Connector mates along its own +Z axis. This lid connector must point
+# UP (+Y in the world), so it is rotated -90 deg about X: that maps local +Z to
+# world +Y. The gantry head carries the mirror image, rotated +90 deg about X so
+# its +Z points down. Get one of these backwards and the two will sit 1 mm apart
+# and never latch, with no error message.
+
+PROTO MedicineContainer [
+  field SFVec3f    translation  0 0 0
+  field SFRotation rotation     0 1 0 0
+  field SFString   name         "container"
+  field SFColor    bodyColor    0.85 0.85 0.88
+  field SFColor    lidColor     0.20 0.55 0.85
+  field SFString   contents     ""          # free text: what is inside
+  field SFFloat    mass         0.020
+]
+{
+  # A Robot node, NOT a Solid -- and that is not a style choice.
+  #
+  # Connector is a *device*, and Webots requires every device to sit inside a
+  # Robot node. The first version of this PROTO was a Solid, and Webots refused
+  # the import at runtime: the containers never appeared in the world, while the
+  # station's bookkeeping happily recorded four of them. Book and world diverged
+  # silently, which is precisely the failure this whole design is built to
+  # prevent -- and it happened in the fifty lines of demo scaffolding that were
+  # not covered by the test rig.
+  #
+  # controller "<none>" means no process is started; the container is passive
+  # furniture that merely happens to be allowed to own a Connector.
+  Robot {
+    translation IS translation
+    rotation    IS rotation
+    name        IS name
+    model       "medicine container"
+    description IS contents
+    controller  "<none>"
+    supervisor  FALSE
+
+    children [
+      # ── Tray body ───────────────────────────────────────────────────
+      DEF BODY Shape {
+        appearance PBRAppearance {
+          baseColor IS bodyColor
+          roughness 0.7
+          metalness 0.0
+        }
+        geometry Box { size 0.060 0.050 0.060 }
+      }
+
+      # ── Coloured lid, so containers are tellable apart on screen ────
+      Transform {
+        translation 0 0.026 0
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor IS lidColor
+              roughness 0.4
+              metalness 0.1
+            }
+            geometry Box { size 0.056 0.004 0.056 }
+          }
+        ]
+      }
+
+      # ── Latch plate: the passive half of the gantry coupling ────────
+      # Sits on the lid at Y = +0.025 (the container's top face), pointing up.
+      DEF LATCH Connector {
+        translation 0 0.025 0
+        rotation    1 0 0 -1.5708
+        name        "container_latch"
+        model       "r2_latch"
+        type        "passive"
+        autoLock    FALSE
+        distanceTolerance 0.012
+        axisTolerance     0.35
+        # pi, not 3.15. Webots rejects anything above pi outright -- it
+        # printed a warning per container and fell back to a default, which
+        # is a silently different latch than the one intended. "Any rotation
+        # is acceptable" is exactly pi, not a bit more.
+        rotationTolerance 3.14159
+        numberOfRotations 0
+      }
+    ]
+
+    boundingObject Box { size 0.060 0.050 0.060 }
+    physics Physics {
+      density -1
+      mass    IS mass
+    }
+  }
+}

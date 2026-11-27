@@ -1,0 +1,23 @@
+======================================================================
+LEVEL 5 -- END TO END (R1 picks, R2 sorts, R3 delivers)
+======================================================================
+        orders come from R1's database; nothing here is scripted.
+        finished at t = 84.3 s; R1's orders: ORD-1001
+
+A. Every strip R1 picked reached R2
+  PASS   1. ORD-1001: 2 picked by R1, 2 caught by R2   [STRIP_T3B4_0, STRIP_T4B1_0]
+
+B. Sorted, staged, loaded, delivered
+  PASS   2. ORD-1001 staged in its own compartment   [C1]
+  PASS   3. ORD-1001: R3 on the dock mark when R2 discharged   [11 mm, -1.0 deg]
+  PASS   4. ORD-1001 DELIVERED   [DELIVERED]
+  PASS   5. STRIP_T3B4_0 is on the ward tray   [37 mm from the ward tray]
+  PASS   6. STRIP_T4B1_0 is on the ward tray   [16 mm from the ward tray]
+
+C. At rest
+  PASS   7. no faults
+  PASS   8. shutter closed
+
+======================================================================
+LEVEL 5 RESULT: PASS (8/8 checks)
+======================================================================
