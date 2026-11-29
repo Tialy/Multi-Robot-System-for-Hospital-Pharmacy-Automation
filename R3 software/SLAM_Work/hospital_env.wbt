@@ -1,0 +1,1101 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bedroom/protos/Bed.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/school_furniture/protos/Clock.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/paintings/protos/PortraitPainting.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/humans/pedestrian/protos/Pedestrian.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/samples/contests/rockin/protos/RoCKInShelf.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/plants/protos/PottedTree.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Sofa.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/chairs/protos/Chair.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/fridge/protos/Fridge.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/street_furniture/protos/TrashBin.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/hospital/protos/DripStand.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/hospital/protos/MedicineBottle.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/robotis/protos/RobotisLds01.proto"
+
+WorldInfo {
+  coordinateSystem "NUE"
+}
+Viewpoint {
+  orientation -0.4743366605531536 0.6349967035740156 0.6097408620925908 3.9705335623050724
+  position 8.504206166125979 27.65993171446763 14.207306718841036
+  follow "TurtleBot3Burger"
+}
+Floor {
+  translation -18 0 -8
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  size 67 50
+  tileSize 3 3
+  appearance Parquetry {
+    type "light strip"
+  }
+}
+DEF flacon MedicineBottle {
+  translation -0.450255 1.01865 13.8715
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(9)"
+}
+DEF flacon MedicineBottle {
+  translation -0.460425 1.01869 14.0208
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(8)"
+}
+DEF flacon MedicineBottle {
+  translation -0.180056 1.01838 13.692
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(3)"
+}
+DEF flacon MedicineBottle {
+  translation -0.219838 1.01842 13.5018
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(4)"
+}
+DEF flacon MedicineBottle {
+  translation -0.300478 1.01853 14.0613
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(5)"
+}
+DEF flacon MedicineBottle {
+  translation -0.320148 1.01855 13.7713
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(6)"
+}
+DEF flacon MedicineBottle {
+  translation -0.359853 1.01857 13.5116
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(7)"
+}
+CardboardBox {
+  translation -0.03 1.27 6.14
+  name "cardboard box(5)"
+}
+CardboardBox {
+  translation -0.03 1.27 7.07
+  name "cardboard box(6)"
+}
+CardboardBox {
+  translation -0.03 1.27 4.49
+  name "cardboard box(7)"
+}
+CardboardBox {
+  translation -0.03 1.27 8.03
+  name "cardboard box(8)"
+}
+CardboardBox {
+  translation -10.28 0.2 13.6
+  name "cardboard box(4)"
+}
+CardboardBox {
+  translation -10.48 0.2 12.44
+  name "cardboard box(3)"
+}
+CardboardBox {
+  translation -10.48 0.2 11.63
+  name "cardboard box(2)"
+}
+Chair {
+  translation 2.76 0 -2.42
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(9)"
+}
+Chair {
+  translation 2.79 0 -3.37
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "chair(10)"
+}
+Chair {
+  translation -1.9 0 -3.37
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "chair(11)"
+}
+Chair {
+  translation -1.92 0 -2.53
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+  name "chair(12)"
+}
+Chair {
+  translation 2.85088 0 -10.6539
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "chair(8)"
+}
+Chair {
+  translation 2.82088 0 -9.7439
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "chair(14)"
+}
+Chair {
+  translation -1.25 0 -9.8739
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(15)"
+}
+Chair {
+  translation -1.25 0 -10.6939
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "chair(16)"
+}
+Wall {
+  translation -1.04 0 -0.11
+  size 12 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -10.46 0 0
+  name "wall(2)"
+  size 2 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 1.93 0 14.1
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(8)"
+  size 2.25 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -21.3 0 14.37
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(33)"
+  size 1.5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.02 0 5.45
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(5)"
+  size 11 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 4.88 0 -6.5
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(11)"
+  size 13 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -2.18 0 15.22
+  rotation 0 1 0 3.14159
+  name "wall(7)"
+  size 18.5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -5.5 0 -2.56
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(3)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -11.35 0 -2.37
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(32)"
+  size 4.7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 6.99 0 11.69
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(9)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -11.57 0 -10.41
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(16)"
+  size 5.1 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.9 0 -12.99
+  rotation 0 1 0 3.14159
+  name "wall(12)"
+  size 4 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.9 0 -12.99
+  rotation 0 1 0 3.14159
+  name "wall(49)"
+  size 4 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -3.53 0 -12.99
+  rotation 0 1 0 3.14159
+  name "wall(50)"
+  size 4 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -8.59 0 -12.99
+  rotation 0 1 0 3.14159
+  name "wall(13)"
+  size 6 2.4 0.2
+}
+Wall {
+  translation -35.06 0 -22.65
+  rotation 0 1 0 3.14159
+  name "wall(40)"
+  size 11 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 4.48 0 8.33
+  rotation 0 1 0 3.14159
+  name "wall(10)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -18.84 0 -27.77
+  rotation 0 1 0 3.14159
+  name "wall(21)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.4 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -23.84 0 -8.62
+  rotation 0 1 0 3.14159
+  name "wall(28)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -33.63 0 -12.23
+  rotation 0 1 0 3.14159
+  name "wall(34)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -28.55 0 -28.43
+  rotation 0 1 0 3.14159
+  name "wall(39)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -41.75 0 -28.77
+  rotation 0 1 0 3.14159
+  name "wall(43)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -23.84 0 -14.33
+  rotation 0 1 0 3.14159
+  name "wall(27)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -23.84 0 9.23
+  rotation 0 1 0 3.14159
+  name "wall(36)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -23.84 0 15.02
+  rotation 0 1 0 3.14159
+  name "wall(47)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -18.79 0 14.94
+  rotation 0 1 0 3.14159
+  name "wall(48)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -26.32 0 -11.44
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(29)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -30.18 0 -15.1
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(31)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -38.31 0 -25.68
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(42)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -45.22 0 -25.86
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(44)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -25 0 -25.54
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(38)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -31.9 0 -25.54
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(41)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -37.04 0 -15.1
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(35)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -26.32 0 12.17
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(30)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation 2.11 0 -15.49
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(1)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -0.34 0 -17.9
+  rotation 0 1 0 3.14159
+  name "wall(15)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -13.84 0 -4.64
+  rotation 0 1 0 3.14159
+  name "wall(17)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 1 0.3
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -13.99 0 -7.9
+  rotation 0 1 0 3.14159
+  name "wall(18)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 1 0.3
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -2.72 0 -15.49
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(14)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -5.52 0 -10.5
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(4)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+CeilingLight {
+  translation 0 54.52 -3.1
+  rotation 0 1 0 0.261799
+  name "ceiling light(1)"
+  pointLightIntensity 94
+}
+CeilingLight {
+  translation -59.0568 32.74 12.7242
+  rotation 0 1 0 0.261799
+  name "ceiling light(4)"
+  pointLightIntensity 94
+}
+CeilingLight {
+  translation 13.3176 32.74 46.5973
+  rotation 0 1 0 0.261799
+  name "ceiling light(3)"
+  pointLightIntensity 94
+}
+CeilingLight {
+  translation -11.7505 32.74 -46.953
+  rotation 0 1 0 0.261799
+  name "ceiling light(2)"
+  pointLightIntensity 94
+}
+WoodenBox {
+  translation -22 0.3 9.63
+}
+WoodenBox {
+  translation -21.67 0.3 10.27
+  name "wooden box(3)"
+}
+WoodenBox {
+  translation -22.32 0.3 9.63
+  name "wooden box(1)"
+}
+WoodenBox {
+  translation -21.85 0.91 9.63
+  name "wooden box(2)"
+}
+TrashBin {
+  translation -25.73 0 14.44
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+}
+TrashBin {
+  translation -24.63 0 14.44
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "trash bin(1)"
+}
+TrashBin {
+  translation -23.45 0 14.44
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "trash bin(2)"
+}
+TrashBin {
+  translation -22.34 0 14.44
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14159
+  name "trash bin(3)"
+}
+CardboardBox {
+  translation -0.03 1.27 5.36
+}
+CardboardBox {
+  translation -10.77 0.2 8.5
+  name "cardboard box(1)"
+}
+Fridge {
+  hidden position_0_0 -0.010000240277534793
+  hidden position_0_1 -0.010003798766065225
+  hidden rotation_1 0 0 -1 0.030045067269607675
+  hidden rotation_2 0 0 -1 0.04000397911438579
+  translation 4 0 -12
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(6)"
+}
+Fridge {
+  hidden position_0_0 -0.010000240277534888
+  hidden position_0_1 -0.010003798766066514
+  hidden rotation_1 0 0 -1 0.030045067269607675
+  hidden rotation_2 0 0 -1 0.04000397911434138
+  translation 4 0 -8
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(7)"
+}
+Sink {
+  translation -2.36 0.79 -16.55
+  rotation 0 -1 0 1.5708
+}
+Table {
+  translation -5.01321 7.4194e-06 13.7
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(1)"
+  size 10 1 1
+}
+Table {
+  translation -4.9988 -7.03855e-07 0.890002
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(8)"
+  size 10 1 1
+}
+DEF flacon MedicineBottle {
+  translation -0.190306 1.0184 13.9114
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(2)"
+}
+DEF flacon MedicineBottle {
+}
+Table {
+  translation -0.50484 -0.00506507 6.27509
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(7)"
+  size 2 5 1
+}
+DripStand {
+  translation -25.4634 0.0286842 -11.2888
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+}
+DripStand {
+  translation -36.2492 0.0408319 -15.0296
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "drip stand(1)"
+}
+DripStand {
+  translation -31.0792 0.0350106 -15.1051
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "drip stand(2)"
+}
+Table {
+  translation -2.56 0 -2.96
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(2)"
+  size 0.9 1.5 1
+}
+Table {
+  translation 2.19 0 -2.96
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(3)"
+  size 0.7 1.5 1
+}
+Table {
+  translation 2.2 0 -10.36
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(4)"
+  size 0.7 1.5 1
+}
+Table {
+  translation -2 0 -10.36
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(6)"
+  size 0.7 1.5 1
+}
+Table {
+  translation -2.34 0 -16.29
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "table(5)"
+  size 0.5 1.5 1
+}
+RoCKInShelf {
+  translation -23.72 0 -14.04
+  rotation 0 1 0 -1.5707953071795862
+}
+RoCKInShelf {
+  translation -28.37 0 -28.09
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+  name "RoCKIn shelf(1)"
+}
+RoCKInShelf {
+  translation -33.58 0 -12.54
+  rotation 0 1 0 -1.5707953071795862
+  name "RoCKIn shelf(3)"
+}
+RoCKInShelf {
+  translation -41.78 0 -28.35
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+  name "RoCKIn shelf(2)"
+}
+PottedTree {
+  translation -20.29 0 -27.18
+}
+PottedTree {
+  translation -49.64 0 -22.01
+  name "potted tree(2)"
+}
+PottedTree {
+  translation -49.64 0 -18.8
+  name "potted tree(3)"
+}
+PottedTree {
+  translation -17.18 0 -24.69
+  name "potted tree(1)"
+}
+Sofa {
+  translation -17.1 0 -27
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+}
+Sofa {
+  translation -49.59 0 -20.39
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "sofa(1)"
+}
+PortraitPainting {
+  translation -21.3 0.8 -13.7
+  rotation 0 0 1 3.14
+}
+Pedestrian {
+  translation -25.5 0.91 -13.13
+  rotation -0.7071067811865475 0 0.7071067811865476 3.14
+}
+Pedestrian {
+  translation -26 0.91 -27.35
+  rotation 0.7071067811865475 0 0.7071067811865475 3.14
+  name "pedestrian(1)"
+}
+Pedestrian {
+  translation -30.2 0.91 -27.25
+  rotation 0.7071067811865475 0 0.7071067811865475 3.14
+  name "pedestrian(2)"
+}
+Pedestrian {
+  translation -35.85 0.909999 -13.16
+  rotation 0.7071067811865475 0 0.7071067811865475 3.14
+  name "pedestrian(4)"
+}
+Pedestrian {
+  translation -43.67 0.91 -27.63
+  rotation 0.7071067811865475 0 0.7071067811865475 3.14
+  name "pedestrian(3)"
+}
+Bed {
+  translation -25.11 0 -12.95
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+}
+Bed {
+  translation -31.37 0 -13.47
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(2)"
+}
+Bed {
+  translation -26.34 0 -26.96
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+  name "bed(4)"
+}
+Bed {
+  translation -39.63 0 -27.2
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(6)"
+}
+Bed {
+  translation -43.68 0 -27.2
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(7)"
+}
+Bed {
+  translation -30.56 0 -26.96
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(5)"
+}
+Bed {
+  translation -35.74 0 -13.51
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "bed(3)"
+}
+Wall {
+  translation -11.38 0 7.73
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(6)"
+  size 15.2 2.4 0.2
+  appearance Roughcast {
+    colorOverride 1 0.4 0
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -16.28 0 5.29
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(19)"
+  size 20 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -21.27 0 0.37
+  rotation 0 1 0 -1.5707953071795862
+  name "wall(26)"
+  size 21 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -26.72 0 -18.05
+  rotation 0 1 0 3.14159
+  name "wall(24)"
+  size 11 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -42.82 0 -18.05
+  rotation 0 1 0 3.14159
+  name "wall(37)"
+  size 15 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -24.13 0 -22.64
+  rotation 0 1 0 3.14159
+  name "wall(22)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -46.84 0 -22.77
+  rotation 0 1 0 3.14159
+  name "wall(45)"
+  size 7 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -50.29 0 -20.39
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(46)"
+  size 5 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -21.27 0 -24.78
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(23)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.4 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -21.27 0 -15.95
+  rotation 0 -1 0 -1.5707953071795862
+  name "wall(25)"
+  size 6 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Wall {
+  translation -16.38 0 -17.92
+  rotation 0 -0.9999999999999999 0 1.5707953071795862
+  name "wall(20)"
+  size 20 2.4 0.2
+  appearance Roughcast {
+    colorOverride 0.5 0.6 1
+    textureTransform TextureTransform {
+      scale 1 2.4
+    }
+  }
+}
+Clock {
+  translation 4.68 1 -6.82
+  rotation 0 0.7071067811865475 0.7071067811865475 -3.14
+}
+Fridge {
+  hidden position_0_0 0.003713359109471205
+  hidden position_0_1 -0.010005149554420095
+  hidden translation_1 -0.8474349156088711 0.41874594953772715 -0.3400000000000003
+  hidden rotation_1 -0.017057097618812148 0.018205756006342423 0.9996887544976487 1.5059816405054642
+  hidden translation_2 0.11500274704105509 0.5299377425436315 -0.34000000000000075
+  hidden rotation_2 -0.08910533583229856 0.18182702012604354 0.9792850319893064 0.9279698971038033
+  translation 3.12 0 8.79
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+}
+Fridge {
+  hidden position_0_0 -0.009894168792187137
+  hidden position_0_1 -0.01000050251321928
+  hidden translation_1 0.32350819879486736 -0.8694496055829761 -0.3400000000000074
+  hidden rotation_1 0.004096471354963892 -6.178579540690319e-05 0.9999916075172599 3.1114298197211636
+  hidden translation_2 0.11513285814091517 0.5301054518885843 -0.33999999999999964
+  hidden rotation_2 -0.01766263909649489 0.036073366315439934 0.9991930461241307 0.9112739596787325
+  translation 4.52 0 8.79
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(1)"
+}
+Fridge {
+  hidden position_0_0 -0.001016844286242602
+  hidden position_0_1 -0.010000355907767296
+  hidden translation_1 -0.8499793956825864 0.3329386953327484 -0.3399999999999994
+  hidden rotation_1 -0.02912852987414128 0.028959035045380627 0.9991560954308448 1.5774763932016143
+  hidden translation_2 0.11405166878608586 0.5287045796293529 -0.3399999999999983
+  hidden rotation_2 0.0009084036546930334 -0.0018419521714641664 0.9999978910052751 0.9163461401986787
+  translation 5.87 0 8.79
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(2)"
+}
+Fridge {
+  hidden position_0_0 -0.0098941691264647
+  hidden position_0_1 -0.010000335424377465
+  hidden translation_1 0.3237739848653451 -0.8694575957128339 -0.33999999999999964
+  hidden rotation_1 1.4901161193847655e-08 -2.2311186271203174e-10 0.9999999999999999 3.1116493237606315
+  hidden translation_2 0.36927689403513236 0.6498611612271867 -0.3399999999999975
+  hidden rotation_2 1.490116132385355e-08 9.956620315870284e-07 -0.9999999999995042 0.029929932971789495
+  translation 5.87 0 14
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(3)"
+}
+Fridge {
+  hidden position_0_0 -0.009894168798311403
+  hidden position_0_1 -0.010000335424377884
+  hidden translation_1 0.3236387412031074 -0.8694535372881014 -0.33999999999999475
+  hidden rotation_1 1.4901161193847651e-08 -2.2394518852840859e-10 0.9999999999999998 3.1115375018253393
+  hidden translation_2 0.3692768926129122 0.6498611612697669 -0.3399999999999994
+  hidden rotation_2 1.4901158046147023e-08 9.956619652891928e-07 -0.9999999999995042 0.029929928388304473
+  translation 4.5 0 14
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(4)"
+}
+Fridge {
+  hidden position_0_0 -0.009894168480153506
+  hidden position_0_1 -0.01000033542430115
+  hidden translation_1 0.32350816615864486 -0.8694496045982665 -0.3400000000000003
+  hidden rotation_1 1.4901161193847653e-08 -2.247497518839342e-10 0.9999999999999999 3.1114295396320015
+  hidden translation_2 0.36927901675064534 0.6498610976681989 -0.3399999999999983
+  hidden rotation_2 1.4901159979596098e-08 9.954340669596792e-07 -0.9999999999995045 0.029936783516426608
+  translation 3 0 14
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "fridge(5)"
+}
+TurtleBot3Burger {
+  hidden position_0_0 4767.534191960198
+  hidden position_0_1 4716.840216738238
+  hidden position_0_2 10945.974226697255
+  hidden position2_0_2 -3.214563756704676
+  hidden position3_0_2 1687.3944365400596
+  hidden rotation_10 0 -1 0 1.612610812040732
+  hidden rotation_11 0.23740340957649228 -1.9888500512767645e-06 -0.9714111493685365 3.1415902382637575
+  hidden rotation_12 0.03176336574421616 0.9813795492677598 -0.18943407527582734 1.5650388387340712
+  translation -5.010639197932971 -0.014890808062400944 14.822944863247342
+  rotation 0.9993753540887964 0.02667568800470319 0.02317993333399604 -1.571573911966678
+  controller "mapping_controller"
+  extensionSlot [
+    InertialUnit {
+    }
+    GPS {
+    }
+    RobotisLds01 {
+    }
+  ]
+}
+DEF flacon MedicineBottle {
+  translation -0.200487 1.01838 14.0717
+  rotation 0 0.7071067811865475 0.7071067811865475 3.14
+  name "medicine bottle(1)"
+}

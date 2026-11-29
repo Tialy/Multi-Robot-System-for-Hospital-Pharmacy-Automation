@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TurtleBot3 SLAM Dashboard</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Space+Grotesk:wght@300;400;500;600&display=swap');
+
+  :root {
+    --bg:       #0a0d12;
+    --bg2:      #111520;
+    --bg3:      #181e2c;
+    --border:   #1e2a3a;
+    --accent:   #00d4ff;
+    --accent2:  #ff6b35;
+    --accent3:  #7cff6b;
+    --text:     #c8d8e8;
+    --muted:    #4a6070;
+    --occ:      #ff3333;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Space Grotesk', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: 48px 1fr;
+    grid-template-columns: 1fr 280px;
+  }
+
+  /* ── Header ── */
+  header {
+    grid-column: 1 / -1;
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+  }
+  .logo {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  .status-pill {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    border: 1px solid;
+    letter-spacing: 1px;
+  }
+  .status-pill.live { color: var(--accent3); border-color: var(--accent3); animation: pulse 2s infinite; }
+  .status-pill.wait { color: var(--muted);   border-color: var(--muted); }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+
+  .header-stats { margin-left: auto; display: flex; gap: 24px; }
+  .hstat { text-align: right; }
+  .hstat-label { font-size: 9px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; }
+  .hstat-value { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); }
+
+  /* ── Map area ── */
+  #map-container {
+    position: relative;
+    background: var(--bg);
+    overflow: hidden;
+  }
+  #map-canvas {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    cursor: crosshair;
+    image-rendering: pixelated;
+  }
+
+  /* zoom/pan hint */
+  .map-hint {
+    position: absolute;
+    top: 10px; left: 50%;
+    transform: translateX(-50%);
+    background: rgba(10,13,18,0.75);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 4px 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    color: var(--muted);
+    pointer-events: none;
+    letter-spacing: 1px;
+  }
+
+  /* Map legend */
+  .map-legend {
+    position: absolute;
+    bottom: 12px; left: 12px;
+    background: rgba(10,13,18,0.85);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    pointer-events: none;
+  }
+  .legend-item { display: flex; align-items: center; gap: 8px; color: var(--muted); }
+  .legend-dot  { width: 10px; height: 10px; border-radius: 2px; flex-shrink: 0; }
+
+  /* Zoom controls */
+  .zoom-controls {
+    position: absolute;
+    bottom: 12px; right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .zoom-btn {
+    width: 28px; height: 28px;
+    background: rgba(10,13,18,0.85);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--text);
+    font-size: 16px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'JetBrains Mono', monospace;
+    transition: border-color 0.15s;
+  }
+  .zoom-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ── Right panel ── */
+  aside {
+    background: var(--bg2);
+    border-left: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding: 16px;
+    gap: 16px;
+  }
+  .panel-section {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .section-title {
+    font-size: 9px; color: var(--muted); letter-spacing: 2px;
+    text-transform: uppercase; margin-bottom: 10px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .stat-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+  .stat-label { font-size: 11px; color: var(--muted); }
+  .stat-value { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text); }
+  .stat-value.accent  { color: var(--accent); }
+  .stat-value.accent2 { color: var(--accent2); }
+  .stat-value.accent3 { color: var(--accent3); }
+
+  .coverage-bar { height: 4px; background: var(--border); border-radius: 2px; margin-top: 6px; overflow: hidden; }
+  .coverage-fill { height: 100%; background: linear-gradient(90deg, var(--accent3), var(--accent)); border-radius: 2px; transition: width 0.5s ease; }
+
+  #lidar-canvas { width: 100%; aspect-ratio: 1; display: block; border-radius: 4px; background: var(--bg); }
+
+  #log {
+    font-family: 'JetBrains Mono', monospace; font-size: 9px;
+    color: var(--muted); line-height: 1.6; max-height: 120px; overflow-y: auto;
+  }
+  #log span { color: var(--accent3); }
+
+  .btn {
+    width: 100%; background: transparent; border: 1px solid var(--border);
+    color: var(--text); font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: 1px; padding: 7px; border-radius: 4px;
+    cursor: pointer; text-transform: uppercase; transition: all 0.15s; margin-bottom: 6px;
+  }
+  .btn:hover  { border-color: var(--accent); color: var(--accent); }
+  .btn.active { border-color: var(--accent3); color: var(--accent3); background: rgba(124,255,107,0.06); }
+
+  #tooltip {
+    position: absolute;
+    background: rgba(10,13,18,0.92); border: 1px solid var(--border);
+    border-radius: 4px; padding: 6px 10px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--text);
+    pointer-events: none; display: none;
+  }
+
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SLAM // TurtleBot3</div>
+  <div id="status" class="status-pill wait">WAITING FOR DATA</div>
+  <div class="header-stats">
+    <div class="hstat">
+      <div class="hstat-label">Step</div>
+      <div class="hstat-value" id="h-step">—</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-label">Position</div>
+      <div class="hstat-value" id="h-pos">—</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-label">Heading</div>
+      <div class="hstat-value" id="h-theta">—</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-label">Coverage</div>
+      <div class="hstat-value" id="h-cov">—</div>
+    </div>
+  </div>
+</header>
+
+<div id="map-container">
+  <canvas id="map-canvas"></canvas>
+  <div id="tooltip"></div>
+
+  <div class="map-hint">Scroll to zoom &nbsp;·&nbsp; Drag to pan &nbsp;·&nbsp; Double-click to reset</div>
+
+  <div class="map-legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#0d2a1a"></div>Free</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#141820"></div>Unknown</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#cc2222"></div>Occupied</div>
+    <div class="legend-item"><div class="legend-dot" style="background:rgba(0,212,255,0.6)"></div>Particles</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#00d4ff;border-radius:50%"></div>Robot</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#ff6b35;border-radius:50%"></div>Goal</div>
+  </div>
+
+  <div class="zoom-controls">
+    <button class="zoom-btn" onclick="zoomBy(1.3)">+</button>
+    <button class="zoom-btn" onclick="resetView()">⌂</button>
+    <button class="zoom-btn" onclick="zoomBy(1/1.3)">−</button>
+  </div>
+</div>
+
+<aside>
+  <div class="panel-section">
+    <div class="section-title">Localization</div>
+    <div class="stat-row"><span class="stat-label">X</span><span class="stat-value accent" id="pose-x">—</span></div>
+    <div class="stat-row"><span class="stat-label">Y</span><span class="stat-value accent" id="pose-y">—</span></div>
+    <div class="stat-row"><span class="stat-label">θ</span><span class="stat-value accent" id="pose-t">—</span></div>
+    <div class="stat-row"><span class="stat-label">Particle spread</span><span class="stat-value" id="particle-spread">—</span></div>
+  </div>
+
+  <div class="panel-section">
+    <div class="section-title">Mapping</div>
+    <div class="stat-row"><span class="stat-label">Free cells</span><span class="stat-value accent3" id="free-cells">—</span></div>
+    <div class="stat-row"><span class="stat-label">Occupied cells</span><span class="stat-value" style="color:var(--occ)" id="occ-cells">—</span></div>
+    <div class="stat-row"><span class="stat-label">Coverage</span><span class="stat-value accent3" id="coverage-pct">—</span></div>
+    <div class="coverage-bar"><div class="coverage-fill" id="coverage-bar" style="width:0%"></div></div>
+  </div>
+
+  <div class="panel-section">
+    <div class="section-title">Navigation</div>
+    <div class="stat-row"><span class="stat-label">State</span><span class="stat-value accent2" id="nav-state">—</span></div>
+    <div class="stat-row"><span class="stat-label">Goal X</span><span class="stat-value" id="goal-x">—</span></div>
+    <div class="stat-row"><span class="stat-label">Goal Y</span><span class="stat-value" id="goal-y">—</span></div>
+    <div class="stat-row"><span class="stat-label">Dist to goal</span><span class="stat-value" id="dist-goal">—</span></div>
+  </div>
+
+  <div class="panel-section">
+    <div class="section-title">LiDAR (top view)</div>
+    <canvas id="lidar-canvas" width="200" height="200"></canvas>
+  </div>
+
+  <div class="panel-section">
+    <div class="section-title">Display</div>
+    <button class="btn active" id="btn-particles" onclick="toggleLayer('particles',this)">Particles ON</button>
+    <button class="btn active" id="btn-frontier"  onclick="toggleLayer('frontier',this)">Frontiers ON</button>
+    <button class="btn active" id="btn-trail"     onclick="toggleLayer('trail',this)">Trail ON</button>
+    <button class="btn"        id="btn-follow"    onclick="toggleFollow(this)">Follow Robot OFF</button>
+  </div>
+
+  <div class="panel-section">
+    <div class="section-title">Log</div>
+    <div id="log">Waiting for slam_state.json…<br></div>
+  </div>
+</aside>
+
+<script>
+// ── Config ──────────────────────────────────
+const POLL_MS   = 300;
+const STATE_URL = './slam_state.json';
+
+// ── State ────────────────────────────────────
+let lastStep    = -1;
+let robotTrail  = [];
+let layers      = { particles: true, frontier: true, trail: true };
+let followRobot = false;
+let lastState   = null;
+
+// ── Viewport (zoom + pan) ────────────────────
+// viewX/viewY: canvas pixel at which the grid origin (0,0) is drawn
+let viewScale = 1.0;   // pixels per grid-pixel (starts at fit-to-screen)
+let viewX     = 0;     // offset of grid origin in canvas coords
+let viewY     = 0;
+let isDragging = false;
+let dragStart  = { x: 0, y: 0, vx: 0, vy: 0 };
+let baseScale  = 1.0;  // scale that fits the full grid on screen
+
+// ── Canvas setup ────────────────────────────
+const mapCanvas   = document.getElementById('map-canvas');
+const mapCtx      = mapCanvas.getContext('2d');
+const lidarCanvas = document.getElementById('lidar-canvas');
+const lidarCtx    = lidarCanvas.getContext('2d');
+
+function resizeMap() {
+  const c = document.getElementById('map-container');
+  mapCanvas.width  = c.clientWidth;
+  mapCanvas.height = c.clientHeight;
+  if (lastState) {
+    computeBaseScale(lastState);
+    if (!isDragging) render(lastState);
+  }
+}
+resizeMap();
+window.addEventListener('resize', resizeMap);
+
+function computeBaseScale(state) {
+  const s = Math.min(mapCanvas.width, mapCanvas.height) / state.grid_size;
+  baseScale = s;
+  // Only reset viewScale on first load
+  if (viewScale === 1.0 && lastStep === -1) {
+    viewScale = s;
+    viewX = (mapCanvas.width  - state.grid_size * s) / 2;
+    viewY = (mapCanvas.height - state.grid_size * s) / 2;
+  }
+}
+
+function resetView() {
+  if (!lastState) return;
+  viewScale = baseScale;
+  viewX = (mapCanvas.width  - lastState.grid_size * baseScale) / 2;
+  viewY = (mapCanvas.height - lastState.grid_size * baseScale) / 2;
+  render(lastState);
+}
+
+function zoomBy(factor, cx, cy) {
+  if (!lastState) return;
+  cx = cx ?? mapCanvas.width  / 2;
+  cy = cy ?? mapCanvas.height / 2;
+  const newScale = Math.max(baseScale * 0.5, Math.min(baseScale * 20, viewScale * factor));
+  const ratio    = newScale / viewScale;
+  viewX  = cx - ratio * (cx - viewX);
+  viewY  = cy - ratio * (cy - viewY);
+  viewScale = newScale;
+  render(lastState);
+}
+
+// ── Zoom via scroll wheel ────────────────────
+mapCanvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  const rect = mapCanvas.getBoundingClientRect();
+  zoomBy(e.deltaY < 0 ? 1.15 : 1/1.15,
+         e.clientX - rect.left,
+         e.clientY - rect.top);
+}, { passive: false });
+
+// ── Pan via drag ─────────────────────────────
+mapCanvas.addEventListener('mousedown', e => {
+  isDragging = true;
+  dragStart  = { x: e.clientX, y: e.clientY, vx: viewX, vy: viewY };
+});
+window.addEventListener('mousemove', e => {
+  if (!isDragging) return;
+  viewX = dragStart.vx + (e.clientX - dragStart.x);
+  viewY = dragStart.vy + (e.clientY - dragStart.y);
+  if (lastState) render(lastState);
+});
+window.addEventListener('mouseup', () => { isDragging = false; });
+
+// ── Double-click to reset ────────────────────
+mapCanvas.addEventListener('dblclick', resetView);
+
+// ── Coordinate transforms ─────────────────────
+// grid cell (cx,cy) → canvas pixel
+function cellToCanvas(cx, cy) {
+  return [viewX + cx * viewScale, viewY + cy * viewScale];
+}
+// world metres → canvas pixel
+function worldToCanvas(wx, wy, state) {
+  const cx = state.grid_size / 2 + wx / state.resolution;
+  const cy = state.grid_size / 2 - wy / state.resolution;
+  return cellToCanvas(cx, cy);
+}
+
+// ── Colour palette ───────────────────────────
+const COL = {
+  unknown: [20,  24,  32,  255],
+  free:    [13,  42,  26,  255],
+  occ:     [180, 35,  35,  255],
+};
+
+// ── Map rendering ────────────────────────────
+let cachedMapCanvas  = null;
+let cachedMapStep    = -1;
+
+function buildMapTexture(state) {
+  if (cachedMapStep === state.step) return cachedMapCanvas;
+  const size = state.grid_size;
+  const map  = state.map;
+
+  if (!cachedMapCanvas) {
+    cachedMapCanvas = new OffscreenCanvas(size, size);
+  }
+  const ctx  = cachedMapCanvas.getContext('2d');
+  const img  = ctx.createImageData(size, size);
+  const d    = img.data;
+
+  for (let i = 0; i < size * size; i++) {
+    const v = map[i];
+    let col;
+    if      (v === 100) col = COL.occ;
+    else if (v === 0)   col = COL.free;
+    else                col = COL.unknown;
+    d[i*4]   = col[0];
+    d[i*4+1] = col[1];
+    d[i*4+2] = col[2];
+    d[i*4+3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  cachedMapStep = state.step;
+  return cachedMapCanvas;
+}
+
+function drawMap(state) {
+  mapCtx.fillStyle = '#0a0d12';
+  mapCtx.fillRect(0, 0, mapCanvas.width, mapCanvas.height);
+  const tex  = buildMapTexture(state);
+  const size = state.grid_size;
+  mapCtx.imageSmoothingEnabled = false;
+  mapCtx.drawImage(tex, viewX, viewY, size * viewScale, size * viewScale);
+}
+
+function drawTrail(state) {
+  if (!layers.trail || robotTrail.length < 2) return;
+  mapCtx.beginPath();
+  mapCtx.strokeStyle = 'rgba(0,212,255,0.22)';
+  mapCtx.lineWidth   = Math.max(1, viewScale * 0.8);
+  for (let i = 0; i < robotTrail.length; i++) {
+    const [px, py] = worldToCanvas(robotTrail[i][0], robotTrail[i][1], state);
+    i === 0 ? mapCtx.moveTo(px, py) : mapCtx.lineTo(px, py);
+  }
+  mapCtx.stroke();
+}
+
+function drawParticles(state) {
+  if (!layers.particles) return;
+  const r = Math.max(1.5, viewScale * 0.4);
+  mapCtx.fillStyle = 'rgba(0,212,255,0.45)';
+  for (const [px, py] of state.particles) {
+    const [cx, cy] = worldToCanvas(px, py, state);
+    mapCtx.beginPath();
+    mapCtx.arc(cx, cy, r, 0, Math.PI * 2);
+    mapCtx.fill();
+  }
+}
+
+function drawRobot(state) {
+  const [x, y, theta] = state.pose;
+  const [cx, cy]      = worldToCanvas(x, y, state);
+  const r             = Math.max(5, viewScale * 1.5);
+
+  mapCtx.beginPath();
+  mapCtx.arc(cx, cy, r, 0, Math.PI * 2);
+  mapCtx.fillStyle   = '#00d4ff';
+  mapCtx.fill();
+  mapCtx.strokeStyle = '#ffffff';
+  mapCtx.lineWidth   = 1.5;
+  mapCtx.stroke();
+
+  // Heading arrow
+  mapCtx.beginPath();
+  mapCtx.moveTo(cx, cy);
+  mapCtx.lineTo(cx + r * 2.2 * Math.cos(-theta), cy + r * 2.2 * Math.sin(-theta));
+  mapCtx.strokeStyle = '#ffffff';
+  mapCtx.lineWidth   = 2;
+  mapCtx.stroke();
+}
+
+function drawGoal(state) {
+  if (!state.goal) return;
+  const [gx, gy]  = state.goal;
+  const [cx, cy]  = worldToCanvas(gx, gy, state);
+  const r         = Math.max(4, viewScale * 1.2);
+  const arm       = r * 2;
+
+  mapCtx.strokeStyle = '#ff6b35';
+  mapCtx.lineWidth   = 1.5;
+  mapCtx.beginPath();
+  mapCtx.moveTo(cx - arm, cy); mapCtx.lineTo(cx + arm, cy);
+  mapCtx.moveTo(cx, cy - arm); mapCtx.lineTo(cx, cy + arm);
+  mapCtx.stroke();
+
+  mapCtx.beginPath();
+  mapCtx.arc(cx, cy, r, 0, Math.PI * 2);
+  mapCtx.stroke();
+
+  // Dashed line robot → goal
+  const [rx, ry] = worldToCanvas(state.pose[0], state.pose[1], state);
+  mapCtx.beginPath();
+  mapCtx.moveTo(rx, ry); mapCtx.lineTo(cx, cy);
+  mapCtx.strokeStyle = 'rgba(255,107,53,0.25)';
+  mapCtx.setLineDash([4, 4]);
+  mapCtx.lineWidth   = 1;
+  mapCtx.stroke();
+  mapCtx.setLineDash([]);
+}
+
+// ── Auto-follow robot ─────────────────────────
+function followRobotView(state) {
+  if (!followRobot) return;
+  const [x, y] = state.pose;
+  const [cx, cy] = worldToCanvas(x, y, state);
+  const hw = mapCanvas.width  / 2;
+  const hh = mapCanvas.height / 2;
+  viewX += hw - cx;
+  viewY += hh - cy;
+}
+
+// ── LiDAR mini view ───────────────────────────
+function drawLidar(state) {
+  const W = lidarCanvas.width, H = lidarCanvas.height;
+  lidarCtx.fillStyle = '#0a0d12';
+  lidarCtx.fillRect(0, 0, W, H);
+
+  lidarCtx.strokeStyle = '#1e2a3a';
+  lidarCtx.lineWidth   = 0.5;
+  lidarCtx.beginPath();
+  lidarCtx.moveTo(W/2, 0); lidarCtx.lineTo(W/2, H);
+  lidarCtx.moveTo(0, H/2); lidarCtx.lineTo(W, H/2);
+  lidarCtx.stroke();
+
+  [0.25, 0.5, 0.75].forEach(r => {
+    lidarCtx.beginPath();
+    lidarCtx.arc(W/2, H/2, r * W/2, 0, Math.PI * 2);
+    lidarCtx.strokeStyle = '#1e2a3a';
+    lidarCtx.lineWidth   = 0.5;
+    lidarCtx.stroke();
+  });
+
+  lidarCtx.beginPath();
+  lidarCtx.arc(W/2, H/2, 4, 0, Math.PI * 2);
+  lidarCtx.fillStyle = '#00d4ff';
+  lidarCtx.fill();
+
+  if (!layers.particles) return;
+  const [rx, ry] = state.pose;
+  const maxR = 3.0;
+  lidarCtx.fillStyle = 'rgba(0,212,255,0.55)';
+  for (const [px, py] of state.particles) {
+    const dx = px - rx, dy = py - ry;
+    const sx = W/2 + (dx / maxR) * W/2;
+    const sy = H/2 - (dy / maxR) * H/2;
+    if (sx < 0 || sx > W || sy < 0 || sy > H) continue;
+    lidarCtx.beginPath();
+    lidarCtx.arc(sx, sy, 1.5, 0, Math.PI * 2);
+    lidarCtx.fill();
+  }
+}
+
+// ── Stats ─────────────────────────────────────
+function updateStats(state) {
+  const [x, y, theta] = state.pose;
+  const deg = (theta * 180 / Math.PI).toFixed(1);
+
+  document.getElementById('h-step').textContent  = state.step;
+  document.getElementById('h-pos').textContent   = `${x.toFixed(2)}, ${y.toFixed(2)}`;
+  document.getElementById('h-theta').textContent = `${deg}°`;
+  document.getElementById('pose-x').textContent  = x.toFixed(3) + ' m';
+  document.getElementById('pose-y').textContent  = y.toFixed(3) + ' m';
+  document.getElementById('pose-t').textContent  = deg + '°';
+
+  const pts = state.particles;
+  if (pts.length > 1) {
+    const mx = pts.reduce((s,p) => s+p[0], 0) / pts.length;
+    const my = pts.reduce((s,p) => s+p[1], 0) / pts.length;
+    const spread = Math.sqrt(pts.reduce((s,p) => s+(p[0]-mx)**2+(p[1]-my)**2, 0) / pts.length);
+    document.getElementById('particle-spread').textContent = `±${spread.toFixed(3)} m`;
+  }
+
+  let free = 0, occ = 0;
+  for (const v of state.map) {
+    if (v === 0)   free++;
+    if (v === 100) occ++;
+  }
+  const total  = state.map.length;
+  const covPct = ((free + occ) / total * 100).toFixed(1);
+  document.getElementById('free-cells').textContent   = free.toLocaleString();
+  document.getElementById('occ-cells').textContent    = occ.toLocaleString();
+  document.getElementById('coverage-pct').textContent = covPct + '%';
+  document.getElementById('coverage-bar').style.width = covPct + '%';
+  document.getElementById('h-cov').textContent        = covPct + '%';
+
+  document.getElementById('nav-state').textContent = state.goal ? 'NAVIGATING' : 'REPLANNING';
+  if (state.goal) {
+    document.getElementById('goal-x').textContent    = state.goal[0].toFixed(3) + ' m';
+    document.getElementById('goal-y').textContent    = state.goal[1].toFixed(3) + ' m';
+    document.getElementById('dist-goal').textContent = Math.hypot(state.goal[0]-x, state.goal[1]-y).toFixed(3) + ' m';
+  } else {
+    document.getElementById('goal-x').textContent    = '—';
+    document.getElementById('goal-y').textContent    = '—';
+    document.getElementById('dist-goal').textContent = '—';
+  }
+}
+
+function addLog(msg) {
+  const log = document.getElementById('log');
+  const t   = new Date().toTimeString().slice(0, 8);
+  log.innerHTML += `<span>[${t}]</span> ${msg}<br>`;
+  log.scrollTop  = log.scrollHeight;
+  const lines = log.innerHTML.split('<br>');
+  if (lines.length > 60) log.innerHTML = lines.slice(-40).join('<br>');
+}
+
+// ── Main render ───────────────────────────────
+function render(state) {
+  followRobotView(state);
+  drawMap(state);
+  drawTrail(state);
+  drawParticles(state);
+  drawGoal(state);
+  drawRobot(state);
+  drawLidar(state);
+  updateStats(state);
+}
+
+// ── Polling ───────────────────────────────────
+let pollErrors = 0;
+
+async function poll() {
+  try {
+    const r = await fetch(STATE_URL + '?t=' + Date.now());
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const state = await r.json();
+    pollErrors = 0;
+
+    if (state.step !== lastStep) {
+      if (lastStep === -1) {
+        addLog('Connected to SLAM controller');
+        computeBaseScale(state);
+        resetView();          // fit full grid on first connect
+      }
+      if (state.goal && (!lastState || !lastState.goal ||
+          state.goal[0] !== lastState.goal[0] || state.goal[1] !== lastState.goal[1])) {
+        addLog(`New goal → (${state.goal[0].toFixed(2)}, ${state.goal[1].toFixed(2)})`);
+      }
+
+      lastStep  = state.step;
+      lastState = state;
+
+      const [x, y] = state.pose;
+      if (robotTrail.length === 0 ||
+          Math.hypot(x - robotTrail.at(-1)[0], y - robotTrail.at(-1)[1]) > 0.05) {
+        robotTrail.push([x, y]);
+        if (robotTrail.length > 4000) robotTrail.shift();
+      }
+
+      document.getElementById('status').className   = 'status-pill live';
+      document.getElementById('status').textContent = 'LIVE';
+      render(state);
+    }
+  } catch (e) {
+    pollErrors++;
+    if (pollErrors === 1) addLog('Waiting for slam_state.json…');
+    document.getElementById('status').className   = 'status-pill wait';
+    document.getElementById('status').textContent = 'WAITING FOR DATA';
+  }
+  setTimeout(poll, POLL_MS);
+}
+
+// ── Layer / follow toggles ────────────────────
+function toggleLayer(name, btn) {
+  layers[name] = !layers[name];
+  btn.textContent = name.charAt(0).toUpperCase() + name.slice(1) + (layers[name] ? ' ON' : ' OFF');
+  btn.classList.toggle('active', layers[name]);
+  if (lastState) render(lastState);
+}
+
+function toggleFollow(btn) {
+  followRobot = !followRobot;
+  btn.textContent = 'Follow Robot ' + (followRobot ? 'ON' : 'OFF');
+  btn.classList.toggle('active', followRobot);
+}
+
+// ── Tooltip on hover ──────────────────────────
+mapCanvas.addEventListener('mousemove', e => {
+  if (!lastState) return;
+  const rect = mapCanvas.getBoundingClientRect();
+  const mx   = e.clientX - rect.left;
+  const my   = e.clientY - rect.top;
+
+  const cx = Math.floor((mx - viewX) / viewScale);
+  const cy = Math.floor((my - viewY) / viewScale);
+  const sz  = lastState.grid_size;
+  if (cx < 0 || cx >= sz || cy < 0 || cy >= sz) {
+    document.getElementById('tooltip').style.display = 'none';
+    return;
+  }
+
+  const wx = (cx - sz/2) * lastState.resolution;
+  const wy = (sz/2 - cy) * lastState.resolution;
+  const v  = lastState.map[cy * sz + cx];
+  const tt = document.getElementById('tooltip');
+  tt.style.display = 'block';
+  tt.style.left    = (mx + 14) + 'px';
+  tt.style.top     = (my + 14) + 'px';
+  tt.textContent   = `(${wx.toFixed(2)}, ${wy.toFixed(2)}) m — ${v===100?'OCCUPIED':v===0?'FREE':'UNKNOWN'}`;
+});
+mapCanvas.addEventListener('mouseleave', () => {
+  document.getElementById('tooltip').style.display = 'none';
+});
+
+// ── Boot ──────────────────────────────────────
+addLog('Dashboard ready — start Webots simulation');
+poll();
+</script>
+</body>
+</html>
